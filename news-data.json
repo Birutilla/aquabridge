@@ -1,18 +1,43 @@
 {
-  "updated": "2026-12-03T12:37:27Z",
+  "updated": "2026-12-07T12:35:17Z",
   "articles": [
     {
       "title": {
-        "es": "SRS en salmones: investigaciones revelan nuevas estrategias de inmunidad y vacunación",
-        "en": "SRS in salmon: research reveals new immunity and vaccination strategies",
-        "no": "SRS hos laks: forskning avdekker nye strategier for immunitet og vaksinering"
+        "es": "Primera misión IsraelTech conecta a proveedores de la acuicultura chilena con polos de alta tecnología en Israel",
+        "en": "First IsraelTech mission connects Chilean aquaculture suppliers with high-tech hubs in Israel",
+        "no": "Første IsraelTech-oppdrag knytter chilenske akvakulturleverandører til høyteknologiske knutepunkter i Israel"
       },
-      "url": "https://www.aqua.cl/srs-en-salmones-investigaciones-revelan-nuevas-estrategias-de-inmunidad-y-vacunacion/",
-      "date": "Thu, 03 Dec 2026 09:47:00 +0000",
+      "url": "https://infosalmon.cl/primera-mision-israeltech-proveedores-acuicultura-chilena-israel/",
+      "date": "Fri, 04 Dec 2026 16:32:07 +0000",
       "summary": {
-        "es": "El Centro INCAR² estrenó un nuevo episodio de su podcast Diálogos Acuícolas , centrado en investigaciones sobre inmunidad mucosal e inmunidad nutricional frente a Piscirickettsia salmonis . Este capítulo marca el cierre de la temática dedicada a los avances científicos presentados en torno al Síndrome Rickettsial del Salmón (SRS), abordando nuevas estrategias de prevención y control que van desde la detección temprana de la enfermedad hasta el desarrollo de vacunas de nueva generación. En el marco de la serie de podcast Diálogos Acuícolas del Centro Interdisciplinario para la Investigación Acuícola – Investigación Aplicada, INCAR², se dieron a conocer nuevos hallazgos sobre la respuesta inmu",
-        "en": "The INCAR² Centre released a new episode of its podcast Diálogos Acuícolas, focused on research into mucosal immunity and nutritional immunity against Piscirickettsia salmonis. This episode closes the series dedicated to the scientific advances presented on Salmonid Rickettsial Syndrome (SRS), covering new prevention and control strategies ranging from early detection of the disease to the development of next-generation vaccines. As part of the Diálogos Acuícolas podcast series of the Interdisciplinary Centre for Aquaculture Research – Applied Research, INCAR², new findings were presented on the immune response...",
-        "no": "INCAR²-senteret lanserte en ny episode av podkasten Diálogos Acuícolas, med fokus på forskning om slimhinneimmunitet og ernæringsmessig immunitet mot Piscirickettsia salmonis. Episoden avslutter temaet om de vitenskapelige fremskrittene knyttet til Salmonid Rickettsial Syndrome (SRS), og tar for seg nye strategier for forebygging og kontroll, fra tidlig påvisning av sykdommen til utvikling av neste generasjons vaksiner. Som del av podkastserien Diálogos Acuícolas fra Det tverrfaglige senteret for havbruksforskning – anvendt forskning, INCAR², ble nye funn om immunresponsen presentert..."
+        "es": "La primera misión tecnológica IsraelTech , impulsada por Patagonia Consultores , recorrió durante esta semana los distritos de alta tecnología de Haifa, InnoValley y Tel Aviv con una delegación integrada por empresas proveedoras, prestadoras de servicios y startups vinculadas a la acuicultura chilena , en una gira iniciada el 28 de noviembre que concluye este 5 de diciembre. La misión, coordinada junto a la Misión Económica de Israel en Chile, buscó conectar a la industria nacional con el ecosistema israelí de innovación. El foco estuvo en tecnologías aplicables a la salmonicultura, como biotecnología, sensores y monitoreo, inteligencia artificial, automatización, tratamiento y reúso de agua",
+        "en": "The first IsraelTech technology mission, organized by Patagonia Consultores, visited the high-tech districts of Haifa, InnoValley, and Tel Aviv this week with a delegation made up of suppliers, service providers, and startups linked to the Chilean aquaculture industry. The tour began on November 28 and will conclude on December 5. The mission, coordinated with the Economic Mission of Israel in Chile, sought to connect the national industry with the Israeli innovation ecosystem. The focus was on technologies applicable to salmon farming, such as biotechnology, sensors and monitoring, artificial intelligence, automation, and water treatment and reuse.",
+        "no": "Den første IsraelTech-teknologimisjonen, drevet av Patagonia Consultores, besøkte i løpet av denne uken høyteknologidistriktene Haifa, InnoValley og Tel Aviv med en delegasjon bestående av leverandørbedrifter, tjenesteleverandører og oppstartsbedrifter knyttet til chilensk akvakultur, på en tur som startet 28. november og avsluttes 5. desember. Formålet med delegasjonen, som ble koordinert sammen med Israels økonomiske delegasjon i Chile, var å knytte den nasjonale næringen til Israels innovasjonssystem. Fokuset var på teknologier som kan anvendes innen lakseoppdrett, som bioteknologi, sensorer og overvåking, kunstig intelligens, automatisering, vannbehandling og gjenbruk av vann."
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "technology",
+      "category_label": {
+        "es": "Tecnologia",
+        "en": "Technology",
+        "no": "Teknologi"
+      },
+      "score": 19,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-12.26.17-PM.jpeg"
+    },
+    {
+      "title": {
+        "es": "OXZO y Moleaer sellan alianza para impulsar la oxigenación con nanoburbujas en Chile",
+        "en": "OXZO and Moleaer form partnership to promote nanobubble oxygenation in Chile",
+        "no": "OXZO og Moleaer inngår samarbeid for å fremme oksygenering med nanobobler i Chile"
+      },
+      "url": "https://www.aqua.cl/oxzo-y-moleaer-sellan-alianza-para-impulsar-la-oxigenacion-con-nanoburbujas-en-chile/",
+      "date": "Mon, 07 Dec 2026 09:46:00 +0000",
+      "summary": {
+        "es": "OXZO anunció una alianza estratégica con Moleaer, empresa especializada en tecnología de nanoburbujas, para ofrecer soluciones de oxigenación más eficientes y competitivas a los productores de salmón en Chile. El acuerdo combina la experiencia de OXZO en suministro de oxígeno, ingeniería y servicios para la acuicultura con la tecnología patentada de nanoburbujas de Moleaer y su trayectoria internacional en esta industria. A través de esta alianza, OXZO ampliará la disponibilidad comercial de Freya , el sistema sumergible de oxigenación mediante nanoburbujas desarrollado por Moleaer, para su aplicación en la salmonicultura chilena. La iniciativa surge en un contexto en que los productores de ",
+        "en": "OXZO announced a strategic partnership with Moleaer, a company specializing in nanobubble technology, to provide more efficient and competitive oxygenation solutions to salmon producers in Chile. The agreement combines OXZO's expertise in oxygen supply, engineering, and aquaculture services with Moleaer's patented nanobubble technology and its international track record in this industry. Through this partnership, OXZO will expand the commercial availability of Freya, the submersible nanobubble oxygenation system developed by Moleaer, for use in the Chilean salmon farming industry. The initiative comes at a time when producers of",
+        "no": "OXZO kunngjorde et strategisk samarbeid med Moleaer, et selskap som spesialiserer seg på nanobobleteknologi, for å tilby mer effektive og konkurransedyktige oksygeneringsløsninger til lakseprodusenter i Chile. Avtalen kombinerer OXZOs erfaring innen oksygentilførsel, ingeniørvirksomhet og tjenester for akvakultur med Moleaers patenterte nanobobleteknologi og selskapets internasjonale merittliste innen denne bransjen. Gjennom dette samarbeidet vil OXZO utvide den kommersielle tilgjengeligheten til Freya, det nedsenkbare oksygeneringssystemet med nanobobler utviklet av Moleaer, for bruk i den chilenske lakseoppdrettsnæringen. Initiativet oppstår i en kontekst der produsentene av"
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -24,45 +49,20 @@
       },
       "score": 10,
       "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/INCAR2-e1796239061492.jpeg"
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/FREYA-REV.png"
     },
     {
       "title": {
-        "es": "Desarrollan PCR que identifica Tenacibaculum finnmarkense y diferencia sus dos variantes genéticas en la salmonicultura mundial",
-        "en": "PCR developed that identifies Tenacibaculum finnmarkense and distinguishes its two genetic variants in global salmon farming",
-        "no": "Utviklet PCR som identifiserer Tenacibaculum finnmarkense og skiller mellom de to genetiske variantene i global lakseoppdrett"
+        "es": "Paulo Palacios de Salmones Antártica: “Los focos que tenemos hoy como compañía son sanitario y nutricional”",
+        "en": "Paulo Palacios of Salmones Antártica: \"Our company's current focus areas are health and nutrition\"",
+        "no": "Paulo Palacios fra Salmones Antártica: «Fokusområdene våre som selskap i dag er helse og ernæring»"
       },
-      "url": "https://infosalmon.cl/desarrollan-pcr-que-identifica-tenacibaculum-finnmarkense/",
-      "date": "Wed, 02 Dec 2026 22:51:38 +0000",
+      "url": "https://www.aqua.cl/387863-2/",
+      "date": "Mon, 07 Dec 2026 09:50:00 +0000",
       "summary": {
-        "es": "La identificación precisa de los agentes bacterianos que afectan a los peces de cultivo es uno de los desafíos permanentes para la sanidad de la salmonicultura. En este escenario, un equipo de investigadores chilenos desarrolló una nueva herramienta molecular capaz de identificar específicamente Tenacibaculum finnmarkense y diferenciar sus dos genomovares, finnmarkense y ulcerans , aportando una alternativa para mejorar la caracterización de este patógeno en la industria del salmón. Este método de diagnóstico es el primero para ser aplicado en este especie y la detección de cada genomovariedad El estudio, publicado en la revista científica Journal of Fish Diseases bajo el título «Multiplex P",
-        "en": "Accurately identifying the bacterial agents that affect farmed fish is one of the ongoing challenges for fish health in salmon farming. Against this backdrop, a team of Chilean researchers developed a new molecular tool able to specifically identify Tenacibaculum finnmarkense and differentiate its two genomovars, finnmarkense and ulcerans, offering an alternative for better characterising this pathogen in the salmon industry. This is the first diagnostic method applied to this species and to the detection of each genomovar. The study, published in the Journal of Fish Diseases under the title «Multiplex P...",
-        "no": "Presis identifisering av bakterielle agens som rammer oppdrettsfisk er en vedvarende utfordring for fiskehelsen i lakseoppdrett. På denne bakgrunn har et team av chilenske forskere utviklet et nytt molekylært verktøy som spesifikt kan identifisere Tenacibaculum finnmarkense og skille mellom de to genomovarene, finnmarkense og ulcerans, og som gir et alternativ for bedre karakterisering av dette patogenet i lakseindustrien. Dette er den første diagnostiske metoden for denne arten og for påvisning av hver genomovar. Studien, publisert i Journal of Fish Diseases med tittelen «Multiplex P..."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "technology",
-      "category_label": {
-        "es": "Tecnologia",
-        "en": "Technology",
-        "no": "Teknologi"
-      },
-      "score": 8,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Ruben-Avendano-2.jpeg"
-    },
-    {
-      "title": {
-        "es": "Director (s) del Sernapesca destaca participación en el XI Congreso Nacional de Acuicultura",
-        "en": "Acting Director of Sernapesca highlights participation in the 11th National Aquaculture Congress",
-        "no": "Fungerende direktør i Sernapesca fremhever deltakelsen på den 11. nasjonale havbrukskongressen"
-      },
-      "url": "https://www.aqua.cl/director-s-del-sernapesca-destaca-participacion-en-el-xi-congreso-nacional-de-acuicultura/",
-      "date": "Thu, 03 Dec 2026 09:49:00 +0000",
-      "summary": {
-        "es": "El Servicio Nacional de Pesca y Acuicultura (Sernapesca) participó en el XI Congreso Nacional de Acuicultura 2026 , instancia en la que presentó los avances del proyecto SVAR (Sistema de Vigilancia, Alerta y Respuesta), iniciativa público-privada orientada a contribuir a la reducción del uso de antimicrobianos en la salmonicultura nacional. La participación del Servicio contempló su presencia en distintos paneles y actividades del encuentro, desarrollado entre el 30 de noviembre y el 2 de diciembre en el Teatro Diego Rivera de Puerto Montt. El congreso, organizado por la Universidad de Chile y la Sociedad Chilena de Acuicultura, convocó a representantes del mundo científico, académico, insti",
-        "en": "Chile's National Fisheries and Aquaculture Service (Sernapesca) took part in the 11th National Aquaculture Congress 2026, where it presented progress on the SVAR project (Surveillance, Alert and Response System), a public-private initiative aimed at helping reduce antimicrobial use in Chilean salmon farming. The Service's participation included several panels and activities at the event, held from 30 November to 2 December at the Teatro Diego Rivera in Puerto Montt. The congress, organised by the University of Chile and the Chilean Aquaculture Society, brought together representatives from the scientific, academic and institutional...",
-        "no": "Chiles nasjonale fiskeri- og havbruksmyndighet (Sernapesca) deltok på den 11. nasjonale havbrukskongressen 2026, der den presenterte fremdriften i SVAR-prosjektet (system for overvåking, varsling og respons), et offentlig-privat initiativ for å bidra til redusert antibiotikabruk i chilensk lakseoppdrett. Myndigheten deltok i flere paneler og aktiviteter under arrangementet, som ble holdt fra 30. november til 2. desember i Teatro Diego Rivera i Puerto Montt. Kongressen, arrangert av Universidad de Chile og Det chilenske havbruksselskapet, samlet representanter fra forskning, akademia og offentlige..."
+        "es": "La empresa Salmones Antártica participó en el XI Congreso Nacional de Acuicultura, realizado la semana pasada en el Teatro Diego Rivera de Puerto Montt, instancia que reunió a representantes del sector productivo y académico. El gerente técnico de Salmones Antártica, Paulo Palacios, participó del panel «Ciencia-Industria», donde identificó los desafíos sanitarios y nutricionales como los principales focos de trabajo de la compañía. En este contexto, mencionó que uno de los principales problemas sanitarios que aún no han logrado resolver es la rickettsial (SRS). Asimismo, destacó la importancia de trabajar en el desarrollo de nuevas plataformas vacunales que permitan proteger a los peces hast",
+        "en": "The company Salmones Antártica participated in the 11th National Aquaculture Congress, held last week at the Diego Rivera Theater in Puerto Montt, which brought together representatives from the production and academic sectors. Salmones Antártica's Technical Manager, Paulo Palacios, took part in the \"Science-Industry\" panel, where he identified health and nutritional challenges as the company's main areas of focus. In this context, he mentioned that one of the main health problems that they have not yet been able to solve is rickettsial disease (SRS). He also stressed the importance of working on the development of new vaccine platforms to protect fish until",
+        "no": "Selskapet Salmones Antártica deltok på den 11. nasjonale akvakulturkongressen, som ble avholdt forrige uke i Teatro Diego Rivera i Puerto Montt, et arrangement som samlet representanter for produksjons- og akademia-sektoren. Den tekniske lederen for Salmones Antártica, Paulo Palacios, deltok i panelet «Vitenskap–industri», der han identifiserte helse- og ernæringsmessige utfordringer som selskapets viktigste arbeidsområder. I denne sammenhengen nevnte han at et av de største helseproblemene de ennå ikke har klart å løse er rickettsial (SRS). Han understreket også viktigheten av å arbeide med utvikling av nye vaksinasjonsplattformer som gjør det mulig å beskytte fisk helt til"
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -73,21 +73,46 @@
         "no": "Bransjenyheter"
       },
       "score": 15,
-      "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Director-s-Sernapesca-2026.png"
+      "cross_source": false,
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/b2b-mg-1024x768-1.jpeg"
     },
     {
       "title": {
-        "es": "Virus ISA: los factores que hoy mantienen en alerta a la industria del salmón",
-        "en": "ISA virus: the factors keeping the salmon industry on alert today",
-        "no": "ILA-virus: faktorene som i dag holder lakseindustrien i beredskap"
+        "es": "Nutrición funcional: Aqua Health+ propone fortalecer la bioresiliencia del salmón frente a los desafíos del cultivo",
+        "en": "Functional nutrition: Aqua Health+ aims to strengthen the bio-resilience of salmon in the face of farming challenges",
+        "no": "Funksjonell ernæring: Aqua Health+ foreslår å styrke lakseoppdrettets bioresiliens overfor utfordringene ved oppdrett"
       },
-      "url": "https://www.aqua.cl/virus-isa-los-factores-que-hoy-mantienen-en-alerta-a-la-industria-del-salmon/",
-      "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "url": "https://infosalmon.cl/bioresiliencia-salmon-nutricion-funcional/",
+      "date": "Sun, 06 Dec 2026 23:54:39 +0000",
       "summary": {
-        "es": "En la segunda jornada del XI Congreso Nacional de Acuicultura 2026, realizada ayer martes, en Puerto Montt, se desarrolló la sesión especial titulado «Vigilancia, bioseguridad y gestión del riesgo frente al virus ISA», un conversatorio moderado por Marcela Lara, del Consejo del Salmón, que reunió a representantes del sector público y privado, incluyendo a la industria salmonicultora, empresas productoras y proveedores. En la ocasión, el subgerente de Salud de Camanchaca, Francisco Vallejos, mencionó que “creo que es muy importante mantener esta vigilancia activa, ir reconociendo sintomatología y, por supuesto, generar las alertas muy temprano”. Asimismo, destacó la relación público-privada, ",
-        "en": "On the second day of the 11th National Aquaculture Congress 2026, held yesterday (Tuesday) in Puerto Montt, a special session titled «Surveillance, biosecurity and risk management against the ISA virus» took place. The discussion, moderated by Marcela Lara of the Salmon Council, brought together public and private sector representatives, including the salmon farming industry, producers and suppliers. Francisco Vallejos, Deputy Health Manager at Camanchaca, said: “I think it is very important to maintain this active surveillance, keep recognising symptoms and, of course, raise alerts very early.” He also highlighted the public-private relationship...",
-        "no": "På den andre dagen av den 11. nasjonale havbrukskongressen 2026, holdt i går tirsdag i Puerto Montt, ble det arrangert en spesialsesjon med tittelen «Overvåking, biosikkerhet og risikostyring mot ILA-virus». Samtalen ble ledet av Marcela Lara fra Consejo del Salmón og samlet representanter fra offentlig og privat sektor, blant annet lakseoppdrettsnæringen, produsenter og leverandører. Francisco Vallejos, assisterende helsesjef i Camanchaca, sa: “Jeg mener det er svært viktig å opprettholde denne aktive overvåkingen, gjenkjenne symptomer og selvsagt varsle svært tidlig.” Han fremhevet også det offentlig-private samarbeidet..."
+        "es": "Fortalecer la capacidad de los salmones para responder a ambientes de cultivo cada vez más exigentes mediante el acondicionamiento nutricional fue el eje de la propuesta presentada por Aqua Health+ by MNL Group durante el XI Congreso Nacional de Acuicultura , realizado entre el 30 de noviembre y el 2 de diciembre en Puerto Montt. A través de una estrategia basada en microingredientes funcionales de origen natural , la compañía busca promover la bioresiliencia de los peces desde un enfoque preventivo y complementario a las herramientas convencionales de manejo sanitario y productivo . Organizado por la Universidad de Chile, a través de sus facultades de Ciencias Veterinarias y Pecuarias y de ",
+        "en": "Strengthening salmon's ability to respond to increasingly demanding farming environments through nutritional conditioning was the focus of the proposal presented by Aqua Health+ by MNL Group at the 11th National Aquaculture Congress, held from November 30 to December 2 in Puerto Montt. Through a strategy based on functional microingredients of natural origin, the company seeks to promote the bioresilience of fish from a preventive approach that complements conventional health and production management tools. Organized by the University of Chile, through its Faculties of Veterinary and Animal Sciences and",
+        "no": "Å styrke laksens evne til å reagere på stadig mer krevende oppdrettsmiljøer gjennom ernæringsmessig tilpasning var hovedfokuset i forslaget som ble presentert av Aqua Health+ by MNL Group under den 11. nasjonale akvakulturkongressen, avholdt fra 30. november til 2. desember i Puerto Montt. Gjennom en strategi basert på funksjonelle mikroingredienser av naturlig opprinnelse ønsker selskapet å fremme fiskens bioresiliens ut fra en forebyggende tilnærming som utfyller de konvensjonelle verktøyene for helse- og produksjonsstyring. Arrangert av Universitetet i Chile, gjennom dets fakulteter for veterinær- og husdyrvitenskap og"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 15,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Carolina-San-Martin-2-1024x576.png"
+    },
+    {
+      "title": {
+        "es": "Magallanes: Río Verde albergó Tercera Sesión anual del Plan Salmón 2050",
+        "en": "Magallanes: Río Verde hosted the Third Annual Session of the Salmon 2050 Plan",
+        "no": "Magallanes: Río Verde var vertskap for det tredje årlige møtet i Plan Salmón 2050"
+      },
+      "url": "https://www.aqua.cl/magallanes-rio-verde-albergo-tercera-sesion-2026-del-plan-salmon-2050/",
+      "date": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "summary": {
+        "es": "La comuna de Río Verde (región de Magallanes y de la Antártica Chilena), fue sede de la Tercera Sesión 2026 del Plan Salmón 2050. La jornada se desarrolló en Villa Ponsomby y convocó a autoridades, parlamentarios, representantes de gremios, trabajadores, pescadores artesanales, ganaderos y prestadores de servicios vinculados a la actividad productiva del sur austral. La instancia fue organizada por la Ilustre Municipalidad de Río Verde, en conjunto con la Ilustre Municipalidad de Puerto Montt, encabezada por el alcalde Rodrigo Wainraihgt. Su objetivo fue generar un espacio de diálogo y trabajo en torno a los principales desafíos estratégicos de la salmonicultura y su vinculación con el desar",
+        "en": "The municipality of Río Verde (Magallanes and Chilean Antarctic Region) hosted the Third Session 2026 of the Salmon 2050 Plan. The event was held in Villa Ponsomby and brought together authorities, parliamentarians, representatives of trade associations, workers, small-scale fishermen, livestock farmers, and service providers linked to productive activity in the southernmost region of Chile. The event was organized by the Municipality of Río Verde, together with the Municipality of Puerto Montt, led by Mayor Rodrigo Wainraihgt. Its objective was to create a space for dialogue and work on the main strategic challenges of salmon farming and its connection with development.",
+        "no": "Kommunen Río Verde (regionen Magallanes og den chilenske Antarktis) var vertskap for det tredje møtet i 2026 for Plan Salmón 2050. Møtet fant sted i Villa Ponsomby og samlet myndigheter, parlamentsmedlemmer, representanter for fagforeninger, arbeidere, småskalafiskere, husdyroppdrettere og tjenesteleverandører knyttet til produksjonsvirksomheten i det sørlige Chile. Arrangementet ble organisert av Río Verdes kommune, sammen med Puerto Montts kommune, ledet av ordfører Rodrigo Wainraihgt. Målet var å skape et rom for dialog og arbeid rundt de viktigste strategiske utfordringene innen lakseoppdrett og dets tilknytning til utvikling."
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -97,125 +122,150 @@
         "en": "Industry & General",
         "no": "Bransjenyheter"
       },
-      "score": 15,
+      "score": 13,
       "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/B2B-MG-Conversatorio-ISA-3-1024x768.jpeg"
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Alcaldesa-RioVerde-TatianaVelasquez-1-576x1024.jpg"
     },
     {
       "title": {
-        "es": "Debaten sobre urgencia de nuevas vacunas que protejan al salmón hasta su cosecha y el rol del coho",
-        "en": "Debate on the urgent need for new vaccines that protect salmon through to harvest, and the role of coho",
-        "no": "Debatt om det akutte behovet for nye vaksiner som beskytter laksen helt frem til slakt, og om coholaksens rolle"
+        "es": "EREDE 2026: Consejo del Salmón destaca el encadenamiento nacional de la salmonicultura",
+        "en": "EREDE 2026: The Salmon Council highlights the national salmon farming value chain",
+        "no": "EREDE 2026: Lakserådet fremhever den nasjonale verdikjeden innen lakseoppdrett"
       },
-      "url": "https://www.salmonexpert.cl/congreso-nacional-de-acuicultura-cooperacion-ciencia-industria-salmonicultura/debaten-sobre-urgencia-de-nuevas-vacunas-que-protejan-al-salmon-hasta-su-cosecha-y-el-rol-del-coho/2218401",
-      "date": "",
+      "url": "https://www.mundoacuicola.cl/new/erede-2026-consejo-del-salmon-destaca-el-encadenamiento-nacional-de-la-salmonicultura-y-su-aporte-al-desarrollo-del-biobio/",
+      "date": "Fri, 04 Dec 2026 13:18:16 +0000",
       "summary": {
-        "es": "El XI Congreso Nacional de Acuicultura reúne durante estos días en Puerto Montt a la comunidad científica y al sector productivo, con énfasis en la investigación aplicada, la sostenibilidad y la innovación.",
-        "en": "The 11th National Aquaculture Congress is bringing the scientific community and the productive sector together in Puerto Montt these days, with an emphasis on applied research, sustainability and innovation.",
-        "no": "Den 11. nasjonale havbrukskongressen samler i disse dager forskningsmiljøet og næringen i Puerto Montt, med vekt på anvendt forskning, bærekraft og innovasjon."
-      },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 11,
-      "cross_source": false,
-      "image": "https://image.salmonexpert.cl/2218430.jpg?imageId=2218430&x=0&y=7.57&cropw=100&croph=84.87&panox=0&panoy=7.57&panow=100&panoh=84.87&width=1200&height=683"
-    },
-    {
-      "title": {
-        "es": "Genética, nutrición funcional y gobernanza ecosistémica marcan el segundo día del XI Congreso Nacional de Acuicultura",
-        "en": "Genetics, functional nutrition and ecosystem governance define day two of the 11th National Aquaculture Congress",
-        "no": "Genetikk, funksjonell ernæring og økosystemforvaltning preget dag to av den 11. nasjonale havbrukskongressen"
-      },
-      "url": "https://infosalmon.cl/genetica-nutricion-gobernanza-segundo-dia-xi-congreso-nacional-acuicultura/",
-      "date": "Thu, 03 Dec 2026 03:42:42 +0000",
-      "summary": {
-        "es": "La segunda jornada del XI Congreso Nacional de Acuicultura en el Teatro Diego Rivera de Puerto Montt, contó con una programación enfocada en el mejoramiento genético, las estrategias nutricionales para la salud de los peces y la sostenibilidad ambiental de los cultivos. Genética y biotecnología El bloque matinal de Genética y Biotecnología abrió con la charla magistral del profesor emérito de la Universidad de Chile, Dr. Roberto Neira, quien repasó más de tres décadas de mejoramiento genético acuícola en el país, destacando que Chile fue pionero mundial en aplicar marcaje individual (PIT-tags) y modelos BLUP desde los años noventa hasta evolucionar hacia la selección genómica y la edición ge",
-        "en": "The second day of the 11th National Aquaculture Congress at the Teatro Diego Rivera in Puerto Montt featured a programme focused on genetic improvement, nutritional strategies for fish health and the environmental sustainability of farming. Genetics and biotechnology: the morning Genetics and Biotechnology block opened with a keynote lecture by Dr. Roberto Neira, professor emeritus at the University of Chile, who reviewed more than three decades of aquaculture breeding in the country, noting that Chile was a world pioneer in applying individual tagging (PIT tags) and BLUP models from the 1990s before moving on to genomic selection and gene editing...",
-        "no": "Den andre dagen av den 11. nasjonale havbrukskongressen i Teatro Diego Rivera i Puerto Montt hadde et program med vekt på genetisk forbedring, ernæringsstrategier for fiskehelse og miljømessig bærekraft i oppdrettet. Genetikk og bioteknologi: Formiddagsblokken om genetikk og bioteknologi åpnet med et hovedforedrag av professor emeritus ved Universidad de Chile, dr. Roberto Neira, som gikk gjennom mer enn tre tiår med avlsarbeid i havbruk i landet, og fremhevet at Chile var verdensledende i bruk av individuell merking (PIT-tags) og BLUP-modeller fra 1990-tallet, før utviklingen gikk mot genomisk seleksjon og genredigering..."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 11,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Dr-roberto-Neira.jpeg"
-    },
-    {
-      "title": {
-        "es": "Embajador de Noruega aborda financiamiento a investigación DARKLAX: “Conozco el proyecto, pero no sus detalles”",
-        "en": "Norwegian ambassador addresses funding of DARKLAX research: “I know the project, but not its details”",
-        "no": "Norges ambassadør om finansieringen av DARKLAX-forskningen: «Jeg kjenner prosjektet, men ikke detaljene»"
-      },
-      "url": "https://infosalmon.cl/noruega-darklax-salmonicultura-chilena/",
-      "date": "Thu, 03 Dec 2026 04:41:41 +0000",
-      "summary": {
-        "es": "Mientras Noruega busca fortalecer su presencia empresarial, tecnológica y científica en la salmonicultura chilena , el financiamiento público de ese país a investigaciones que cuestionan el desarrollo de la industria nacional ha abierto un nuevo debate en torno a la relación bilateral. En una entrevista concedida a Diario Financiero , publicada este miércoles 2 de diciembre, el embajador de Noruega en Chile, Per Anders Nilsen, abordó la controversia en torno al proyecto Darklax , defendiendo la independencia académica de la iniciativa, aunque reconociendo que desconoce sus detalles. La investigación, denominada El lado oscuro de la sostenibilidad: Noruega y el auge y la caída de la salmonicu",
-        "en": "While Norway seeks to strengthen its business, technological and scientific presence in Chilean salmon farming, that country's public funding of research questioning the development of the Chilean industry has opened a new debate on the bilateral relationship. In an interview with Diario Financiero, published on Wednesday 2 December, Norway's ambassador to Chile, Per Anders Nilsen, addressed the controversy surrounding the Darklax project, defending the initiative's academic independence while acknowledging that he does not know its details. The research, titled The Dark Side of Sustainability: Norway and the Rise and Fall of Salmon Farming...",
-        "no": "Samtidig som Norge søker å styrke sin næringsmessige, teknologiske og vitenskapelige tilstedeværelse i chilensk lakseoppdrett, har norsk offentlig finansiering av forskning som stiller spørsmål ved utviklingen av den chilenske næringen åpnet en ny debatt om det bilaterale forholdet. I et intervju med Diario Financiero, publisert onsdag 2. desember, kommenterte Norges ambassadør i Chile, Per Anders Nilsen, kontroversen rundt Darklax-prosjektet. Han forsvarte initiativets akademiske uavhengighet, men erkjente at han ikke kjenner detaljene. Forskningsprosjektet, med tittelen Bærekraftens mørke side: Norge og lakseoppdrettets fremvekst og fall..."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": true,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/05/PER-ANDERS-NILSEN.jpeg"
-    },
-    {
-      "title": {
-        "es": "Alejandro Clément: “La principal lección de la crisis de 2016 se resume en tres M: monitoreo, mitigación y manejo”",
-        "en": "Alejandro Clément: “The main lesson of the 2016 crisis comes down to three Ms: monitoring, mitigation and management”",
-        "no": "Alejandro Clément: «Den viktigste lærdommen fra krisen i 2016 kan oppsummeres i tre M-er: monitorering, mitigering og management»"
-      },
-      "url": "https://infosalmon.cl/alejandro-clement-la-principal-leccion-de-la-crisis-de-2016/",
-      "date": "Wed, 02 Dec 2026 22:47:44 +0000",
-      "summary": {
-        "es": "La crisis de floraciones algales nocivas (FAN) de 2016 dejó una profunda huella en la salmonicultura chilena. Las pérdidas económicas y la mortalidad masiva de peces evidenciaron la vulnerabilidad de la actividad frente a fenómenos oceanográficos y ambientales, pero también impulsaron una transformación en las capacidades de monitoreo, investigación y gestión de riesgos. A una década de aquel episodio, la industria cuenta con herramientas científicas y tecnológicas que permiten comprender mejor estos eventos y avanzar hacia una mayor capacidad de anticipación. Así lo plantea Alejandro Clément, gerente general de Plancton Andino, quien, en el marco del libro Historia de la Salmonicultura Chil",
-        "en": "The 2016 harmful algal bloom (HAB) crisis left a deep mark on Chilean salmon farming. The economic losses and mass fish mortality exposed the activity's vulnerability to oceanographic and environmental phenomena, but they also drove a transformation in monitoring, research and risk management capabilities. A decade on, the industry has scientific and technological tools that allow a better understanding of these events and progress towards a greater capacity for anticipation. This is the view of Alejandro Clément, general manager of Plancton Andino, who, as part of the book History of Chilean Salmon Farming...",
-        "no": "Krisen med skadelige algeoppblomstringer i 2016 satte dype spor i chilensk lakseoppdrett. De økonomiske tapene og den massive fiskedødeligheten viste hvor sårbar næringen er for oseanografiske og miljømessige fenomener, men de drev også frem en omstilling innen overvåking, forskning og risikostyring. Et tiår senere har næringen vitenskapelige og teknologiske verktøy som gir bedre forståelse av slike hendelser og større evne til å forutse dem. Det mener Alejandro Clément, administrerende direktør i Plancton Andino, som i forbindelse med boken Historien om chilensk lakseoppdrett..."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2025/10/DSC08331-scaled-e1761780482210.jpg"
-    },
-    {
-      "title": {
-        "es": "Camanchaca: Resultados primeros nueve meses 2026",
-        "en": "Camanchaca: results for the first nine months of 2026",
-        "no": "Camanchaca: resultater for de første ni månedene av 2026"
-      },
-      "url": "https://www.mundoacuicola.cl/new/camanchaca-resultados-primeros-nueve-meses-2026/",
-      "date": "Thu, 03 Dec 2026 11:24:07 +0000",
-      "summary": {
-        "es": "El Niño ha causado una reducción de 40% de las capturas pelágicas propias y de terceros procesadas en las plantas de la Compañía. Aun así, los resultados estuvieron favorecidos por mayores precios de los productos pesqueros y el buen desempeño del negocio de mejillones. Los ingresos consolidados crecieron 4% alcanzando US$ 685 millones, mientras que el EBITDA alcanzó US$ 157 millones. La entrada Camanchaca: Resultados primeros nueve meses 2026 se publicó primero en Mundoacuicola .",
-        "en": "El Niño caused a 40% drop in the company's own and third-party pelagic catches processed at its plants. Even so, results were supported by higher prices for fishery products and the strong performance of the mussel business. Consolidated revenue grew 4% to US$685 million, while EBITDA reached US$157 million.",
-        "no": "El Niño førte til en nedgang på 40 % i egne og innkjøpte pelagiske fangster som ble bearbeidet ved selskapets anlegg. Likevel ble resultatene styrket av høyere priser på fiskeriprodukter og god utvikling i blåskjellvirksomheten. Konsoliderte inntekter økte med 4 % til 685 millioner USD, mens EBITDA nådde 157 millioner USD."
+        "es": "Durante el encuentro empresarial, Loreto Seguel relevó el alcance nacional de la cadena de valor de la industria del salmón y abordó la importancia de articular las capacidades de los sectores estratégicos de Chile para impulsar el crecimiento económico, la inversión y el empleo. La entrada EREDE 2026: Consejo del Salmón destaca el encadenamiento nacional de la salmonicultura se publicó primero en Mundoacuicola .",
+        "en": "During the business meeting, Loreto Seguel highlighted the national scope of the salmon industry's value chain and addressed the importance of coordinating the capabilities of Chile's strategic sectors to drive economic growth, investment, and employment. The article \"EREDE 2026: The Salmon Council highlights the national salmon farming value chain\" was first published on Mundoacuicola.",
+        "no": "Under næringslivstreffet fremhevet Loreto Seguel den nasjonale rekkevidden til lakseindustriens verdikjede og tok opp viktigheten av å samordne kapasiteten til Chiles strategiske sektorer for å fremme økonomisk vekst, investeringer og sysselsetting. Artikkelen EREDE 2026: Lakserådet fremhever den nasjonale verdikjeden innen lakseoppdrett ble først publisert på Mundoacuicola."
       },
       "source": "Mundo Acuicola",
       "source_id": "mundoacuicola",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/original-AF76D9E6-701F-4CA1-95F9-20963D1FF829.jpeg"
+    },
+    {
+      "title": {
+        "es": "Del cultivo a la cosmética: ULagos busca convertir al salmón coho chileno en una fuente de ADN de alto valor comercial",
+        "en": "From farming to cosmetics: ULagos seeks to turn Chilean coho salmon into a source of DNA with high commercial value",
+        "no": "Fra oppdrett til kosmetikk: ULagos ønsker å gjøre chilensk sølvlaks til en kilde til DNA med høy kommersiell verdi"
+      },
+      "url": "https://infosalmon.cl/ulagos-adn-salmon-coho-cosmetica/",
+      "date": "Fri, 04 Dec 2026 16:41:22 +0000",
+      "summary": {
+        "es": "Mientras el ADN de salmón gana terreno en la industria cosmética y la medicina regenerativa , una investigación desarrollada en el sur de Chile busca aprovechar esta tendencia desde su origen productivo. La Universidad de Los Lagos (ULagos) impulsa SalmonCare, un proyecto que busca desarrollar una fuente estandarizada de material biológico a partir del salmón coho (Oncorhynchus kisutch). Podría abrir una nueva línea de negocios para la salmonicultura, más allá de los alimentos. La iniciativa apunta a obtener materia prima para elaborar polidesoxirribonucleótidos (PDRN). Son fragmentos purificados de ADN que han despertado interés por sus posibles usos en la regeneración de tejidos y el cuida",
+        "en": "While salmon DNA is gaining ground in the cosmetics industry and regenerative medicine, research carried out in southern Chile seeks to take advantage of this trend from its production source. The University of Los Lagos (ULagos) is promoting SalmonCare, a project that aims to develop a standardized source of biological material from coho salmon (Oncorhynchus kisutch). It could open up a new line of business for salmon farming, beyond food. The initiative aims to obtain raw material for the production of polydeoxyribonucleotides (PDRN). These are purified DNA fragments that have attracted interest for their potential uses in tissue regeneration and skin care.",
+        "no": "Mientras el ADN de salmón gana terreno en la industria cosmética y la medicina regenerativa , una investigación desarrollada en el sur de Chile busca aprovechar esta tendencia desde su origen productivo. La Universidad de Los Lagos (ULagos) impulsa SalmonCare, un proyecto que busca desarrollar una fuente estandarizada de material biológico a partir del salmón coho (Oncorhynchus kisutch). Podría abrir una nueva línea de negocios para la salmonicultura, más allá de los alimentos. La iniciativa apunta a obtener materia prima para elaborar polidesoxirribonucleótidos (PDRN). Son fragmentos purificados de ADN que han despertado interés por sus posibles usos en la regeneración de tejidos y el cuida"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/08365200-8F68-4371-ADA0-3695E190C741-1024x683.png"
+    },
+    {
+      "title": {
+        "es": "En Quellón realizan simulacro por mortalidad masiva de salmones",
+        "en": "Quellón holds drill for mass salmon mortality",
+        "no": "I Quellón gjennomfører de en øvelse knyttet til massedød blant laks"
+      },
+      "url": "https://www.aqua.cl/en-quellon-realizan-simulacro-por-mortalidad-masiva-de-salmones/",
+      "date": "Mon, 07 Dec 2026 09:47:00 +0000",
+      "summary": {
+        "es": "La Capitanía de Puerto de Quellón lideró un simulacro de mortalidad masiva de peces en el centro de cultivo Yatac, ubicado en el canal San Pedro, perteneciente a AquaChile. El ejercicio fue supervisado por la Gobernación Marítima de Castro y tuvo como objetivo fortalecer la preparación ante eventuales emergencias ambientales vinculadas a la actividad acuícola. La actividad se desarrolló entre las 09:00 y las 13:30 horas y contó con 45 participantes. Entre ellos se encontraban 30 trabajadores de AquaChile, dos funcionarios del Servicio Nacional de Pesca y Acuicultura (Sernapesca), un representante de la autoridad sanitaria y 12 efectivos de la autoridad marítima. Estos últimos correspondieron",
+        "en": "The Quellón Port Authority led a mass fish mortality drill at the Yatac farming center, located in the San Pedro Channel and owned by AquaChile. The exercise was supervised by the Maritime Authority of Castro and aimed to strengthen preparedness for potential environmental emergencies related to aquaculture activities. The activity took place between 9:00 a.m. and 1:30 p.m. and had 45 participants. Among them were 30 AquaChile employees, two officials from the National Fisheries and Aquaculture Service (Sernapesca), a representative of the health authority, and 12 members of the maritime authority. The latter corresponded to",
+        "no": "La Capitanía de Puerto de Quellón lideró un simulacro de mortalidad masiva de peces en el centro de cultivo Yatac, ubicado en el canal San Pedro, perteneciente a AquaChile. El ejercicio fue supervisado por la Gobernación Marítima de Castro y tuvo como objetivo fortalecer la preparación ante eventuales emergencias ambientales vinculadas a la actividad acuícola. La actividad se desarrolló entre las 09:00 y las 13:30 horas y contó con 45 participantes. Entre ellos se encontraban 30 trabajadores de AquaChile, dos funcionarios del Servicio Nacional de Pesca y Acuicultura (Sernapesca), un representante de la autoridad sanitaria y 12 efectivos de la autoridad marítima. Estos últimos correspondieron"
+      },
+      "source": "AQUA",
+      "source_id": "aquacl",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 10,
+      "cross_source": true,
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Simulacro-FAN-Armada-AquaChile-4-643x1024.jpeg"
+    },
+    {
+      "title": {
+        "es": "Bioled cumple 20 años: de Puerto Montt a tres continentes con innovación en fotoperíodo para la salmonicultura",
+        "en": "Bioled turns 20: From Puerto Montt to three continents with innovation in photoperiods for salmon farming",
+        "no": "Bioled fyller 20 år: Fra Puerto Montt til tre kontinenter med innovasjon innen fotoperiode for lakseoppdrett"
+      },
+      "url": "https://infosalmon.cl/bioled-cumple-20-anos-de-puerto-montt-a-tres-continentes-con-innovacion-en-fotoperiodo-para-la-salmonicultura/",
+      "date": "Mon, 07 Dec 2026 00:10:45 +0000",
+      "summary": {
+        "es": "Desde sus orígenes en Puerto Montt en 2006 hasta consolidar su presencia en mercados de América, Europa y Oceanía, Bioled Photoperiod ha construido una trayectoria marcada por la investigación científica y el desarrollo de tecnologías de fotoperíodo para la salmonicultura . La compañía celebró sus 20 años de historia el jueves 3 de diciembre, a bordo del crucero Skorpios II, en un encuentro que reunió a representantes de la industria, proveedores y colaboradores, y que permitió repasar los hitos de su crecimiento y proyectar los desafíos de una nueva etapa de internacionalización. Uno de los momentos más significativos de la velada estuvo protagonizado por los tres socios fundadores de la co",
+        "en": "From its origins in Puerto Montt in 2006 to establishing its presence in markets in the Americas, Europe and Oceania, Bioled Photoperiod has built a track record marked by scientific research and the development of photoperiod technologies for salmon farming. The company celebrated its 20th anniversary on Thursday, December 3, aboard the Skorpios II cruise ship, at an event that brought together representatives from the industry, suppliers, and partners, and that provided an opportunity to review the milestones of its growth and to look ahead to the challenges of a new phase of international expansion. One of the most significant moments of the evening featured the three founding partners of the company.",
+        "no": "Desde sus orígenes en Puerto Montt en 2006 hasta consolidar su presencia en mercados de América, Europa y Oceanía, Bioled Photoperiod ha construido una trayectoria marcada por la investigación científica y el desarrollo de tecnologías de fotoperíodo para la salmonicultura . La compañía celebró sus 20 años de historia el jueves 3 de diciembre, a bordo del crucero Skorpios II, en un encuentro que reunió a representantes de la industria, proveedores y colaboradores, y que permitió repasar los hitos de su crecimiento y proyectar los desafíos de una nueva etapa de internacionalización. Uno de los momentos más significativos de la velada estuvo protagonizado por los tres socios fundadores de la co"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 9,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/bioled-20-anos-aniversario-puerto-montt-scaled-e1796601796925.jpg"
+    },
+    {
+      "title": {
+        "es": "Última semana de noviembre: precio de exportación del salmón noruego sube 1,3%",
+        "en": "Last week of November: Norwegian salmon export price up 1.3%",
+        "no": "Siste uke i november: Eksportprisen på norsk laks stiger med 1,3 %"
+      },
+      "url": "https://infosalmon.cl/precio-de-exportacion-del-salmon-noruego/",
+      "date": "Fri, 04 Dec 2026 16:33:02 +0000",
+      "summary": {
+        "es": "El mercado internacional del salmón noruego registró un nuevo incremento en sus precios durante la última semana de noviembre. Entre el 23 y el 29 de noviembre de 2026, el valor promedio de exportación del salmón fresco se situó en NOK 77,17 (US$7,83) por kilo, lo que representa un alza de 1,3% respecto de los siete días anteriores. De acuerdo con las estadísticas publicadas el 2 de diciembre por Statistics Norway (SSB), este comportamiento estuvo acompañado de un incremento en los volúmenes comercializados. Durante el período analizado, Noruega exportó 26.372 toneladas de salmón fresco, un 2,4% más que las 25.761 toneladas registradas entre el 16 y el 22 de noviembre. Las cifras muestran as",
+        "en": "The international market for Norwegian salmon saw a further increase in prices during the last week of November. Between November 23 and 29, 2026, the average export value of fresh salmon stood at NOK 77.17 (US$7.83) per kilo, up 1.3% from the previous seven days. According to statistics published on December 2 by Statistics Norway (SSB), this trend was accompanied by an increase in sales volumes. During the period analyzed, Norway exported 26,372 tons of fresh salmon, 2.4% more than the 25,761 tons recorded between November 16 and 22. The figures show that",
+        "no": "El mercado internacional del salmón noruego registró un nuevo incremento en sus precios durante la última semana de noviembre. Entre el 23 y el 29 de noviembre de 2026, el valor promedio de exportación del salmón fresco se situó en NOK 77,17 (US$7,83) por kilo, lo que representa un alza de 1,3% respecto de los siete días anteriores. De acuerdo con las estadísticas publicadas el 2 de diciembre por Statistics Norway (SSB), este comportamiento estuvo acompañado de un incremento en los volúmenes comercializados. Durante el período analizado, Noruega exportó 26.372 toneladas de salmón fresco, un 2,4% más que las 25.761 toneladas registradas entre el 16 y el 22 de noviembre. Las cifras muestran as"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "market",
+      "category_label": {
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
+      },
+      "score": 16,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/chart-1-export-price-of.png"
+    },
+    {
+      "title": {
+        "es": "Yanmar concreta la adquisición de AKVA group y refuerza su apuesta por la acuicultura global",
+        "en": "Yanmar finalizes the acquisition of AKVA group and strengthens its commitment to global aquaculture",
+        "no": "Yanmar konkretiserer oppkjøpet av AKVA group og styrker sin satsing på globalt havbruk"
+      },
+      "url": "https://infosalmon.cl/yanmar-concreta-adquisicion-akva-group-acuicultura/",
+      "date": "Fri, 04 Dec 2026 16:35:23 +0000",
+      "summary": {
+        "es": "La corporación japonesa Yanmar Holdings Co., Ltd. anunció este viernes 4 de diciembre de 2026 el cierre definitivo de la adquisición de AKVA group ASA . La operación se concretó bajo los términos de la oferta pública voluntaria en efectivo recomendada por el directorio de la firma noruega y ejecutada a través de Pontos Bidco AS, sociedad noruega controlada indirectamente por Yanmar. Con el término de este proceso, AKVA group dejará de cotizar en bolsa (iniciando además su transición societaria de ASA a AS) para integrarse al Grupo Yanmar como un propietario industrial de largo plazo, respetando su base de negocios y su marca comercial. Sinergia tecnológica y expansión hacia Asia La adquisici",
+        "en": "The Japanese corporation Yanmar Holdings Co., Ltd. announced on Friday, December 4, 2020, the final closing of the acquisition of AKVA group ASA. The transaction was completed under the terms of the voluntary public cash offer recommended by the Norwegian company's board of directors and executed through Pontos Bidco AS, a Norwegian company indirectly controlled by Yanmar. At the end of this process, AKVA group will no longer be listed on the stock exchange (and will also begin its corporate transition from ASA to AS) in order to become part of the Yanmar Group as a long-term industrial owner, respecting its business base and its brand name. Technological synergy and expansion into Asia The acquisition",
+        "no": "La corporación japonesa Yanmar Holdings Co., Ltd. anunció este viernes 4 de diciembre de 2026 el cierre definitivo de la adquisición de AKVA group ASA . La operación se concretó bajo los términos de la oferta pública voluntaria en efectivo recomendada por el directorio de la firma noruega y ejecutada a través de Pontos Bidco AS, sociedad noruega controlada indirectamente por Yanmar. Con el término de este proceso, AKVA group dejará de cotizar en bolsa (iniciando además su transición societaria de ASA a AS) para integrarse al Grupo Yanmar como un propietario industrial de largo plazo, respetando su base de negocios y su marca comercial. Sinergia tecnológica y expansión hacia Asia La adquisici"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
       "category": "market",
       "category_label": {
         "es": "Mercado",
@@ -224,82 +274,32 @@
       },
       "score": 14,
       "cross_source": false,
-      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/05/SalmonesCamanchacaCifras.jpg"
+      "image": "https://infosalmon.cl/wp-content/uploads/2025/11/DSC01124-scaled.jpg"
     },
     {
       "title": {
-        "es": "Perú obtiene por primera vez acceso a China para su harina de anchoveta blanca",
-        "en": "Peru gains access to China for its white anchovy meal for the first time",
-        "no": "Peru får for første gang tilgang til Kina for sitt mel av hvit ansjos"
+        "es": "Trabajadores salmoneros denuncian que ONG responden a intereses económicos extranjeros y exigen transparentar su financiamiento",
+        "en": "Salmon workers report that NGOs are responding to foreign economic interests and demand transparency regarding their funding",
+        "no": "Laksearbeidere hevder at frivillige organisasjoner tjener utenlandske økonomiske interesser og krever åpenhet rundt finansieringen deres"
       },
-      "url": "https://www.aqua.cl/peru-obtiene-por-primera-vez-acceso-a-china-para-su-harina-de-anchoveta-blanca/",
-      "date": "Wed, 02 Dec 2026 15:00:00 +0000",
+      "url": "https://www.mundoacuicola.cl/new/trabajadores-salmoneros-denuncian-que-ong-responden-a-intereses-economicos-extranjeros-y-exigen-transparentar-su-financiamiento/",
+      "date": "Fri, 04 Dec 2026 14:28:18 +0000",
       "summary": {
-        "es": "Perú obtuvo por primera vez la autorización para exportar a China harina de pescado elaborada a partir de anchoveta blanca ( Anchoa nasus ), también conocida como samasa. La habilitación amplía la oferta pesquera peruana en uno de sus principales mercados internacionales, donde el país ya comercializa harina y aceite de pescado, además de productos pesqueros y acuícolas congelados. El acceso fue resultado de las gestiones del Ministerio de la Producción de Perú (Produce), a través de la Autoridad Nacional de Sanidad e Inocuidad en Pesca y Acuicultura (Sanipes), ante la Administración General de Aduanas de la República Popular China (GACC). Condiciones sanitarias para exportar harina de ancho",
-        "en": "Peru has for the first time obtained authorisation to export to China fishmeal made from white anchovy (Anchoa nasus), also known as samasa. The approval broadens Peru's fishery offering in one of its main international markets, where the country already sells fishmeal and fish oil as well as frozen fishery and aquaculture products. Access was the result of efforts by Peru's Ministry of Production (Produce), through the National Fisheries and Aquaculture Health and Safety Authority (Sanipes), before the General Administration of Customs of the People's Republic of China (GACC). Sanitary conditions for exporting anchovy meal...",
-        "no": "Peru har for første gang fått tillatelse til å eksportere fiskemel laget av hvit ansjos (Anchoa nasus), også kjent som samasa, til Kina. Godkjenningen utvider Perus sjømattilbud i et av landets viktigste internasjonale markeder, der det allerede selger fiskemel og fiskeolje samt frosne fiskeri- og havbruksprodukter. Tilgangen kom etter arbeid fra Perus produksjonsdepartement (Produce), via Den nasjonale myndigheten for helse og mattrygghet i fiskeri og havbruk (Sanipes), overfor Kinas generaltolladministrasjon (GACC). Sanitære vilkår for eksport av ansjosmel..."
+        "es": "Alejandro Santibáñez, presidente de la Multisindical de Trabajadores Salmoneros, advirtió ante la Comisión de Medio Ambiente de la Cámara que organizaciones ambientalistas estarían siendo utilizadas para promover intereses económicos de otros países, pensando en un conservacionismo que elimina y hace desaparecer a las salmoneras con consecuencias para la soberanía, la inversión y el empleo en Chile. La entrada Trabajadores salmoneros denuncian que ONG responden a intereses económicos extranjeros y exigen transparentar su financiamiento se publicó primero en Mundoacuicola .",
+        "en": "Alejandro Santibáñez, President of the Multisindical de Trabajadores Salmoneros (Multisindical of Salmon Workers), warned the Chamber's Environment Committee that environmental organizations were being used to promote the economic interests of other countries, with a view to conservationism that eliminates and wipes out salmon farms, with consequences for sovereignty, investment, and employment in Chile. The article \"Salmon workers denounce that NGOs are responding to foreign economic interests and demand transparency regarding their funding\" was first published on Mundoacuicola.",
+        "no": "Alejandro Santibáñez, presidente de la Multisindical de Trabajadores Salmoneros, advirtió ante la Comisión de Medio Ambiente de la Cámara que organizaciones ambientalistas estarían siendo utilizadas para promover intereses económicos de otros países, pensando en un conservacionismo que elimina y hace desaparecer a las salmoneras con consecuencias para la soberanía, la inversión y el empleo en Chile. La entrada Trabajadores salmoneros denuncian que ONG responden a intereses económicos extranjeros y exigen transparentar su financiamiento se publicó primero en Mundoacuicola ."
       },
-      "source": "AQUA",
-      "source_id": "aquacl",
-      "category": "market",
+      "source": "Mundo Acuicola",
+      "source_id": "mundoacuicola",
+      "category": "environment",
       "category_label": {
-        "es": "Mercado",
-        "en": "Market & Business",
-        "no": "Marked og naringsliv"
+        "es": "Medioambiente",
+        "en": "Environment & Sustainability",
+        "no": "Miljo og baerekraft"
       },
-      "score": 12,
-      "cross_source": false,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/anchoveta-Sanipes-scaled.jpg"
-    },
-    {
-      "title": {
-        "es": "Experto presenta modelo para que la salmonicultura chilena supere US$20.000 millones en exportaciones",
-        "en": "Expert presents model for Chilean salmon farming to exceed US$20 billion in exports",
-        "no": "Ekspert legger frem modell for at chilensk lakseoppdrett skal passere 20 milliarder USD i eksport"
-      },
-      "url": "https://www.salmonexpert.cl/cluster-exportaciones-innovacion/experto-presenta-modelo-para-que-la-salmonicultura-chilena-supere-us20000-millones-en-exportaciones/2217546",
-      "date": "",
-      "summary": {
-        "es": "El reconocido académico Eduardo Bitrán entregó fórmulas para que, al 2040, la industria sobrepase las 2 millones de toneladas en producción, transformándose en un clúster de tecnología acuícola mundial.",
-        "en": "Renowned academic Eduardo Bitrán set out formulas for the industry to surpass 2 million tonnes of production by 2040, becoming a global aquaculture technology cluster.",
-        "no": "Den anerkjente akademikeren Eduardo Bitrán presenterte oppskrifter for at næringen innen 2040 skal passere 2 millioner tonn i produksjon og bli en global klynge for havbruksteknologi."
-      },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
-      "category": "market",
-      "category_label": {
-        "es": "Mercado",
-        "en": "Market & Business",
-        "no": "Marked og naringsliv"
-      },
-      "score": 10,
-      "cross_source": false,
-      "image": "https://image.salmonexpert.cl/2217554.jpg?imageId=2217554&x=0&y=15.8&cropw=100&croph=74.14&panox=0&panoy=15.8&panow=100&panoh=74.14&width=1200&height=683"
-    },
-    {
-      "title": {
-        "es": "La operación salmonicultora de Blumar muestra mejores números",
-        "en": "Blumar's salmon farming operation posts better numbers",
-        "no": "Blumars lakseoppdrettsvirksomhet viser bedre tall"
-      },
-      "url": "https://www.salmonexpert.cl/blumar-finanzas-ganancias/la-operacion-salmonicultora-de-blumar-muestra-mejores-numeros/2217320",
-      "date": "",
-      "summary": {
-        "es": "El área acuícola de la empresa mejoró su desempeño tanto en Aysén como en Magallanes, aumentando fuerte sus ingresos y disminuyendo de manera importante sus pérdidas, lo que deja ver una clara recuperación.",
-        "en": "The company's aquaculture division improved its performance in both Aysén and Magallanes, sharply increasing revenue and significantly reducing losses, signalling a clear recovery.",
-        "no": "Selskapets havbruksdivisjon forbedret resultatene både i Aysén og Magallanes, med kraftig økte inntekter og betydelig reduserte tap, noe som viser en tydelig bedring."
-      },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
-      "category": "market",
-      "category_label": {
-        "es": "Mercado",
-        "en": "Market & Business",
-        "no": "Marked og naringsliv"
-      },
-      "score": 10,
-      "cross_source": false,
-      "image": "https://image.salmonexpert.cl/1380105.jpg?imageId=1380105&x=0&y=12.68&cropw=100&croph=60.56&panox=0&panoy=12.68&panow=100&panoh=60.56&width=1200&height=683"
+      "score": 9,
+      "cross_source": true,
+      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2023/02/TrabajadoresJurelChilenoCuotas.jpg"
     }
   ]
 }
