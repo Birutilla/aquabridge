@@ -1,193 +1,68 @@
 {
-  "updated": "2026-12-07T12:37:00Z",
+  "updated": "2026-12-10T12:35:11Z",
   "articles": [
     {
       "title": {
-        "es": "Primera misión IsraelTech conecta a proveedores de la acuicultura chilena con polos de alta tecnología en Israel",
-        "en": "First IsraelTech mission connects Chilean aquaculture suppliers with high-tech hubs in Israel",
-        "no": "Første IsraelTech-misjon kobler chilenske havbruksleverandører til høyteknologiske miljøer i Israel"
+        "es": "Misión IsraelTech explora tecnologías para la acuicultura chilena",
+        "en": "IsraelTech Mission explores technologies for Chilean aquaculture",
+        "no": "IsraelTech-misjonen utforsker teknologier for chilensk akvakultur"
       },
-      "url": "https://infosalmon.cl/primera-mision-israeltech-proveedores-acuicultura-chilena-israel/",
-      "date": "Fri, 04 Dec 2026 16:32:07 +0000",
+      "url": "https://www.mundoacuicola.cl/new/mision-israeltech-explora-tecnologias-para-la-acuicultura-chilena/",
+      "date": "Wed, 09 Dec 2026 13:56:43 +0000",
       "summary": {
-        "es": "La primera misión tecnológica IsraelTech , impulsada por Patagonia Consultores , recorrió durante esta semana los distritos de alta tecnología de Haifa, InnoValley y Tel Aviv con una delegación integrada por empresas proveedoras, prestadoras de servicios y startups vinculadas a la acuicultura chilena , en una gira iniciada el 28 de noviembre que concluye este 5 de diciembre. La misión, coordinada junto a la Misión Económica de Israel en Chile, buscó conectar a la industria nacional con el ecosistema israelí de innovación. El foco estuvo en tecnologías aplicables a la salmonicultura, como biotecnología, sensores y monitoreo, inteligencia artificial, automatización, tratamiento y reúso de agua",
-        "en": "The first IsraelTech technology mission, promoted by Patagonia Consultores, toured the high-tech districts of Haifa, InnoValley and Tel Aviv this week with a delegation of suppliers, service providers and startups linked to Chilean aquaculture, on a tour that began on 28 November and concludes on 5 December. The mission, coordinated with the Economic Mission of Israel in Chile, sought to connect the national industry with the Israeli innovation ecosystem. The focus was on technologies applicable to salmon farming, such as biotechnology, sensors and monitoring, artificial intelligence, automation, and water treatment and reuse.",
-        "no": "Den første teknologimisjonen IsraelTech, initiert av Patagonia Consultores, besøkte denne uken høyteknologiske områder i Haifa, InnoValley og Tel Aviv med en delegasjon av leverandører, tjenesteytere og oppstartsselskaper knyttet til chilensk havbruk, på en tur som startet 28. november og avsluttes 5. desember. Misjonen, koordinert med Israels økonomiske misjon i Chile, hadde som mål å koble den nasjonale næringen til det israelske innovasjonsmiljøet. Fokuset var på teknologi for lakseoppdrett, som bioteknologi, sensorer og overvåking, kunstig intelligens, automatisering samt vannbehandling og gjenbruk av vann."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "technology",
-      "category_label": {
-        "es": "Tecnologia",
-        "en": "Technology",
-        "no": "Teknologi"
-      },
-      "score": 19,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-02-at-12.26.17-PM.jpeg"
-    },
-    {
-      "title": {
-        "es": "OXZO y Moleaer sellan alianza para impulsar la oxigenación con nanoburbujas en Chile",
-        "en": "OXZO and Moleaer seal alliance to boost nanobubble oxygenation in Chile",
-        "no": "OXZO og Moleaer inngår allianse for å fremme oksygenering med nanobobler i Chile"
-      },
-      "url": "https://www.aqua.cl/oxzo-y-moleaer-sellan-alianza-para-impulsar-la-oxigenacion-con-nanoburbujas-en-chile/",
-      "date": "Mon, 07 Dec 2026 09:46:00 +0000",
-      "summary": {
-        "es": "OXZO anunció una alianza estratégica con Moleaer, empresa especializada en tecnología de nanoburbujas, para ofrecer soluciones de oxigenación más eficientes y competitivas a los productores de salmón en Chile. El acuerdo combina la experiencia de OXZO en suministro de oxígeno, ingeniería y servicios para la acuicultura con la tecnología patentada de nanoburbujas de Moleaer y su trayectoria internacional en esta industria. A través de esta alianza, OXZO ampliará la disponibilidad comercial de Freya , el sistema sumergible de oxigenación mediante nanoburbujas desarrollado por Moleaer, para su aplicación en la salmonicultura chilena. La iniciativa surge en un contexto en que los productores de ",
-        "en": "OXZO announced a strategic alliance with Moleaer, a company specialised in nanobubble technology, to offer more efficient and competitive oxygenation solutions to salmon producers in Chile. The agreement combines OXZO's experience in oxygen supply, engineering and services for aquaculture with Moleaer's patented nanobubble technology and its international track record in the industry. Through this alliance, OXZO will expand the commercial availability of Freya, the submersible nanobubble oxygenation system developed by Moleaer, for use in Chilean salmon farming. The initiative comes at a time when producers...",
-        "no": "OXZO har kunngjort en strategisk allianse med Moleaer, et selskap spesialisert på nanoboble-teknologi, for å tilby mer effektive og konkurransedyktige oksygeneringsløsninger til lakseprodusenter i Chile. Avtalen kombinerer OXZOs erfaring innen oksygenforsyning, prosjektering og tjenester til havbruk med Moleaers patenterte nanoboble-teknologi og internasjonale erfaring i næringen. Gjennom alliansen vil OXZO øke den kommersielle tilgjengeligheten av Freya, det nedsenkbare oksygeneringssystemet med nanobobler utviklet av Moleaer, for bruk i chilensk lakseoppdrett. Initiativet kommer i en tid der produsentene..."
-      },
-      "source": "AQUA",
-      "source_id": "aquacl",
-      "category": "technology",
-      "category_label": {
-        "es": "Tecnologia",
-        "en": "Technology",
-        "no": "Teknologi"
-      },
-      "score": 10,
-      "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/FREYA-REV.png"
-    },
-    {
-      "title": {
-        "es": "Paulo Palacios de Salmones Antártica: “Los focos que tenemos hoy como compañía son sanitario y nutricional”",
-        "en": "Paulo Palacios of Salmones Antártica: “Our focus areas as a company today are health and nutrition”",
-        "no": "Paulo Palacios i Salmones Antártica: «Selskapets fokusområder i dag er fiskehelse og ernæring»"
-      },
-      "url": "https://www.aqua.cl/387863-2/",
-      "date": "Mon, 07 Dec 2026 09:50:00 +0000",
-      "summary": {
-        "es": "La empresa Salmones Antártica participó en el XI Congreso Nacional de Acuicultura, realizado la semana pasada en el Teatro Diego Rivera de Puerto Montt, instancia que reunió a representantes del sector productivo y académico. El gerente técnico de Salmones Antártica, Paulo Palacios, participó del panel «Ciencia-Industria», donde identificó los desafíos sanitarios y nutricionales como los principales focos de trabajo de la compañía. En este contexto, mencionó que uno de los principales problemas sanitarios que aún no han logrado resolver es la rickettsial (SRS). Asimismo, destacó la importancia de trabajar en el desarrollo de nuevas plataformas vacunales que permitan proteger a los peces hast",
-        "en": "Salmones Antártica took part in the XI National Aquaculture Congress, held last week at the Teatro Diego Rivera in Puerto Montt, which brought together representatives of the production and academic sectors. The company's technical manager, Paulo Palacios, joined the «Science-Industry» panel, where he identified health and nutritional challenges as the company's main areas of work. In this context, he noted that one of the main health problems still unresolved is piscirickettsiosis (SRS). He also stressed the importance of developing new vaccine platforms to protect fish until...",
-        "no": "Salmones Antártica deltok på den XI nasjonale havbrukskongressen, som ble holdt forrige uke i Teatro Diego Rivera i Puerto Montt og samlet representanter fra næringen og akademia. Selskapets tekniske direktør, Paulo Palacios, deltok i panelet «Vitenskap og industri», der han pekte på helse- og ernæringsutfordringer som selskapets viktigste arbeidsområder. Han nevnte at en av de største helseutfordringene som fortsatt ikke er løst, er piscirickettsiose (SRS). Han understreket også betydningen av å utvikle nye vaksineplattformer som kan beskytte fisken frem til..."
-      },
-      "source": "AQUA",
-      "source_id": "aquacl",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 15,
-      "cross_source": false,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/b2b-mg-1024x768-1.jpeg"
-    },
-    {
-      "title": {
-        "es": "Nutrición funcional: Aqua Health+ propone fortalecer la bioresiliencia del salmón frente a los desafíos del cultivo",
-        "en": "Functional nutrition: Aqua Health+ proposes strengthening salmon bioresilience against farming challenges",
-        "no": "Funksjonell ernæring: Aqua Health+ vil styrke laksens bioresiliens mot utfordringer i oppdrett"
-      },
-      "url": "https://infosalmon.cl/bioresiliencia-salmon-nutricion-funcional/",
-      "date": "Sun, 06 Dec 2026 23:54:39 +0000",
-      "summary": {
-        "es": "Fortalecer la capacidad de los salmones para responder a ambientes de cultivo cada vez más exigentes mediante el acondicionamiento nutricional fue el eje de la propuesta presentada por Aqua Health+ by MNL Group durante el XI Congreso Nacional de Acuicultura , realizado entre el 30 de noviembre y el 2 de diciembre en Puerto Montt. A través de una estrategia basada en microingredientes funcionales de origen natural , la compañía busca promover la bioresiliencia de los peces desde un enfoque preventivo y complementario a las herramientas convencionales de manejo sanitario y productivo . Organizado por la Universidad de Chile, a través de sus facultades de Ciencias Veterinarias y Pecuarias y de ",
-        "en": "Strengthening salmon's capacity to respond to increasingly demanding farming environments through nutritional conditioning was the core of the proposal presented by Aqua Health+ by MNL Group at the XI National Aquaculture Congress, held from 30 November to 2 December in Puerto Montt. Through a strategy based on functional micro-ingredients of natural origin, the company seeks to promote fish bioresilience with a preventive approach that complements conventional health and production management tools. Organised by the University of Chile, through its faculties of Veterinary and Animal Sciences and...",
-        "no": "Å styrke laksens evne til å håndtere stadig mer krevende oppdrettsmiljøer gjennom ernæringsmessig kondisjonering var kjernen i forslaget som Aqua Health+ by MNL Group presenterte på den XI nasjonale havbrukskongressen, avholdt 30. november til 2. desember i Puerto Montt. Gjennom en strategi basert på funksjonelle mikroingredienser av naturlig opprinnelse ønsker selskapet å fremme fiskens bioresiliens med en forebyggende tilnærming som utfyller konvensjonelle verktøy for helse- og produksjonsstyring. Arrangert av Universidad de Chile, gjennom fakultetene for veterinær- og husdyrvitenskap og..."
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 15,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Carolina-San-Martin-2-1024x576.png"
-    },
-    {
-      "title": {
-        "es": "Magallanes: Río Verde albergó Tercera Sesión anual del Plan Salmón 2050",
-        "en": "Magallanes: Río Verde hosted the third annual session of the Salmon Plan 2050",
-        "no": "Magallanes: Río Verde var vertskap for årets tredje samling i Laks 2050-planen"
-      },
-      "url": "https://www.aqua.cl/magallanes-rio-verde-albergo-tercera-sesion-2026-del-plan-salmon-2050/",
-      "date": "Sat, 05 Dec 2026 13:00:00 +0000",
-      "summary": {
-        "es": "La comuna de Río Verde (región de Magallanes y de la Antártica Chilena), fue sede de la Tercera Sesión 2026 del Plan Salmón 2050. La jornada se desarrolló en Villa Ponsomby y convocó a autoridades, parlamentarios, representantes de gremios, trabajadores, pescadores artesanales, ganaderos y prestadores de servicios vinculados a la actividad productiva del sur austral. La instancia fue organizada por la Ilustre Municipalidad de Río Verde, en conjunto con la Ilustre Municipalidad de Puerto Montt, encabezada por el alcalde Rodrigo Wainraihgt. Su objetivo fue generar un espacio de diálogo y trabajo en torno a los principales desafíos estratégicos de la salmonicultura y su vinculación con el desar",
-        "en": "The municipality of Río Verde (Magallanes and Chilean Antarctic region) hosted the Third 2026 Session of the Salmon Plan 2050. The event took place in Villa Ponsomby and brought together authorities, members of parliament, representatives of trade associations, workers, artisanal fishers, livestock farmers and service providers linked to productive activity in the far south. It was organised by the Municipality of Río Verde together with the Municipality of Puerto Montt, led by Mayor Rodrigo Wainraihgt. Its aim was to create a space for dialogue and work on the main strategic challenges of salmon farming and its link with the development...",
-        "no": "Kommunen Río Verde (regionen Magallanes og chilensk Antarktis) var vertskap for den tredje samlingen i 2026 av Laks 2050-planen. Arrangementet fant sted i Villa Ponsomby og samlet myndigheter, parlamentarikere, representanter for bransjeorganisasjoner, arbeidere, kystfiskere, husdyrbønder og tjenesteytere knyttet til næringslivet i det sørlige Chile. Samlingen ble arrangert av Río Verde kommune sammen med Puerto Montt kommune, ledet av ordfører Rodrigo Wainraihgt. Målet var å skape en arena for dialog og arbeid rundt de viktigste strategiske utfordringene for lakseoppdrett og koblingen til utviklingen..."
-      },
-      "source": "AQUA",
-      "source_id": "aquacl",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 13,
-      "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Alcaldesa-RioVerde-TatianaVelasquez-1-576x1024.jpg"
-    },
-    {
-      "title": {
-        "es": "EREDE 2026: Consejo del Salmón destaca el encadenamiento nacional de la salmonicultura",
-        "en": "EREDE 2026: Salmon Council highlights the national supply chain of salmon farming",
-        "no": "EREDE 2026: Laksrådet fremhever lakseoppdrettets nasjonale verdikjede"
-      },
-      "url": "https://www.mundoacuicola.cl/new/erede-2026-consejo-del-salmon-destaca-el-encadenamiento-nacional-de-la-salmonicultura-y-su-aporte-al-desarrollo-del-biobio/",
-      "date": "Fri, 04 Dec 2026 13:18:16 +0000",
-      "summary": {
-        "es": "Durante el encuentro empresarial, Loreto Seguel relevó el alcance nacional de la cadena de valor de la industria del salmón y abordó la importancia de articular las capacidades de los sectores estratégicos de Chile para impulsar el crecimiento económico, la inversión y el empleo. La entrada EREDE 2026: Consejo del Salmón destaca el encadenamiento nacional de la salmonicultura se publicó primero en Mundoacuicola .",
-        "en": "During the business meeting, Loreto Seguel highlighted the national reach of the salmon industry's value chain and addressed the importance of coordinating the capabilities of Chile's strategic sectors to drive economic growth, investment and employment.",
-        "no": "Under næringslivsmøtet fremhevet Loreto Seguel den nasjonale rekkevidden til lakseindustriens verdikjede og tok opp betydningen av å samordne kapasiteten i Chiles strategiske sektorer for å fremme økonomisk vekst, investeringer og sysselsetting."
+        "es": "La delegación impulsada por Patagonia Consultores recorrió polos de innovación en Haifa, Tel Aviv e InnoValley, donde conoció soluciones en biotecnología, inteligencia artificial, monitoreo y tratamiento de aguas aplicables a la salmonicultura. La entrada Misión IsraelTech explora tecnologías para la acuicultura chilena se publicó primero en Mundoacuicola .",
+        "en": "The delegation led by Patagonia Consultores visited innovation hubs in Haifa, Tel Aviv, and InnoValley, where they learned about solutions in biotechnology, artificial intelligence, and water monitoring and treatment that can be applied to salmon farming. The article \"IsraelTech Mission Explores Technologies for Chilean Aquaculture\" was first published on Mundoacuicola.",
+        "no": "Delegasjonen, ledet av Patagonia Consultores, besøkte innovasjonssentre i Haifa, Tel Aviv og InnoValley, hvor de ble kjent med løsninger innen bioteknologi, kunstig intelligens, overvåking og vannbehandling som kan anvendes i lakseoppdrett. Artikkelen «IsraelTech-delegasjonen utforsker teknologier for chilensk akvakultur» ble først publisert på Mundoacuicola."
       },
       "source": "Mundo Acuicola",
       "source_id": "mundoacuicola",
-      "category": "industry",
+      "category": "technology",
       "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
+        "es": "Tecnologia",
+        "en": "Technology",
+        "no": "Teknologi"
       },
-      "score": 12,
-      "cross_source": true,
-      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/original-AF76D9E6-701F-4CA1-95F9-20963D1FF829.jpeg"
+      "score": 11,
+      "cross_source": false,
+      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/Mision-IsraelTech-explora-tecnologias.png"
     },
     {
       "title": {
-        "es": "Del cultivo a la cosmética: ULagos busca convertir al salmón coho chileno en una fuente de ADN de alto valor comercial",
-        "en": "From farming to cosmetics: ULagos seeks to turn Chilean coho salmon into a high-value commercial source of DNA",
-        "no": "Fra oppdrett til kosmetikk: ULagos vil gjøre chilensk coholaks til en kommersielt verdifull kilde til DNA"
+        "es": "OXZO y Moleaer se asocian para impulsar la oxigenación en la salmonicultura chilena",
+        "en": "OXZO and Moleaer partner to boost oxygenation in Chilean salmon farming",
+        "no": "OXZO og Moleaer samarbeider for å fremme oksygenering i den chilenske lakseoppdrettsnæringen"
       },
-      "url": "https://infosalmon.cl/ulagos-adn-salmon-coho-cosmetica/",
-      "date": "Fri, 04 Dec 2026 16:41:22 +0000",
+      "url": "https://www.salmonexpert.cl/alianza-moleaer-nanoburbujas/oxzo-y-moleaer-se-asocian-para-impulsar-la-oxigenacion-en-la-salmonicultura-chilena/2221162",
+      "date": "",
       "summary": {
-        "es": "Mientras el ADN de salmón gana terreno en la industria cosmética y la medicina regenerativa , una investigación desarrollada en el sur de Chile busca aprovechar esta tendencia desde su origen productivo. La Universidad de Los Lagos (ULagos) impulsa SalmonCare, un proyecto que busca desarrollar una fuente estandarizada de material biológico a partir del salmón coho (Oncorhynchus kisutch). Podría abrir una nueva línea de negocios para la salmonicultura, más allá de los alimentos. La iniciativa apunta a obtener materia prima para elaborar polidesoxirribonucleótidos (PDRN). Son fragmentos purificados de ADN que han despertado interés por sus posibles usos en la regeneración de tejidos y el cuida",
-        "en": "As salmon DNA gains ground in the cosmetics industry and regenerative medicine, research under way in southern Chile seeks to tap into this trend at its production source. The University of Los Lagos (ULagos) is driving SalmonCare, a project to develop a standardised source of biological material from coho salmon (Oncorhynchus kisutch). It could open a new line of business for salmon farming beyond food. The initiative aims to obtain raw material to produce polydeoxyribonucleotides (PDRN), purified DNA fragments that have attracted interest for their potential uses in tissue regeneration and care...",
-        "no": "Mens laksens DNA vinner terreng i kosmetikkindustrien og regenerativ medisin, søker et forskningsprosjekt i Sør-Chile å utnytte denne trenden helt fra produksjonsleddet. Universidad de Los Lagos (ULagos) driver SalmonCare, et prosjekt som skal utvikle en standardisert kilde til biologisk materiale fra coholaks (Oncorhynchus kisutch). Det kan åpne et nytt forretningsområde for lakseoppdrett utover mat. Initiativet tar sikte på å skaffe råstoff til produksjon av polydeoksyribonukleotider (PDRN), rensede DNA-fragmenter som har vakt interesse for mulig bruk i vevsregenerering og pleie..."
+        "es": "La alianza estratégica combina la experiencia local de OXZO en oxigenación y su capacidad de servicio con la tecnología de transferencia de oxígeno eficiente energéticamente y de probada trayectoria de Moleaer.",
+        "en": "The strategic partnership combines OXZO's local expertise in oxygenation and its service capabilities with Moleaer's energy-efficient, proven oxygen transfer technology.",
+        "no": "Det strategiske samarbeidet kombinerer OXZOs lokale erfaring innen oksygenering og selskapets servicekapasitet med Moleaers energieffektive oksygenoverføringsteknologi med dokumentert merittliste."
       },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
+      "source": "Salmon Expert",
+      "source_id": "salmonexpert",
+      "category": "technology",
       "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
+        "es": "Tecnologia",
+        "en": "Technology",
+        "no": "Teknologi"
       },
-      "score": 12,
+      "score": 8,
       "cross_source": true,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/08365200-8F68-4371-ADA0-3695E190C741-1024x683.png"
+      "image": "https://image.salmonexpert.cl/2221168.jpg?imageId=2221168&x=0&y=10.83&cropw=100&croph=71.67&panox=0&panoy=10.83&panow=100&panoh=71.67&width=1200&height=683"
     },
     {
       "title": {
-        "es": "En Quellón realizan simulacro por mortalidad masiva de salmones",
-        "en": "Quellón holds drill for mass salmon mortality",
-        "no": "Quellón gjennomfører øvelse for massedød av laks"
+        "es": "Estudio revela el peso económico de la salmonicultura en Aysén, Los Lagos y Magallanes",
+        "en": "Study reveals the economic impact of salmon farming in Aysén, Los Lagos, and Magallanes",
+        "no": "Undersøkelse avdekker den økonomiske betydningen av lakseoppdrett i Aysén, Los Lagos og Magallanes"
       },
-      "url": "https://www.aqua.cl/en-quellon-realizan-simulacro-por-mortalidad-masiva-de-salmones/",
-      "date": "Mon, 07 Dec 2026 09:47:00 +0000",
+      "url": "https://www.aqua.cl/estudio-revela-el-peso-economico-de-la-salmonicultura-en-aysen-los-lagos-y-magallanes/",
+      "date": "Wed, 09 Dec 2026 17:30:00 +0000",
       "summary": {
-        "es": "La Capitanía de Puerto de Quellón lideró un simulacro de mortalidad masiva de peces en el centro de cultivo Yatac, ubicado en el canal San Pedro, perteneciente a AquaChile. El ejercicio fue supervisado por la Gobernación Marítima de Castro y tuvo como objetivo fortalecer la preparación ante eventuales emergencias ambientales vinculadas a la actividad acuícola. La actividad se desarrolló entre las 09:00 y las 13:30 horas y contó con 45 participantes. Entre ellos se encontraban 30 trabajadores de AquaChile, dos funcionarios del Servicio Nacional de Pesca y Acuicultura (Sernapesca), un representante de la autoridad sanitaria y 12 efectivos de la autoridad marítima. Estos últimos correspondieron",
-        "en": "The Quellón Port Authority led a mass fish mortality drill at the Yatac farming site, located in the San Pedro channel and owned by AquaChile. The exercise was supervised by the Castro Maritime Governorate and aimed to strengthen preparedness for possible environmental emergencies linked to aquaculture. The activity ran from 09:00 to 13:30 and involved 45 participants, including 30 AquaChile workers, two officials from the National Fisheries and Aquaculture Service (Sernapesca), a representative of the health authority and 12 members of the maritime authority...",
-        "no": "Havnemyndigheten i Quellón ledet en øvelse for massedød av fisk ved oppdrettsanlegget Yatac i San Pedro-kanalen, som eies av AquaChile. Øvelsen ble overvåket av sjøfartsmyndigheten i Castro og hadde som mål å styrke beredskapen for mulige miljøkriser knyttet til havbruk. Aktiviteten pågikk fra kl. 09.00 til 13.30 med 45 deltakere, blant dem 30 ansatte i AquaChile, to representanter fra det nasjonale fiskeri- og havbruksdirektoratet (Sernapesca), en representant for helsemyndighetene og 12 personer fra sjøfartsmyndigheten..."
+        "es": "La salmonicultura se posiciona entre las principales actividades productivas de Chile, tanto por su contribución a la economía nacional como por su impacto en el empleo y el desarrollo de las regiones australes. De acuerdo con el estudio Contribución económica de la industria del salmón en Chile , elaborado por CoMov Consultores y SalmonChile, la cadena productiva del salmón representa el 2,6% del Producto Interno Bruto (PIB) nacional, con un aporte de US$6.956 millones en valor agregado. El informe también dimensiona su impacto laboral. Según sus resultados, la actividad sostiene 337.670 puestos de trabajo en el país, equivalentes al 3,8% del empleo nacional. De este total, 78.808 correspon",
+        "en": "Salmon farming is one of Chile's main productive activities, both for its contribution to the national economy and for its impact on employment and the development of the southern regions. According to the study Economic Contribution of the Salmon Industry in Chile, prepared by CoMov Consultores and SalmonChile, the salmon production chain accounts for 2.6% of the national Gross Domestic Product (GDP), contributing US$6.956 billion in added value. The report also measures its impact on employment. According to its findings, the industry supports 337,670 jobs in the country, equivalent to 3.8% of national employment. Of this total, 78,808 correspond to",
+        "no": "Lakseoppdrett er en av Chiles viktigste produksjonsaktiviteter, både på grunn av sitt bidrag til nasjonaløkonomien og sin innvirkning på sysselsettingen og utviklingen i de sørlige regionene. I henhold til undersøkelsen «Lakseindustriens økonomiske bidrag i Chile », utarbeidet av CoMov Consultores og SalmonChile, utgjør lakseproduksjonskjeden 2,6 % av landets bruttonasjonalprodukt (BNP), med et bidrag på 6 956 millioner USD i merverdi. Rapporten kvantifiserer også næringens innvirkning på arbeidsmarkedet. I henhold til resultatene står næringen for 337 670 arbeidsplasser i landet, noe som tilsvarer 3,8 % av den nasjonale sysselsettingen. Av dette totaltallet utgjør 78 808"
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -197,22 +72,47 @@
         "en": "Industry & General",
         "no": "Bransjenyheter"
       },
-      "score": 10,
+      "score": 16,
       "cross_source": true,
-      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Simulacro-FAN-Armada-AquaChile-4-643x1024.jpeg"
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Centro-Cultivo-Salmon-3.jpg"
     },
     {
       "title": {
-        "es": "Bioled cumple 20 años: de Puerto Montt a tres continentes con innovación en fotoperíodo para la salmonicultura",
-        "en": "Bioled turns 20: from Puerto Montt to three continents with photoperiod innovation for salmon farming",
-        "no": "Bioled fyller 20 år: fra Puerto Montt til tre kontinenter med innovasjon innen fotoperiode for lakseoppdrett"
+        "es": "UACh lidera proyecto para anticipar y mejorar el manejo de la caligidosis en salmonicultura",
+        "en": "UACh leads project to anticipate and improve the management of caligidosis in salmon farming",
+        "no": "UACh leder et prosjekt for å forutse og forbedre håndteringen av caligidose i lakseoppdrett"
       },
-      "url": "https://infosalmon.cl/bioled-cumple-20-anos-de-puerto-montt-a-tres-continentes-con-innovacion-en-fotoperiodo-para-la-salmonicultura/",
-      "date": "Mon, 07 Dec 2026 00:10:45 +0000",
+      "url": "https://www.aqua.cl/uach-lidera-proyecto-para-anticipar-y-mejorar-el-manejo-de-la-caligidosis-en-salmonicultura/",
+      "date": "Wed, 09 Dec 2026 15:51:45 +0000",
       "summary": {
-        "es": "Desde sus orígenes en Puerto Montt en 2006 hasta consolidar su presencia en mercados de América, Europa y Oceanía, Bioled Photoperiod ha construido una trayectoria marcada por la investigación científica y el desarrollo de tecnologías de fotoperíodo para la salmonicultura . La compañía celebró sus 20 años de historia el jueves 3 de diciembre, a bordo del crucero Skorpios II, en un encuentro que reunió a representantes de la industria, proveedores y colaboradores, y que permitió repasar los hitos de su crecimiento y proyectar los desafíos de una nueva etapa de internacionalización. Uno de los momentos más significativos de la velada estuvo protagonizado por los tres socios fundadores de la co",
-        "en": "From its origins in Puerto Montt in 2006 to establishing a presence in markets across the Americas, Europe and Oceania, Bioled Photoperiod has built a track record marked by scientific research and the development of photoperiod technologies for salmon farming. The company celebrated its 20th anniversary on Thursday 3 December aboard the Skorpios II cruise ship, at an event that brought together industry representatives, suppliers and partners, reviewing the milestones of its growth and looking ahead to the challenges of a new phase of internationalisation. One of the most significant moments of the evening featured the three founding partners...",
-        "no": "Fra starten i Puerto Montt i 2006 til en etablert posisjon i markeder i Amerika, Europa og Oseania har Bioled Photoperiod bygget en historie preget av forskning og utvikling av fotoperiodeteknologi for lakseoppdrett. Selskapet feiret 20-årsjubileet torsdag 3. desember om bord på cruiseskipet Skorpios II, i et arrangement som samlet representanter fra næringen, leverandører og samarbeidspartnere, der man så tilbake på milepælene i veksten og fremover mot utfordringene i en ny fase av internasjonalisering. Et av kveldens høydepunkter var de tre grunnleggende partnerne..."
+        "es": "La Universidad Austral de Chile (UACh) presentó en su sede de Puerto Montt un proyecto de tres años para mejorar el manejo de la caligidosis, uno de los principales desafíos sanitarios de la salmonicultura. La investigación, dirigida por la académica Sandra Marín Arribas, busca desarrollar modelos predictivos, herramientas de diagnóstico y estrategias de prevención frente al ectoparásito Caligus rogercresseyi . Con estas herramientas, el equipo espera mejorar la gestión de los tratamientos, reducir costos y contribuir al cuidado del medioambiente. Autoridades regionales y representantes de la academia y de la industria acuícola participaron en el lanzamiento del proyecto “Manejo Inteligente ",
+        "en": "The Universidad Austral de Chile (UACh) presented a three-year project at its Puerto Montt campus to improve the management of caligidosis, one of the main health challenges in salmon farming. The research, led by academic Sandra Marín Arribas, aims to develop predictive models, diagnostic tools, and prevention strategies against the ectoparasite Caligus rogercresseyi. With these tools, the team hopes to improve treatment management, reduce costs, and contribute to environmental protection. Regional authorities and representatives from academia and the aquaculture industry took part in the launch of the \"Smart Management\" project.",
+        "no": "Universidad Austral de Chile (UACh) presenterte på sitt hovedkvarter i Puerto Montt et treårig prosjekt for å forbedre håndteringen av caligidose, en av de største helseutfordringene innen lakseoppdrett. Forskningen, ledet av akademikeren Sandra Marín Arribas, har som mål å utvikle prediksjonsmodeller, diagnostiske verktøy og forebyggingsstrategier mot ektoparasitten Caligus rogercresseyi. Med disse verktøyene håper teamet å forbedre styringen av behandlingene, redusere kostnadene og bidra til å ta vare på miljøet. Regionale myndigheter og representanter fra akademia og akvakulturindustrien deltok på lanseringen av prosjektet «Intelligent håndtering"
+      },
+      "source": "AQUA",
+      "source_id": "aquacl",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 15,
+      "cross_source": true,
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Proyecto-manejo-caligidosis-UACh-1024x768.jpeg"
+    },
+    {
+      "title": {
+        "es": "Corfo Los Lagos abre 141 becas para formar especialistas en construcción naval junto a la UACh e INACAP",
+        "en": "Corfo Los Lagos opens 141 scholarships to train shipbuilding specialists in partnership with UACh and INACAP",
+        "no": "Corfo Los Lagos åpner 141 stipender for å utdanne spesialister innen skipsbygging i samarbeid med UACh og INACAP"
+      },
+      "url": "https://infosalmon.cl/corfo-los-lagos-abre-141-becas-especialistas-construccion-naval-uach-inacap/",
+      "date": "Wed, 09 Dec 2026 20:27:12 +0000",
+      "summary": {
+        "es": "La Corporación de Fomento de la Producción (Corfo) invitó a técnicos, profesionales y trabajadores de la Región de Los Lagos a postular a dos programas de especialización en construcción y reparación naval , ejecutados por la Universidad Austral de Chile (UACh) e INACAP con un total de 141 becas y un cofinanciamiento previsto de $265,8 millones. La vocación marítima de Los Lagos se sustenta en la acuicultura, la salmonicultura y el transporte marítimo. A estas actividades se suma una amplia red de astilleros, maestranzas y proveedores. Estas capacidades ofrecen una oportunidad para consolidar a Puerto Montt como polo de construcción naval de alta tecnología. Asimismo, permiten impulsar la ge",
+        "en": "The Production Development Corporation (CORFO) invited technicians, professionals, and workers from the Los Lagos Region to apply for two specialization programs in shipbuilding and ship repair, run by the Universidad Austral de Chile (UACh) and INACAP, with a total of 141 scholarships and planned co-financing of CLP 265.8 million. The maritime vocation of Los Lagos is based on aquaculture, salmon farming, and maritime transport. These activities are complemented by an extensive network of shipyards, maintenance workshops, and suppliers. These capabilities offer an opportunity to establish Puerto Montt as a high-tech shipbuilding hub. They also make it possible to promote the",
+        "no": "Produksjonsfremmende selskap (Corfo) inviterte teknikere, fagfolk og arbeidere fra Los Lagos-regionen til å søke på to spesialiseringsprogrammer innen skipsbygging og skipsreparasjon, gjennomført av Universidad Austral de Chile (UACh) og INACAP, med totalt 141 stipender og en planlagt samfinansiering på 265,8 millioner chileanske pesoer. Los Lagos' maritime kall er basert på akvakultur, lakseoppdrett og sjøtransport. I tillegg til disse aktivitetene finnes det et omfattende nettverk av verft, verksteder og leverandører. Disse kapasitetene gir en mulighet til å befeste Puerto Montts posisjon som et senter for høyteknologisk skipsbygging. De gjør det også mulig å fremme"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -222,22 +122,47 @@
         "en": "Industry & General",
         "no": "Bransjenyheter"
       },
-      "score": 9,
+      "score": 14,
       "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/bioled-20-anos-aniversario-puerto-montt-scaled-e1796601796925.jpg"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/3.jpg"
     },
     {
       "title": {
-        "es": "Última semana de noviembre: precio de exportación del salmón noruego sube 1,3%",
-        "en": "Last week of November: Norwegian salmon export price rises 1.3%",
-        "no": "Siste uke i november: eksportprisen på norsk laks steg 1,3 %"
+        "es": "Más aditivos no siempre significan peces más sanos: el llamado a repensar la nutrición acuícola",
+        "en": "More additives don't always mean healthier fish: the call to rethink aquaculture nutrition",
+        "no": "Flere tilsetningsstoffer betyr ikke alltid sunnere fisk: Oppfordringen til å revurdere ernæring innen akvakultur"
       },
-      "url": "https://infosalmon.cl/precio-de-exportacion-del-salmon-noruego/",
-      "date": "Fri, 04 Dec 2026 16:33:02 +0000",
+      "url": "https://infosalmon.cl/nutricion-funcional-sanidad-acuicultura-daniel-montero-xi-cna/",
+      "date": "Wed, 09 Dec 2026 21:01:40 +0000",
       "summary": {
-        "es": "El mercado internacional del salmón noruego registró un nuevo incremento en sus precios durante la última semana de noviembre. Entre el 23 y el 29 de noviembre de 2026, el valor promedio de exportación del salmón fresco se situó en NOK 77,17 (US$7,83) por kilo, lo que representa un alza de 1,3% respecto de los siete días anteriores. De acuerdo con las estadísticas publicadas el 2 de diciembre por Statistics Norway (SSB), este comportamiento estuvo acompañado de un incremento en los volúmenes comercializados. Durante el período analizado, Noruega exportó 26.372 toneladas de salmón fresco, un 2,4% más que las 25.761 toneladas registradas entre el 16 y el 22 de noviembre. Las cifras muestran as",
-        "en": "The international market for Norwegian salmon recorded a further price increase in the last week of November. Between 23 and 29 November 2026, the average export value of fresh salmon was NOK 77.17 (US$7.83) per kilo, a rise of 1.3% on the previous seven days. According to statistics published on 2 December by Statistics Norway (SSB), this was accompanied by an increase in traded volumes. During the period, Norway exported 26,372 tonnes of fresh salmon, 2.4% more than the 25,761 tonnes recorded between 16 and 22 November. The figures show...",
-        "no": "Det internasjonale markedet for norsk laks registrerte en ny prisøkning i siste uke av november. Mellom 23. og 29. november 2026 var gjennomsnittlig eksportpris for fersk laks NOK 77,17 (US$7,83) per kilo, en økning på 1,3 % fra de foregående sju dagene. Ifølge statistikk publisert 2. desember av Statistisk sentralbyrå (SSB) ble dette fulgt av en økning i omsatt volum. I perioden eksporterte Norge 26 372 tonn fersk laks, 2,4 % mer enn de 25 761 tonnene som ble registrert mellom 16. og 22. november. Tallene viser..."
+        "es": "El académico de la Universidad de Las Palmas de Gran Canaria (España), Dr. Daniel Montero, analizó los desafíos de la inmunonutrición acuícola durante el XI Congreso Nacional de Acuicultura en Puerto Montt . La exposición magistral formó parte del bloque de Nutrición y Alimentación de la segunda jornada del encuentro organizado por la Sociedad Chilena de Acuicultura (SCHACUI) y la Universidad de Chile, donde el especialista aterrizó el impacto de las materias primas y el estrés ambiental en la respuesta inmune de los peces. Nutrición funcional e insumos marinos Al iniciar su presentación bajo el enfoque Una Salud , Montero abordó la presión productiva y climática que enfrentan los cultivos y",
+        "en": "Dr. Daniel Montero, an academic at the University of Las Palmas de Gran Canaria (Spain), analyzed the challenges of aquaculture immunonutrition at the 11th National Aquaculture Congress in Puerto Montt. The keynote presentation was part of the Nutrition and Feeding block on the second day of the conference organized by the Chilean Society of Aquaculture (SCHACUI) and the University of Chile, where the specialist discussed the impact of raw materials and environmental stress on the immune response of fish. Functional nutrition and marine inputs At the start of his presentation under the One Health approach, Montero addressed the production and climate pressures facing crops and",
+        "no": "Akademikeren fra Universitetet i Las Palmas de Gran Canaria (Spania), dr. Daniel Montero, analyserte utfordringene knyttet til immunernæring innen akvakultur under den 11. nasjonale akvakulturkongressen i Puerto Montt. Det omfattende foredraget var en del av ernærings- og fôringsblokken på den andre dagen av konferansen organisert av det chilenske akvakulturselskapet (SCHACUI) og Universitetet i Chile, der spesialisten redegjorde for virkningen av råvarer og miljøstress på fiskenes immunrespons. Funksjonell ernæring og marine råvarer I starten av presentasjonen sin under Én helse-tilnærmingen, tok Montero opp det produksjons- og klimapresset som avlinger og"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 11,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Daniel-Montero-foto.jpeg"
+    },
+    {
+      "title": {
+        "es": "2027: una oportunidad que Chile no puede desaprovechar",
+        "en": "2027: An Opportunity Chile Cannot Miss",
+        "no": "2027: En mulighet Chile ikke kan gå glipp av"
+      },
+      "url": "https://infosalmon.cl/salmonicultura-chilena-2027/",
+      "date": "Wed, 09 Dec 2026 20:59:37 +0000",
+      "summary": {
+        "es": "Participé en un seminario organizado por IntraFish Media, donde se abordaron varios de los temas que hoy están marcando la agenda de la salmonicultura mundial. Quisiera compartir algunas reflexiones, particularmente pensando en lo que viene para 2027. Mi primera impresión es que estamos entrando en una etapa distinta para la industria. Después de un crecimiento extraordinario de la producción mundial en 2025 y comienzos de 2026, las proyecciones apuntan a una desaceleración significativa, con un crecimiento de la oferta mínimo, de apenas 1% a 2%. Al mismo tiempo, la demanda mundial sigue mostrando fortaleza, con mercados como China y otros países asiáticos que ofrecen nuevas oportunidades. E",
+        "en": "I took part in a seminar organized by IntraFish Media, which addressed several of the issues that are currently shaping the global salmon farming agenda. I would like to share some thoughts, particularly with regard to what lies ahead for 2027. My first impression is that we are entering a different phase for the industry. After extraordinary growth in global production in 2025 and early 2026, projections point to a significant slowdown, with minimal supply growth of just 1% to 2%. At the same time, global demand continues to show strength, with markets such as China and other Asian countries offering new opportunities.",
+        "no": "Jeg deltok på et seminar arrangert av IntraFish Media, der flere av temaene som i dag preger dagsordenen for lakseoppdrett på verdensbasis, ble tatt opp. Jeg vil gjerne dele noen tanker, spesielt med tanke på hva som venter oss i 2027. Mitt første inntrykk er at vi går inn i en ny fase for næringen. Etter en ekstraordinær vekst i den globale produksjonen i 2025 og begynnelsen av 2026, peker prognosene mot en betydelig nedgang, med en minimal vekst i tilbudet på bare 1 % til 2 %. Samtidig fortsetter den globale etterspørselen å være sterk, med markeder som Kina og andre asiatiske land som byr på nye muligheter. E"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -249,20 +174,20 @@
       },
       "score": 16,
       "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/chart-1-export-price-of.png"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/temperaturas-estudio-piel-350x250.jpeg"
     },
     {
       "title": {
-        "es": "Yanmar concreta la adquisición de AKVA group y refuerza su apuesta por la acuicultura global",
-        "en": "Yanmar completes acquisition of AKVA group and strengthens its commitment to global aquaculture",
-        "no": "Yanmar fullfører oppkjøpet av AKVA group og styrker satsingen på global havbruk"
+        "es": "Salmón noruego recupera terreno en precio, aunque mantiene una brecha frente a 2025",
+        "en": "Norwegian salmon is recovering in price, although it still lags behind 2025 levels",
+        "no": "Norsk laks vinner terreng når det gjelder pris, men det gjenstår fortsatt et gap sammenlignet med 2025"
       },
-      "url": "https://infosalmon.cl/yanmar-concreta-adquisicion-akva-group-acuicultura/",
-      "date": "Fri, 04 Dec 2026 16:35:23 +0000",
+      "url": "https://infosalmon.cl/salmon-noruego-recupera-terreno-en-precio/",
+      "date": "Wed, 09 Dec 2026 20:30:15 +0000",
       "summary": {
-        "es": "La corporación japonesa Yanmar Holdings Co., Ltd. anunció este viernes 4 de diciembre de 2026 el cierre definitivo de la adquisición de AKVA group ASA . La operación se concretó bajo los términos de la oferta pública voluntaria en efectivo recomendada por el directorio de la firma noruega y ejecutada a través de Pontos Bidco AS, sociedad noruega controlada indirectamente por Yanmar. Con el término de este proceso, AKVA group dejará de cotizar en bolsa (iniciando además su transición societaria de ASA a AS) para integrarse al Grupo Yanmar como un propietario industrial de largo plazo, respetando su base de negocios y su marca comercial. Sinergia tecnológica y expansión hacia Asia La adquisici",
-        "en": "Japanese corporation Yanmar Holdings Co., Ltd. announced on Friday 4 December 2026 the final closing of its acquisition of AKVA group ASA. The transaction was completed under the terms of the voluntary cash public offer recommended by the Norwegian company's board and executed through Pontos Bidco AS, a Norwegian company indirectly controlled by Yanmar. With the process complete, AKVA group will be delisted (also beginning its corporate transition from ASA to AS) and will join the Yanmar Group with a long-term industrial owner, respecting its business base and brand. Technological synergy and expansion into Asia...",
-        "no": "Det japanske konsernet Yanmar Holdings Co., Ltd. kunngjorde fredag 4. desember 2026 endelig gjennomføring av oppkjøpet av AKVA group ASA. Transaksjonen ble gjennomført på vilkårene i det frivillige kontanttilbudet som ble anbefalt av det norske selskapets styre, og utført gjennom Pontos Bidco AS, et norsk selskap indirekte kontrollert av Yanmar. Når prosessen er avsluttet, blir AKVA group tatt av børs (og starter overgangen fra ASA til AS) og integreres i Yanmar-konsernet med en langsiktig industriell eier, med respekt for selskapets forretningsgrunnlag og merkevare. Teknologisk synergi og ekspansjon mot Asia..."
+        "es": "El mercado del salmón noruego cerró la semana del 30 de noviembre al 6 de diciembre con una recuperación en el precio de exportación del producto fresco o refrigerado, de acuerdo con las últimas estadísticas publicadas por Statistics Norway (SSB) este miércoles 9 de diciembre. Según el organismo, el precio promedio de exportación llegó a NOK 78,88 (US$8,02) por kilo, lo que representa un incremento de 2,2% respecto de la semana inmediatamente anterior, cuando se situó en NOK 77,18 (US$7,85) por kilo. Pese a este repunte, la cotización todavía refleja una diferencia importante frente a los registros de 2025. En comparación con la semana 49 del año pasado, el precio del salmón fresco o refrige",
+        "en": "The Norwegian salmon market closed the week of November 30 to December 6 with a recovery in the export price of fresh or chilled salmon, according to the latest statistics published by Statistics Norway (SSB) on Wednesday, December 9. According to the agency, the average export price reached NOK 78.88 (US$8.02) per kilo, up 2.2% from the previous week, when it stood at NOK 77.18 (US$7.85) per kilo. Despite this uptick, the price still shows a significant difference compared to 2025 figures. Compared to week 49 of last year, the price of fresh or chilled salmon",
+        "no": "El mercado del salmón noruego cerró la semana del 30 de noviembre al 6 de diciembre con una recuperación en el precio de exportación del producto fresco o refrigerado, de acuerdo con las últimas estadísticas publicadas por Statistics Norway (SSB) este miércoles 9 de diciembre. Según el organismo, el precio promedio de exportación llegó a NOK 78,88 (US$8,02) por kilo, lo que representa un incremento de 2,2% respecto de la semana inmediatamente anterior, cuando se situó en NOK 77,18 (US$7,85) por kilo. Pese a este repunte, la cotización todavía refleja una diferencia importante frente a los registros de 2025. En comparación con la semana 49 del año pasado, el precio del salmón fresco o refrige"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -273,33 +198,108 @@
         "no": "Marked og naringsliv"
       },
       "score": 14,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2025/11/DSC01124-scaled.jpg"
+      "cross_source": true,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-09-133902.png"
     },
     {
       "title": {
-        "es": "Trabajadores salmoneros denuncian que ONG responden a intereses económicos extranjeros y exigen transparentar su financiamiento",
-        "en": "Salmon workers claim NGOs serve foreign economic interests and demand transparency on their funding",
-        "no": "Lakseoppdrettsarbeidere hevder at frivillige organisasjoner tjener utenlandske økonomiske interesser og krever åpenhet om finansieringen"
+        "es": "Productor de salmón reduce su plan en 5.000 toneladas tras la muerte de smolts",
+        "en": "Salmon producer reduces its plan by 5,000 tons following the death of smolts",
+        "no": "Lakseprodusent reduserer planen sin med 5 000 tonn etter dødsfall blant smolten"
       },
-      "url": "https://www.mundoacuicola.cl/new/trabajadores-salmoneros-denuncian-que-ong-responden-a-intereses-economicos-extranjeros-y-exigen-transparentar-su-financiamiento/",
-      "date": "Fri, 04 Dec 2026 14:28:18 +0000",
+      "url": "https://www.salmonexpert.cl/cosechas-islandia-kaldvik/productor-de-salmon-reduce-su-plan-en-5000-toneladas-tras-la-muerte-de-smolts/2220529",
+      "date": "",
       "summary": {
-        "es": "Alejandro Santibáñez, presidente de la Multisindical de Trabajadores Salmoneros, advirtió ante la Comisión de Medio Ambiente de la Cámara que organizaciones ambientalistas estarían siendo utilizadas para promover intereses económicos de otros países, pensando en un conservacionismo que elimina y hace desaparecer a las salmoneras con consecuencias para la soberanía, la inversión y el empleo en Chile. La entrada Trabajadores salmoneros denuncian que ONG responden a intereses económicos extranjeros y exigen transparentar su financiamiento se publicó primero en Mundoacuicola .",
-        "en": "Alejandro Santibáñez, president of the Multisindical de Trabajadores Salmoneros, warned the Chamber of Deputies' Environment Committee that environmental organisations are allegedly being used to promote other countries' economic interests, pursuing a conservationism that would eliminate salmon farms, with consequences for sovereignty, investment and employment in Chile.",
-        "no": "Alejandro Santibáñez, leder for Multisindical de Trabajadores Salmoneros, advarte Deputertkammerets miljøkomité om at miljøorganisasjoner angivelig brukes til å fremme andre lands økonomiske interesser, gjennom en vernepolitikk som vil fjerne lakseoppdrettet, med konsekvenser for suverenitet, investeringer og sysselsetting i Chile."
+        "es": "La empresa Kaldvík ahora prevé alcanzar volúmenes de cosecha de 25.000 toneladas en 2027 y de 28.500 toneladas en 2028, lo que representa un crecimiento de 47% y el 68%, respectivamente.",
+        "en": "Kaldvík now expects to reach harvest volumes of 25,000 tons in 2027 and 28,500 tons in 2028, representing growth of 47% and 68%, respectively.",
+        "no": "Selskapet Kaldvík forventer nå å nå innhøstingsvolumer på 25 000 tonn i 2027 og 28 500 tonn i 2028, noe som representerer en vekst på henholdsvis 47 % og 68 %."
       },
-      "source": "Mundo Acuicola",
-      "source_id": "mundoacuicola",
+      "source": "Salmon Expert",
+      "source_id": "salmonexpert",
+      "category": "market",
+      "category_label": {
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://image.salmonexpert.cl/1853775.jpg?imageId=1853775&x=0&y=13.35&cropw=100&croph=73.3&panox=0&panoy=13.35&panow=100&panoh=73.3&width=1200&height=683"
+    },
+    {
+      "title": {
+        "es": "Desarrollan en Chile embalaje para salmones con potencial de sustituir más de 1.000 toneladas de plástico al año",
+        "en": "Chile develops salmon packaging with the potential to replace more than 1,000 tons of plastic per year",
+        "no": "I Chile utvikler de emballasje for laks som kan erstatte mer enn 1 000 tonn plast per år"
+      },
+      "url": "https://infosalmon.cl/desarrollan-en-chile-embalaje-para-salmones/",
+      "date": "Wed, 09 Dec 2026 20:36:20 +0000",
+      "summary": {
+        "es": "Cada año, cerca de 80 millones de láminas de polietileno expandido se utilizan como separadores en los embalajes de salmón congelado de exportación . Esto representa más de 1.000 toneladas de plástico de difícil reciclaje. Frente a este desafío, Corrupac Coipsa desarrolló Papel Escama , una alternativa fabricada en Chile con papel 100% reciclado y reciclable. La empresa se especializa en soluciones de embalaje mediante un modelo integrado de economía circular . Con este desarrollo, busca contribuir a la competitividad y sostenibilidad de la industria salmonera . Inspirado en las escamas del salmón, el producto cuenta con una textura gofrada que ayuda a mantener los filetes en su lugar durant",
+        "en": "Each year, nearly 80 million sheets of expanded polyethylene are used as separators in the packaging of frozen salmon for export. This represents more than 1,000 tons of hard-to-recycle plastic. In response to this challenge, Corrupac Coipsa developed Papel Escama, an alternative manufactured in Chile with 100% recycled and recyclable paper. The company specializes in packaging solutions using an integrated circular economy model. With this development, it aims to contribute to the competitiveness and sustainability of the salmon industry. Inspired by salmon scales, the product features an embossed texture that helps keep the fillets in place during",
+        "no": "Cada año, cerca de 80 millones de láminas de polietileno expandido se utilizan como separadores en los embalajes de salmón congelado de exportación . Esto representa más de 1.000 toneladas de plástico de difícil reciclaje. Frente a este desafío, Corrupac Coipsa desarrolló Papel Escama , una alternativa fabricada en Chile con papel 100% reciclado y reciclable. La empresa se especializa en soluciones de embalaje mediante un modelo integrado de economía circular . Con este desarrollo, busca contribuir a la competitividad y sostenibilidad de la industria salmonera . Inspirado en las escamas del salmón, el producto cuenta con una textura gofrada que ayuda a mantener los filetes en su lugar durant"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "market",
+      "category_label": {
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Papel-Escama-en-operacion.png"
+    },
+    {
+      "title": {
+        "es": "Temperaturas de 17 °C debilitan la piel del salmón y aumentan los daños asociados al manejo productivo",
+        "en": "Temperatures of 17°C weaken salmon skin and increase damage associated with production handling.",
+        "no": "Temperaturer på 17 °C svekker lakseskinnet og øker skadene knyttet til produksjonshåndtering"
+      },
+      "url": "https://infosalmon.cl/temperaturas-de-17-c-debilitan-la-piel-del-salmon/",
+      "date": "Wed, 09 Dec 2026 20:46:17 +0000",
+      "summary": {
+        "es": "El cambio climático comienza a plantear desafíos que van más allá de las temperaturas extremas y la mortalidad directa en la salmonicultura. Una investigación demuestra que la exposición del salmón Atlántico a temperaturas superiores a su rango óptimo puede deteriorar progresivamente sus mecanismos de protección, incluso cuando los peces permanecen por debajo de los umbrales térmicos considerados letales. El trabajo, titulado Climate change and rising seawater temperatures compound health and welfare risks in Atlantic salmon farming, with potential intensification from husbandry practices, estudió los efectos de temperaturas constantes y fluctuantes, junto con procedimientos habituales de pr",
+        "en": "Climate change is beginning to pose challenges that go beyond extreme temperatures and direct mortality in salmon farming. Research shows that exposing Atlantic salmon to temperatures above their optimal range can progressively impair their protective mechanisms, even when the fish remain below the thermal thresholds considered lethal. The study, entitled “Climate change and rising seawater temperatures compound health and welfare risks in Atlantic salmon farming, with potential intensification from husbandry practices,” examined the effects of constant and fluctuating temperatures, along with common husbandry practices.",
+        "no": "El cambio climático comienza a plantear desafíos que van más allá de las temperaturas extremas y la mortalidad directa en la salmonicultura. Una investigación demuestra que la exposición del salmón Atlántico a temperaturas superiores a su rango óptimo puede deteriorar progresivamente sus mecanismos de protección, incluso cuando los peces permanecen por debajo de los umbrales térmicos considerados letales. El trabajo, titulado Climate change and rising seawater temperatures compound health and welfare risks in Atlantic salmon farming, with potential intensification from husbandry practices, estudió los efectos de temperaturas constantes y fluctuantes, junto con procedimientos habituales de pr"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
       "category": "environment",
       "category_label": {
         "es": "Medioambiente",
         "en": "Environment & Sustainability",
         "no": "Miljo og baerekraft"
       },
-      "score": 9,
+      "score": 12,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/cambio-climatico-del-salmon.png"
+    },
+    {
+      "title": {
+        "es": "Plan Salmón 2050 pide al Gobierno cinco medidas para destrabar la salmonicultura austral y sumarlas al plan de 100 días",
+        "en": "Salmon 2050 Plan calls on the government to take five measures to unblock southern salmon farming and add them to the 100-day plan",
+        "no": "Plan Salmón 2050 ber regjeringen om fem tiltak for å fjerne hindringene for lakseoppdrett i Sør-Chile og legge dem til 100-dagersplanen"
+      },
+      "url": "https://infosalmon.cl/plan-salmon-2050-cinco-medidas-gobierno-destrabar-salmonicultura-austral/",
+      "date": "Wed, 09 Dec 2026 22:19:33 +0000",
+      "summary": {
+        "es": "Con cinco medidas prioritarias y la mirada puesta en la agenda de 100 días del Gobierno, el Plan Salmón 2050 cerró su última sesión de 2026 con un llamado a destrabar el desarrollo de la salmonicultura en la macrozona sur austral. El encuentro, realizado el viernes 4 de diciembre en Villa Ponsomby, comuna de Río Verde, culminó con la firma de una carta dirigida al Ejecutivo, que propone agilizar 27 concesiones acuícolas con aprobación ambiental favorable en Magallanes y resolver trabas administrativas vinculadas a áreas protegidas y al ordenamiento del borde costero. En esta ofensiva, el foco no está en cambiar leyes, sino en resolver lo que ya está en manos del Ejecutivo. Según Diario Finan",
+        "en": "With five priority measures and its sights set on the government's 100-day agenda, the Salmon 2050 Plan wrapped up its last session of 2026 with a call to unlock the development of salmon farming in the southern macro-region. The meeting, held on Friday, December 4, in Villa Ponsomby, Río Verde Municipality, culminated in the signing of a letter addressed to the Executive Branch, which proposes streamlining 27 aquaculture concessions with favorable environmental approval in Magallanes and resolving administrative obstacles related to protected areas and coastal zone management. In this offensive, the focus is not on changing laws, but on resolving what is already in the hands of the Executive Branch. According to Diario Financiero,",
+        "no": "Con cinco medidas prioritarias y la mirada puesta en la agenda de 100 días del Gobierno, el Plan Salmón 2050 cerró su última sesión de 2026 con un llamado a destrabar el desarrollo de la salmonicultura en la macrozona sur austral. El encuentro, realizado el viernes 4 de diciembre en Villa Ponsomby, comuna de Río Verde, culminó con la firma de una carta dirigida al Ejecutivo, que propone agilizar 27 concesiones acuícolas con aprobación ambiental favorable en Magallanes y resolver trabas administrativas vinculadas a áreas protegidas y al ordenamiento del borde costero. En esta ofensiva, el foco no está en cambiar leyes, sino en resolver lo que ya está en manos del Ejecutivo. Según Diario Finan"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "regulatory",
+      "category_label": {
+        "es": "Regulatorio",
+        "en": "Regulatory & Policy",
+        "no": "Regulering og politikk"
+      },
+      "score": 16,
       "cross_source": true,
-      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2023/02/TrabajadoresJurelChilenoCuotas.jpg"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/10/Plan-Salmon-2050-1.jpg"
     }
   ]
 }
