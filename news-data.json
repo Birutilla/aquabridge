@@ -1,46 +1,21 @@
 {
-  "updated": "2026-12-21T12:34:59Z",
+  "updated": "2026-12-24T12:35:07Z",
   "articles": [
     {
       "title": {
-        "es": "Casa de Moneda presenta tecnología para rastrear salmones y combatir la falsificación de productos",
-        "en": "The Mint presents technology to track salmon and combat product counterfeiting",
-        "no": "Casa de Moneda presenterer teknologi for å spore laks og bekjempe forfalskning av produkter"
+        "es": "Manejo del Caligus: UACh lidera proyecto para una salmonicultura más sostenible",
+        "en": "Caligus management: UACh leads project for more sustainable salmon farming",
+        "no": "Håndtering av Caligus: UACh leder prosjekt for mer bærekraftig lakseoppdrett"
       },
-      "url": "https://infosalmon.cl/casa-moneda-tecnologia-trazabilidad-salmon/",
-      "date": "Sun, 20 Dec 2026 23:07:52 +0000",
+      "url": "https://www.salmonexpert.cl/aquabyte-caligidosis-caligus/manejo-del-caligus-uach-lidera-proyecto-para-una-salmonicultura-mas-sostenible/2222758",
+      "date": "",
       "summary": {
-        "es": "Casa de Moneda de Chile presentó ante la Comisión de Seguridad Pública del Senado tecnologías para fortalecer la seguridad documental, la fiscalización y la trazabilidad de productos . Entre sus aplicaciones destacan soluciones para rastrear salmones , medicamentos y productos fitosanitarios a lo largo de sus respectivas cadenas de suministro. Durante la exposición, la empresa estatal explicó cómo utiliza su experiencia en la fabricación de billetes y monedas para desarrollar nuevas herramientas tecnológicas e integraciones con fuentes oficiales. Estas soluciones buscan facilitar la verificación de documentos, prevenir falsificaciones y mejorar el control sobre distintos productos que circul",
-        "en": "The Chilean Mint presented technologies to the Senate Public Safety Committee to strengthen document security, oversight, and product traceability. Its applications include solutions for tracking salmon, medicines, and plant protection products throughout their respective supply chains. During the presentation, the state-owned company explained how it uses its expertise in banknote and coin production to develop new technological tools and integrations with official sources. These solutions aim to facilitate document verification, prevent counterfeiting, and improve control over various products in circulation.",
-        "no": "Chiles myntverk presenterte teknologier for å styrke dokumentsikkerhet, kontroll og sporbarhet av produkter for Senatets komité for offentlig sikkerhet. Blant anvendelsene finner vi løsninger for sporing av laks, legemidler og plantevernmidler gjennom deres respektive forsyningskjeder. Under presentasjonen forklarte det statlige selskapet hvordan det bruker sin erfaring med produksjon av sedler og mynter til å utvikle nye teknologiske verktøy og integrasjoner med offisielle kilder. Disse løsningene har som mål å gjøre det enklere å verifisere dokumenter, forhindre forfalskninger og forbedre kontrollen over ulike produkter som er i omløp."
+        "es": "La iniciativa, financiada por el Gobierno Regional de Los Lagos y desarrollada en colaboración con las empresas Mowi y Aquabyte, busca generar herramientas predictivas, de diagnóstico y prevención para mejorar el manejo de la Caligidosis en la industria salmonicultora.",
+        "en": "The initiative, funded by the Los Lagos Regional Government and developed in collaboration with the companies Mowi and Aquabyte, aims to create predictive, diagnostic, and preventive tools to improve the management of caligidosis in the salmon farming industry.",
+        "no": "Initiativet, som finansieres av regionmyndighetene i Los Lagos og utvikles i samarbeid med selskapene Mowi og Aquabyte, har som mål å utvikle prediktive, diagnostiske og forebyggende verktøy for å forbedre håndteringen av lakselus i lakseoppdrettsnæringen."
       },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "technology",
-      "category_label": {
-        "es": "Tecnologia",
-        "en": "Technology",
-        "no": "Teknologi"
-      },
-      "score": 10,
-      "cross_source": true,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Foto-Comision-de-Seguridad.jpg"
-    },
-    {
-      "title": {
-        "es": "SalmonChile y Duoc UC cierran Introducción a Tecnologías de la Acuicultura y proyectan su continuidad",
-        "en": "SalmonChile and Duoc UC wrap up Introduction to Aquaculture Technologies and plan to continue the program",
-        "no": "SalmonChile og Duoc UC avslutter Introduksjon til akvakulturteknologi og planlegger å fortsette med kurset"
-      },
-      "url": "https://www.mundoacuicola.cl/new/salmonchile-y-duoc-uc-cierran-introduccion-a-tecnologias-de-la-acuicultura-y-proyectan-su-continuidad/",
-      "date": "Fri, 18 Dec 2026 12:00:01 +0000",
-      "summary": {
-        "es": "La primera versión de la asignatura contempló 90 horas de formación en automatización, monitoreo inteligente y tecnologías aplicadas a la acuicultura, con la participación de empresas productoras y proveedoras del sector. La entrada SalmonChile y Duoc UC cierran Introducción a Tecnologías de la Acuicultura y proyectan su continuidad se publicó primero en Mundoacuicola .",
-        "en": "The first version of the course included 90 hours of training in automation, smart monitoring, and technologies applied to aquaculture, with the participation of production companies and suppliers in the sector. The article \"SalmonChile and Duoc UC wrap up Introduction to Aquaculture Technologies and plan to continue the course\" was first published on Mundoacuicola.",
-        "no": "Den første versjonen av kurset omfattet 90 timers opplæring i automatisering, intelligent overvåking og teknologier anvendt på akvakultur, med deltakelse fra produsenter og leverandører i sektoren. Artikkelen SalmonChile og Duoc UC avslutter «Introduksjon til akvakulturteknologier» og planlegger å fortsette med kurset ble først publisert på Mundoacuicola ."
-      },
-      "source": "Mundo Acuicola",
-      "source_id": "mundoacuicola",
+      "source": "Salmon Expert",
+      "source_id": "salmonexpert",
       "category": "technology",
       "category_label": {
         "es": "Tecnologia",
@@ -49,20 +24,45 @@
       },
       "score": 6,
       "cross_source": false,
-      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/SalmonChile-y-Duoc-UC-cierran-Introduccion-a-Tecnologias-de-la-Acuicultura-y-proyectan-su-continuidad.png"
+      "image": "https://image.salmonexpert.cl/2222773.jpg?imageId=2222773&x=0&y=18.23&cropw=100&croph=63.55&panox=0&panoy=18.23&panow=100&panoh=63.55&width=1200&height=683"
     },
     {
       "title": {
-        "es": "Intesal fortalece agenda de ciencia, sanidad y seguridad laboral en Aysén, Valparaíso y Santiago",
-        "en": "Intesal strengthens the science, health, and occupational safety agenda in Aysén, Valparaíso, and Santiago",
-        "no": "Intesal styrker agendaen for vitenskap, helse og sikkerhet på arbeidsplassen i Aysén, Valparaíso og Santiago"
+        "es": "Sudvet Corp dicta cátedra en Escocia sobre manejo de sea lice",
+        "en": "Sudvet Corp gives a lecture in Scotland on sea lice management",
+        "no": "Sudvet Corp holder forelesning i Skottland om håndtering av lakselus"
       },
-      "url": "https://www.aqua.cl/intesal-fortalece-agenda-de-ciencia-sanidad-y-seguridad-laboral-en-aysen-valparaiso-y-santiago/",
-      "date": "Mon, 21 Dec 2026 09:45:00 +0000",
+      "url": "https://www.salmonexpert.cl/caligus-escocia-piojo/sudvet-corp-dicta-catedra-en-escocia-sobre-manejo-de-sea-lice/2217158",
+      "date": "",
       "summary": {
-        "es": "Entre el 15 y el 17 de diciembre, el Instituto Tecnológico del Salmón (Intesal) de SalmonChile desarrolló una agenda de actividades en Coyhaique, Valparaíso y Santiago. El despliegue estuvo enfocado en fortalecer la colaboración público-privada, la investigación científica aplicada, la sanidad acuícola y la seguridad de los trabajadores de la salmonicultura. El coordinador de Salud e Inocuidad de Intesal, Ricardo López, destacó la participación del instituto en estas instancias de coordinación sectorial. “Somos parte activa de las conversaciones que están definiendo el presente y futuro de la salmonicultura chilena. Nuestro rol no se limita a generar conocimiento técnico y científico, sino t",
-        "en": "Between December 15 and 17, SalmonChile's Salmon Technology Institute (Intesal) carried out a program of activities in Coyhaique, Valparaíso, and Santiago. The program focused on strengthening public-private collaboration, applied scientific research, aquaculture health, and the safety of salmon farming workers. Intesal's Health and Safety Coordinator, Ricardo López, highlighted the institute's participation in these sectoral coordination bodies. \"We are an active part of the conversations that are shaping the present and future of Chilean salmon farming. Our role is not limited to generating technical and scientific knowledge, but rather...",
-        "no": "Mellom 15. og 17. desember gjennomførte SalmonChiles Teknologiske Lakseinstitutt (Intesal) et program med aktiviteter i Coyhaique, Valparaíso og Santiago. Programmet fokuserte på å styrke samarbeidet mellom offentlig og privat sektor, anvendt vitenskapelig forskning, akvakulturhelse og sikkerheten til de ansatte i lakseoppdrettsnæringen. Intesals koordinator for helse og mattrygghet, Ricardo López, fremhevet instituttets deltakelse i disse instansene for bransjesamarbeid. «Vi deltar aktivt i samtalene som definerer nåtiden og fremtiden for den chilenske lakseoppdrettsnæringen. Vår rolle er ikke begrenset til å generere teknisk og vitenskapelig kunnskap, men også til å"
+        "es": "El pasado miércoles 11 de noviembre el COO de la compañía de bienestar animal, Alan Schwerter, expuso en MASTS, principal evento de innovación de Glasgow.",
+        "en": "Last Wednesday, November 11, the COO of the animal welfare company, Alan Schwerter, spoke at MASTS, Glasgow's leading innovation event.",
+        "no": "Onsdag 11. november holdt COO-en i dyrevelferdsselskapet, Alan Schwerter, et foredrag på MASTS, det viktigste innovasjonsarrangementet i Glasgow."
+      },
+      "source": "Salmon Expert",
+      "source_id": "salmonexpert",
+      "category": "technology",
+      "category_label": {
+        "es": "Tecnologia",
+        "en": "Technology",
+        "no": "Teknologi"
+      },
+      "score": 5,
+      "cross_source": false,
+      "image": "https://image.salmonexpert.cl/2217163.jpg?imageId=2217163&x=0&y=30.62&cropw=100&croph=38.17&panox=0&panoy=30.62&panow=100&panoh=38.17&width=1200&height=683"
+    },
+    {
+      "title": {
+        "es": "Navega Fest 2026: Apuestan por la innovación y el emprendimiento en Chiloé",
+        "en": "Navega Fest 2026: Committed to Innovation and Entrepreneurship in Chiloé",
+        "no": "Navega Fest 2026: De satser på innovasjon og entreprenørskap på Chiloé"
+      },
+      "url": "https://www.aqua.cl/navega-fest-2026-salmonchile-apuesta-por-la-innovacion-y-el-emprendimiento-en-chiloe/",
+      "date": "Thu, 24 Dec 2026 09:48:00 +0000",
+      "summary": {
+        "es": "En dependencias del Hotel, Enjoy Chiloé, en la comuna de Castro, se llevó a cabo este jueves Navega Fest 2026, iniciativa orientada a dinamizar y consolidar el ecosistema de emprendimiento e innovación en el archipiélago. El evento, organizado por Ceduc UCN e Innovacien con el financiamiento de Corfo Los Lagos en el marco del programa Navega Chiloé. El encuentro convocó a actores de los sectores público, privado, académico y gremial, con el objetivo de generar redes de articulación y fomentar nuevas oportunidades de desarrollo socioeconómico para la provincia. La jornada contó con una activa participación de SalmonChile, representada por su director de Comunidades, Felipe Díaz, quien integró",
+        "en": "Navega Fest 2026 was held this Thursday at the Enjoy Chiloé Hotel in the municipality of Castro. The initiative aims to energize and consolidate the entrepreneurship and innovation ecosystem in the archipelago. The event was organized by Ceduc UCN and Innovacien with funding from Corfo Los Lagos as part of the Navega Chiloé program. The meeting brought together stakeholders from the public, private, academic, and trade sectors with the aim of creating networks for collaboration and promoting new opportunities for socioeconomic development in the province. The event featured active participation from SalmonChile, represented by its Director of Communities, Felipe Díaz, who joined",
+        "no": "På hotellet Enjoy Chiloé i kommunen Castro ble Navega Fest 2026 avholdt denne torsdagen. Dette er et initiativ som har som mål å stimulere og styrke økosystemet for entreprenørskap og innovasjon på øygruppen. Arrangementet ble organisert av Ceduc UCN og Innovacien med finansiering fra Corfo Los Lagos innenfor rammen av programmet Navega Chiloé. Møtet samlet aktører fra den offentlige, private, akademiske og næringslivssektoren med sikte på å skape nettverk for samarbeid og fremme nye muligheter for sosioøkonomisk utvikling i provinsen. Konferansen hadde aktiv deltakelse fra SalmonChile, representert ved direktøren for samfunnskontakt, Felipe Díaz, som deltok"
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -72,47 +72,22 @@
         "en": "Industry & General",
         "no": "Bransjenyheter"
       },
-      "score": 18,
+      "score": 14,
       "cross_source": true,
       "image": ""
     },
     {
       "title": {
-        "es": "El Niño y las FAN marcan la agenda estratégica de la salmonicultura en Los Lagos",
-        "en": "El Niño and harmful algal blooms (HABs) shape the strategic agenda for salmon farming in Los Lagos",
-        "no": "El Niño og FAN setter den strategiske dagsordenen for lakseoppdrett i Los Lagos"
+        "es": "Los Lagos proyecta invertir $17.609 millones en un Centro Tecnológico de Economía Circular",
+        "en": "Los Lagos plans to invest $17.609 billion in a Circular Economy Technology Center",
+        "no": "Los Lagos planlegger å investere 17 609 millioner USD i et teknologisenter for sirkulær økonomi"
       },
-      "url": "https://infosalmon.cl/pti-industria-sostenible-salmon-corfo-desafios-ambientales-plataforma-proveedores/",
-      "date": "Sun, 20 Dec 2026 22:58:14 +0000",
+      "url": "https://www.aqua.cl/los-lagos-proyecta-invertir-17-609-millones-en-un-centro-tecnologico-de-economia-circular/",
+      "date": "Wed, 23 Dec 2026 14:00:00 +0000",
       "summary": {
-        "es": "Para prepararse ante eventuales contingencias ambientales y proyectar sus herramientas de articulación, el Programa Territorial Integrado (PTI) Industria Sostenible del Salmón, impulsado por Corfo , realizó su segunda sesión de Gobernanza del segundo año de ejecución en Puerto Varas. El encuentro reunió a representantes del sector público, privado y académico para coordinar prioridades estratégicas en la Región de Los Lagos. Al respecto, Víctor Sánchez Redlich , director regional de Corfo Los Lagos, destacó: “La salmonicultura es una de las principales actividades productivas de nuestra región y, desde Corfo, queremos contribuir a fortalecer su competitividad y sostenibilidad. A través de es",
-        "en": "To prepare for potential environmental contingencies and plan its coordination tools, the Sustainable Salmon Industry Integrated Territorial Program (PTI), promoted by Corfo, held its second Governance session of the second year of implementation in Puerto Varas. The meeting brought together representatives from the public, private, and academic sectors to coordinate strategic priorities in the Los Lagos Region. In this regard, Víctor Sánchez Redlich, Regional Director of Corfo Los Lagos, emphasized: \"Salmon farming is one of the main productive activities in our region, and at Corfo, we want to contribute to strengthening its competitiveness and sustainability. Through this,",
-        "no": "For å forberede seg på eventuelle miljømessige uforutsette hendelser og planlegge sine koordineringsverktøy, avholdt det integrerte territorielle programmet (PTI) for bærekraftig lakseindustri, initiert av Corfo, sitt andre styringsmøte i det andre gjennomføringsåret i Puerto Varas. Møtet samlet representanter fra offentlig, privat og akademisk sektor for å koordinere strategiske prioriteringer i Los Lagos-regionen. I den forbindelse understreket Víctor Sánchez Redlich, regiondirektør for Corfo Los Lagos: «Lakseoppdrett er en av de viktigste produksjonsaktivitetene i regionen vår, og fra Corfo ønsker vi å bidra til å styrke konkurranseevnen og bærekraften til denne næringen. Gjennom dette"
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 14,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/SCh-DuocUC-1.jpeg"
-    },
-    {
-      "title": {
-        "es": "Puerto Montt, Aysén y Punta Arenas concentran nuevas vacantes en acuicultura",
-        "en": "Puerto Montt, Aysén, and Punta Arenas are home to new aquaculture job openings",
-        "no": "Puerto Montt, Aysén og Punta Arenas konsentrerer nye ledige stillinger innen akvakultur"
-      },
-      "url": "https://www.aqua.cl/puerto-montt-aysen-y-punta-arenas-concentran-nuevas-vacantes-en-acuicultura/",
-      "date": "Mon, 21 Dec 2026 09:48:00 +0000",
-      "summary": {
-        "es": "Nuevas oportunidades laborales se encuentran disponibles a través de EmpleosAqua , con vacantes principalmente en Puerto Montt y alternativas también en Aysén, Punta Arenas, Chonchi y Chiloé. Entre los cargos de mayor responsabilidad destacan Jefe(a) de Oficina de Proyectos en Puerto Montt e Ingeniero/a en Prevención de Riesgos con sistema 14&#215;14 en Aysén. A ellos se suma una oferta para Experto en Prevención de Riesgos, además de posiciones vinculadas con contabilidad, contratos y compliance, calidad y gestión de personas. La convocatoria también contempla perfiles técnicos y operativos relacionados con agua dulce, refrigeración, servicios industriales y electricidad, ampliando las opor",
-        "en": "New job opportunities are available through EmpleosAqua, with vacancies mainly in Puerto Montt and also in Aysén, Punta Arenas, Chonchi, and Chiloé. The positions with the greatest responsibility include Head of the Project Office in Puerto Montt and Risk Prevention Engineer with a 14×14 schedule in Aysén. These are joined by a position for a Risk Prevention Expert, as well as positions related to accounting, contracts and compliance, quality, and people management. The call for applications also includes technical and operational profiles related to fresh water, refrigeration, industrial services, and electricity, expanding the opportunities.",
-        "no": "Det finnes nye jobbmuligheter gjennom EmpleosAqua, med ledige stillinger hovedsakelig i Puerto Montt og også alternativer i Aysén, Punta Arenas, Chonchi og Chiloé. Blant stillingene med størst ansvar finner vi leder for prosjektkontoret i Puerto Montt og risikoforbyggingsingeniør med 14×14-system i Aysén. I tillegg til disse kommer et tilbud for en ekspert på risikoforhindring, samt stillinger knyttet til regnskap, kontrakter og samsvar, kvalitet og personalledelse. Utlysningen omfatter også tekniske og operative profiler knyttet til ferskvann, kjøling, industritjenester og elektrisitet, noe som utvider mulighetene"
+        "es": "Con una inversión total de $17.609 millones y un horizonte de ejecución de diez años, la Región de Los Lagos dio inicio al proyecto Centro Tecnológico de Economía Circular, iniciativa que busca transformar la manera en que las industrias regionales producen, innovan y utilizan sus recursos, entre ellas la acuicultura. Tras la toma de razón de Contraloría, autoridades regionales, representantes de la academia y del sector productivo dieron a conocer los alcances del proyecto, cuya ejecución comenzó formalmente el pasado 15 de diciembre, con el propósito de instalar capacidades tecnológicas especializadas en la región. La iniciativa, impulsada por el Gobierno Regional de Los Lagos y Corfo, con",
+        "en": "With a total investment of $17.609 billion and a ten-year implementation timeline, the Los Lagos Region launched the Circular Economy Technology Center project, an initiative that seeks to transform the way regional industries produce, innovate, and use their resources, including aquaculture. Following the Comptroller General's Office's formal acknowledgment, regional authorities, representatives from academia, and the productive sector announced the scope of the project, whose implementation formally began on December 15, with the aim of establishing specialized technological capabilities in the region. The initiative, promoted by the Regional Government of Los Lagos and Corfo, with",
+        "no": "Med en samlet investering på 17 609 millioner USD og en gjennomføringshorisont på ti år har Los Lagos-regionen satt i gang prosjektet Teknologisenter for sirkulær økonomi, et initiativ som har som mål å endre måten regionale næringer produserer, innoverer og bruker sine ressurser på, herunder akvakultur. Etter at Riksrevisjonen hadde godkjent prosjektet, presenterte regionale myndigheter, representanter for akademia og næringslivet omfanget av prosjektet, som formelt startet 15. desember i fjor med sikte på å etablere spesialisert teknologisk kapasitet i regionen. Initiativet, som fremmes av regionstyret i Los Lagos og Corfo, med"
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -123,21 +98,21 @@
         "no": "Bransjenyheter"
       },
       "score": 13,
-      "cross_source": false,
+      "cross_source": true,
       "image": ""
     },
     {
       "title": {
         "es": "Columna de OpiniónEl próximo cuello de botella de la acuicultura no es tecnológico, es de personas",
         "en": "Opinion Column: The next bottleneck in aquaculture is not technological, it's people",
-        "no": "Debattinnlegg – Den neste flaskehalsen innen akvakultur er ikke teknologisk, den er menneskelig"
+        "no": "Debattinnlegg – Den neste flaskehalsen i akvakultur er ikke teknologisk, den er menneskelig"
       },
       "url": "https://www.salmonexpert.cl/industria-innovacion-inteligencia-artificial/el-proximo-cuello-de-botella-de-la-acuicultura-no-es-tecnologico-es-de-personas/2226133",
       "date": "",
       "summary": {
         "es": "*Columna de opinión para Salmonexpert de Rodrigo Carrillo González, consultor internacional en IA e innovación; socio y gerente de Sube IA; vicepresidente de la ACHIADS. Según el estudio de CoMov para SalmonChile, publicado en octubre, la cadena productiva del salmón sostiene 337.670 empleos, equivalentes al 3,8% del empleo nacional. De ellos, 78.808 son directos (27.505 en cultivo y 51.302 en plantas de procesamiento) y 258.862 son indirectos, distribuidos en proveedores, logística, transporte, comercio y servicios: 3,3 por cada puesto directo. En la Región de Los Lagos, la industria equivale al 15,2% del empleo regional.",
-        "en": "*Opinion column for Salmonexpert by Rodrigo Carrillo González, international consultant in AI and innovation; partner and manager of Sube IA; vice president of ACHIADS. According to the CoMov study for SalmonChile, published in October, the salmon production chain supports 337,670 jobs, equivalent to 3.8% of national employment. Of these, 78,808 are direct (27,505 in cultivation and 51,302 in processing plants) and 258,862 are indirect, distributed among suppliers, logistics, transportation, trade, and services: 3.3 for each direct job. In the Los Lagos Region, the industry accounts for 15.2% of regional employment.",
-        "no": "*Debattinnlegg for Salmonexpert av Rodrigo Carrillo González, internasjonal konsulent innen KI og innovasjon; partner og leder i Sube IA; visepresident i ACHIADS. Ifølge CoMovs studie for SalmonChile, som ble publisert i oktober, står laksens produksjonskjede for 337 670 arbeidsplasser, noe som tilsvarer 3,8 % av den nasjonale sysselsettingen. Av disse er 78 808 direkte (27 505 innen dyrking og 51 302 i foredlingsanlegg) og 258 862 er indirekte, fordelt på leverandører, logistikk, transport, handel og tjenester: 3,3 for hver direkte stilling. I Los Lagos-regionen utgjør næringen 15,2 % av den regionale sysselsettingen."
+        "en": "*Opinion column for Salmonexpert by Rodrigo Carrillo González, international consultant in AI and innovation; partner and manager of Sube IA; vice president of ACHIADS. According to the CoMov study for SalmonChile, published in October, the salmon production chain supports 337,670 jobs, equivalent to 3.8% of national employment. Of these, 78,808 are direct (27,505 in farming and 51,302 in processing plants) and 258,862 are indirect, distributed among suppliers, logistics, transportation, trade, and services: 3.3 for each direct job. In the Los Lagos Region, the industry accounts for 15.2% of regional employment.",
+        "no": "*Debattinnlegg for Salmonexpert av Rodrigo Carrillo González, internasjonal konsulent innen KI og innovasjon; partner og leder i Sube IA; visepresident i ACHIADS. Ifølge CoMovs studie for SalmonChile, publisert i oktober, står lakseproduksjonskjeden for 337 670 arbeidsplasser, tilsvarende 3,8 % av den nasjonale sysselsettingen. Av disse er 78 808 direkte (27 505 innen dyrking og 51 302 i foredlingsanlegg) og 258 862 er indirekte, fordelt på leverandører, logistikk, transport, handel og tjenester: 3,3 for hver direkte stilling. I Los Lagos-regionen utgjør næringen 15,2 % av den regionale sysselsettingen."
       },
       "source": "Salmon Expert",
       "source_id": "salmonexpert",
@@ -153,16 +128,16 @@
     },
     {
       "title": {
-        "es": "La épica detrás de la historia de la salmonicultura",
-        "en": "The epic behind the history of salmon farming",
-        "no": "Den episke historien bak lakseoppdrett"
+        "es": "La votación del Personaje del Año 2026 de InfoSALMON cierra el 28 de diciembre",
+        "en": "Voting for InfoSALMON's Person of the Year 2026 closes on December 28",
+        "no": "Avstemningen om InfoSALMONs Årets personlighet 2026 avsluttes 28. desember"
       },
-      "url": "https://infosalmon.cl/la-epica-detras-de-la-historia-de-la-salmonicultura/",
-      "date": "Sun, 20 Dec 2026 20:58:10 +0000",
+      "url": "https://infosalmon.cl/votacion-personaje-del-ano-2026-cierra-28-diciembre/",
+      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
       "summary": {
-        "es": "El jueves 17 de diciembre presentamos en Puerto Varas el libro “Origen e historia de la salmonicultura en Chile” . En las semanas previas publicamos además una serie de entrevistas con pioneros, autoridades, científicos, gremios y trabajadores. Leídas en conjunto, esas conversaciones dejan algo más que anécdotas. Muestran cómo se construyó una industria que hoy vincula a más de 337.000 personas, qué la hizo crecer y qué la puso en riesgo. Una industria que nació de un esfuerzo nacional La piscicultura de Lautaro abrió en 1914. Desde 1905, el Estado ya sembraba ríos con ovas traídas de Alemania. En 1968, Pablo Aguilera trasladó 30.000 alevines de trucha arcoíris hasta Aysén en un avión de la ",
-        "en": "On Thursday, December 17, we presented the book \"Origins and History of Salmon Farming in Chile\" in Puerto Varas. In the weeks leading up to the event, we also published a series of interviews with pioneers, authorities, scientists, trade associations, and workers. Read together, these conversations offer more than just anecdotes. They show how an industry that today connects more than 337,000 people was built, what made it grow, and what put it at risk. An industry born of a national effort The Lautaro fish hatchery opened in 1914. Since 1905, the government had already been stocking rivers with eggs brought from Germany. In 1968, Pablo Aguilera transported 30,000 rainbow trout fingerlings to Aysén in a plane belonging to the",
-        "no": "Torsdag 17. desember presenterte vi boken «Lakseoppdrettens opprinnelse og historie i Chile» i Puerto Varas. I ukene før publiserte vi også en rekke intervjuer med pionerer, myndigheter, forskere, bransjeorganisasjoner og arbeidere. Når man leser disse samtalene samlet, gir de oss mer enn bare anekdoter. De viser hvordan en næring som i dag omfatter mer enn 337 000 mennesker ble bygget opp, hva som fikk den til å vokse og hva som satte den i fare. En næring som ble til som følge av en nasjonal innsats. Fiskeoppdrettsanlegget i Lautaro åpnet i 1914. Allerede fra 1905 hadde staten satt ut rogn i elvene, rogn som var importert fra Tyskland. I 1968 fraktet Pablo Aguilera 30 000 regnbueørretyngel til Aysén med et fly fra"
+        "es": "La votación del Personaje del Año 2026 de InfoSALMON entra en su última semana. Hasta el lunes 28 de diciembre a las 23:59, el público puede elegir a la persona que más marcó a la salmonicultura chilena este año. El ganador se dará a conocer el martes 29 de diciembre en infosalmon.cl. Los cinco nominados al Personaje del Año 2026 Arturo Clément, expresidente de SalmonChile. En marzo cerró ocho años al frente del gremio, que tomó en 2018 en un momento crítico para la industria. Su gestión apostó por el diálogo en terreno con trabajadores y comunidades. Marcela Delgado, CEO de Sudvet. Llevó las soluciones botánicas para la salud del salmón a Noruega, Reino Unido y Australia. También sumó a Sud",
+        "en": "Voting for InfoSALMON's Person of the Year 2026 enters its final week. Until Monday, December 28 at 11:59 p.m., the public can choose the person who had the greatest impact on Chilean salmon farming this year. The winner will be announced on Tuesday, December 29, on infosalmon.cl. The five nominees for Person of the Year 2026 Arturo Clément, former president of SalmonChile. In March, she completed eight years at the helm of the trade association, which she took over in 2018 at a critical time for the industry. Her leadership focused on on-the-ground dialogue with workers and communities. Marcela Delgado, CEO of Sudvet. She brought botanical solutions for salmon health to Norway, the United Kingdom, and Australia. She also brought to Sudvet",
+        "no": "Avstemningen om InfoSALMONs Årets personlighet 2026 går inn i sin siste uke. Frem til mandag 28. desember kl. 23.59 kan publikum velge personen som har satt størst preg på den chilenske lakseoppdrettsnæringen i år. Vinneren blir kunngjort tirsdag 29. desember på infosalmon.cl. De fem nominerte til Årets personlighet 2026 Arturo Clément, tidligere leder for SalmonChile. I mars avsluttet hun åtte år som leder for bransjeorganisasjonen, en rolle hun overtok i 2018 på et kritisk tidspunkt for bransjen. Hennes ledelse satset på dialog på stedet med arbeidere og lokalsamfunn. Marcela Delgado, administrerende direktør i Sudvet. Hun brakte botaniske løsninger for laksehelse til Norge, Storbritannia og Australia. Hun har også bidratt til at Sud"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -172,97 +147,47 @@
         "en": "Industry & General",
         "no": "Bransjenyheter"
       },
-      "score": 13,
+      "score": 10,
       "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/lanzamiento-libro-historia-salmonicultura-chile-infosalmon-1024x683.png"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/votacion-personaje-del-ano-2026-v3.jpg"
     },
     {
       "title": {
-        "es": "Multi X, Skretting Chile y Veramaris establecen una alianza para fortalecer el suministro de omega-3 en salmonicultura",
-        "en": "Multi X, Skretting Chile, and Veramaris form a partnership to strengthen the supply of omega-3 in salmon farming",
-        "no": "Multi X, Skretting Chile og Veramaris inngår et samarbeid for å styrke forsyningen av omega-3 i lakseoppdrett"
+        "es": "Salmón noruego pierde fuerza en los mercados: precio de exportación cae 4,2% y retrocede el volumen semanal",
+        "en": "Norwegian salmon loses strength in the markets: export price drops by 4.2% and weekly volume declines",
+        "no": "Norsk laks mister styrke på markedene: Eksportprisen faller med 4,2 % og det ukentlige volumet går tilbake"
       },
-      "url": "https://www.mundoacuicola.cl/new/multi-x-skretting-chile-y-veramaris-establecen-una-alianza-para-fortalecer-el-suministro-de-omega-3-en-salmonicultura/",
-      "date": "Fri, 18 Dec 2026 16:00:27 +0000",
+      "url": "https://infosalmon.cl/salmon-noruego-pierde-fuerza-en-los-mercados-precio-de-exportacion-cae-42-y-retrocede-el-volumen-semanal/",
+      "date": "Wed, 23 Dec 2026 19:45:56 +0000",
       "summary": {
-        "es": "La colaboración entre las tres empresas busca fortalecer la disponibilidad de materias primas renovables, mantener la calidad nutricional de los alimentos acuícolas y reducir la exposición a eventuales interrupciones del suministro. La entrada Multi X, Skretting Chile y Veramaris establecen una alianza para fortalecer el suministro de omega-3 en salmonicultura se publicó primero en Mundoacuicola .",
-        "en": "The collaboration between the three companies aims to increase the availability of renewable raw materials, maintain the nutritional quality of aquaculture feed, and reduce exposure to potential supply disruptions. The article \"Multi X, Skretting Chile, and Veramaris form a partnership to strengthen the supply of omega-3 in salmon farming\" was first published on Mundoacuicola.",
-        "no": "Samarbeidet mellom de tre selskapene har som mål å styrke tilgangen på fornybare råvarer, opprettholde den ernæringsmessige kvaliteten på akvakulturfôr og redusere risikoen for eventuelle forsyningsavbrudd. Artikkelen «Multi X, Skretting Chile og Veramaris inngår et samarbeid for å styrke tilførselen av omega-3 i lakseoppdrett» ble først publisert på Mundoacuicola."
-      },
-      "source": "Mundo Acuicola",
-      "source_id": "mundoacuicola",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": true,
-      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/Multi-X-Skretting-Chile-y-Veramaris-se-alian-por-omega-3-de-algas.png"
-    },
-    {
-      "title": {
-        "es": "Ximena Rincón llega a Economía con una agenda salmonera pendiente y el respaldo del Consejo del Salmón",
-        "en": "Ximena Rincón takes over as Minister of Economy with an outstanding salmon agenda and the support of the Salmon Council",
-        "no": "Ximena Rincón kommer til Finansdepartementet med en uavklart lakseagenda og støtte fra Lakserådet"
-      },
-      "url": "https://infosalmon.cl/consejo-del-salmon-xmena-rincon-ministerio-economia-cambio-gabinete/",
-      "date": "Sun, 20 Dec 2026 23:41:30 +0000",
-      "summary": {
-        "es": "El Consejo del Salmón valoró el cambio de gabinete anunciado este viernes por el Presidente José Antonio Kast. En él, Ximena Rincón dejó Energía para asumir Economía, y Daniel Mas continuará solo al frente de Minería. «La experiencia y compromiso de las autoridades que se incorporan o que asumen nuevas responsabilidades en el gabinete, confirman la disposición del gobierno de avanzar en los temas más urgentes que enfrenta nuestro país, como son la recuperación del empleo y de la actividad económica», señaló Guillermo Turner , director ejecutivo del gremio, quien asumió la conducción de la entidad el lunes pasado. «La industria salmonicultora es clave en ambas prioridades y cuenta con todo el",
-        "en": "The Salmon Council welcomed the cabinet reshuffle announced this Friday by President José Antonio Kast. In the reshuffle, Ximena Rincón left the Ministry of Energy to take over the Ministry of Economy, and Daniel Mas will continue to head the Ministry of Mining alone. \"The experience and commitment of the officials who are joining or taking on new responsibilities in the cabinet confirm the government's willingness to make progress on the most pressing issues facing our country, such as the recovery of employment and economic activity,\" said Guillermo Turner, Executive Director of the association, who took over the leadership of the organization last Monday. “The salmon farming industry is key to both priorities and has all the",
-        "no": "Consejo del Salmón uttrykte seg positivt om regjeringsendringen som president José Antonio Kast kunngjorde denne fredagen. Ximena Rincón forlot Energidepartementet for å overta Økonomidepartementet, mens Daniel Mas fortsetter som leder for kun Gruvedepartementet. «Erfaringen og engasjementet til dem som tiltrer eller får nye ansvarsområder i regjeringen, bekrefter regjeringens vilje til å gå videre med de mest presserende sakene landet vårt står overfor, som gjenoppretting av sysselsettingen og den økonomiske aktiviteten», sa Guillermo Turner, administrerende direktør i bransjeorganisasjonen, som overtok ledelsen sist mandag. «Lakseindustrien er avgjørende for begge prioriteringene og har all"
+        "es": "El mercado internacional del salmón vuelve a mostrar señales de ajuste. Durante la semana comprendida entre el 14 y el 20 de diciembre de 2026, el precio promedio de exportación del salmón fresco noruego se situó en 80,81 coronas noruegas por kilo (US$8,14/kg), lo que representa una disminución del 4,2% respecto de los siete días anteriores. La cifra confirma una corrección en los valores de comercialización del principal producto acuícola de exportación de Noruega, en un período en que también se observó una reducción de los volúmenes enviados a los mercados internacionales. De acuerdo con el reporte publicado el 23 de diciembre por Statistics Norway (SSB), los exportadores noruegos comerci",
+        "en": "The international salmon market is once again showing signs of adjustment. During the week of December 14-20, 2026, the average export price of fresh Norwegian salmon stood at 80.81 Norwegian kroner per kilo (US$ 8.14/kg), down 4.2% from the previous seven days. The figure confirms a correction in the market values of Norway's main aquaculture export product, in a period when there was also a reduction in the volumes shipped to international markets. According to the report published on December 23 by Statistics Norway (SSB), Norwegian exporters traded",
+        "no": "Det internasjonale laksemarkedet viser igjen tegn til justering. I uken fra 14. til 20. desember 2026 lå gjennomsnittlig eksportpris for fersk norsk laks på 80,81 norske kroner per kilo (8,14 USD/kg), noe som utgjør en nedgang på 4,2 % sammenlignet med de foregående syv dagene. Tallet bekrefter en korreksjon i salgsverdiene for Norges viktigste akvakulturprodukt for eksport, i en periode da det også ble observert en reduksjon i volumene som ble sendt til internasjonale markeder. Ifølge rapporten publisert 23. desember av Statistisk sentralbyrå (SSB) handlet norske eksportører"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": true,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Ministra_Ximena_Rincon_Gonzalez-e1797810022904.jpg"
-    },
-    {
-      "title": {
-        "es": "Estudio revela cómo influye el tamaño del salmón chileno en su precio de exportación",
-        "en": "Study reveals how the size of Chilean salmon influences its export price",
-        "no": "Undersøkelse viser hvordan størrelsen på chilensk laks påvirker eksportprisen"
-      },
-      "url": "https://www.aqua.cl/estudio-internacional-revela-como-influye-el-tamano-del-salmon-chileno-en-su-precio-de-exportacion/",
-      "date": "Mon, 21 Dec 2026 09:47:00 +0000",
-      "summary": {
-        "es": "¿Un salmón más grande siempre obtiene un mejor precio de venta? Aunque podría parecer lógico, una nueva investigación científica demuestra que esta relación es más compleja. El estudio &#8220;Size premia in export prices: Evidence from Chilean salmon exports&#8221; (Primas por tamaño en los precios de exportación: evidencia de las exportaciones chilenas de salmón) , publicado en la revista internacional A quaculture Economics &amp; Management , revela que el valor comercial del salmón chileno depende también de su presentación, el mercado de destino y las características de las empresas exportadoras. La investigación fue desarrollada por el académico de BI Norwegian Business School e investi",
-        "en": "Does a larger salmon always fetch a better selling price? Although it might seem logical, new scientific research shows that this relationship is more complex. The study \"Size premia in export prices: Evidence from Chilean salmon exports\" (Size Premiums in Export Prices: Evidence from Chilean Salmon Exports), published in the international journal Aquaculture Economics &amp; Management, reveals that the commercial value of Chilean salmon also depends on its presentation, the target market, and the characteristics of the exporting companies. The research was conducted by the academic from BI Norwegian Business School and researcher",
-        "no": "Oppnår en større laks alltid en bedre salgspris? Selv om det kan virke logisk, viser ny forskning at sammenhengen er mer kompleks. Studien «Size premia in export prices: Evidence from Chilean salmon exports» (Størrelsespremier i eksportpriser: evidens fra chilensk lakseeksport), publisert i det internasjonale tidsskriftet Aquaculture Economics & Management, viser at den kommersielle verdien av chilensk laks også avhenger av presentasjonsform, destinasjonsmarked og egenskaper ved eksportbedriftene. Forskningen ble utført av akademikeren ved BI Norwegian Business School og"
-      },
-      "source": "AQUA",
-      "source_id": "aquacl",
       "category": "market",
       "category_label": {
         "es": "Mercado",
         "en": "Market & Business",
         "no": "Marked og naringsliv"
       },
-      "score": 22,
+      "score": 16,
       "cross_source": true,
-      "image": ""
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Mercado-de-salmon-noruego-1024x576.png"
     },
     {
       "title": {
-        "es": "¿Salmones más grandes, mejores precios? Estudio de 14 años de exportaciones chilenas desafía esta premisa",
-        "en": "Bigger salmon, better prices? A 14-year study of Chilean exports challenges this premise",
-        "no": "Større laks, bedre priser? En studie av 14 års chilensk eksport setter denne påstanden på prøve"
+        "es": "Banco Central revela informe económico y ratifican a Juan Andrés Fontaine como nuevo consejero",
+        "en": "Central Bank releases economic report and ratifies Juan Andrés Fontaine as new board member",
+        "no": "Sentralbanken legger frem økonomisk rapport og bekrefter Juan Andrés Fontaine som nytt styremedlem"
       },
-      "url": "https://infosalmon.cl/salmones-mas-grandes-mejores-precios-estudio-de-14-anos-de-exportaciones-chilenas-desafia-esta-premisa/",
-      "date": "Sun, 20 Dec 2026 23:59:48 +0000",
+      "url": "https://infosalmon.cl/banco-central-revela-informe-economico-y-ratifican-a-juan-andres-fontaine-como-nuevo-consejero/",
+      "date": "Wed, 23 Dec 2026 19:36:49 +0000",
       "summary": {
-        "es": "¿Producir salmones de mayor tamaño garantiza mejores precios de exportación? Una investigación científica internacional entrega nuevos antecedentes para responder esta pregunta. Revela que la relación entre el peso del pescado y su valor comercial es bastante más compleja de lo que podría suponerse. El estudio « Size premia in export prices: Evidence from Chilean salmon exports » (Primas por tamaño en los precios de exportación: evidencia de las exportaciones chilenas de salmón), publicado en la revista científica Aquaculture Economics &amp; Management. Analizó el comportamiento de los precios de exportación del salmón chileno durante un período de 14 años. La investigación fue desarrollada ",
-        "en": "Does producing larger salmon guarantee better export prices? An international scientific study provides new information to answer this question. It reveals that the relationship between the weight of the fish and its commercial value is much more complex than one might assume. The study \"Size premia in export prices: Evidence from Chilean salmon exports,\" published in the scientific journal Aquaculture Economics &amp; Management. The study analyzed the behavior of Chilean salmon export prices over a 14-year period. The research was conducted",
-        "no": "Garanterer produksjon av større laks bedre eksportpriser? En internasjonal vitenskapelig studie gir ny kunnskap som kan besvare dette spørsmålet. Den viser at sammenhengen mellom fiskens vekt og dens kommersielle verdi er langt mer kompleks enn man kunne anta. Studien «Size premia in export prices: Evidence from Chilean salmon exports» (Størrelsespremier i eksportpriser: evidens fra chilensk lakseeksport) er publisert i det vitenskapelige tidsskriftet Aquaculture Economics & Management. Den analyserte utviklingen i eksportprisene på chilensk laks over en periode på 14 år. Forskningen ble utført"
+        "es": "Las exportaciones de bienes de la Región de Magallanes registraron un crecimiento de 41,9% durante el tercer trimestre de 2026, uno de los resultados más destacados del comercio exterior regional en el período. Entre los factores que incidieron en este desempeño, el Banco Central identificó expresamente los envíos de salmones y material de transporte. Así lo revela el último informe de Producto Interno Bruto Regional, publicado el 23 de diciembre por el Banco Central de Chile, que entrega un panorama del desempeño económico de las regiones del país durante julio, agosto y septiembre de 2026. De acuerdo con el documento, el incremento de las exportaciones de Magallanes estuvo acompañado por u",
+        "en": "Exports of goods from the Magallanes Region grew by 41.9% in the third quarter of 2026, one of the most notable results in regional foreign trade during the period. Among the factors that influenced this performance, the Central Bank specifically identified salmon shipments and transport equipment. This is revealed by the latest Regional Gross Domestic Product report, published on December 23 by the Central Bank of Chile, which provides an overview of the economic performance of the country's regions during July, August, and September 2026. According to the document, the increase in Magallanes' exports was accompanied by",
+        "no": "Eksporten av varer fra Magallanes-regionen registrerte en vekst på 41,9 % i tredje kvartal 2026, et av de mest fremtredende resultatene for regionens utenrikshandel i perioden. Blant faktorene som påvirket dette resultatet, identifiserte sentralbanken uttrykkelig eksporten av laks og transportutstyr. Dette fremgår av den siste rapporten om regionalt bruttonasjonalprodukt, som ble publisert 23. desember av Chiles sentralbank, og som gir et overblikk over de økonomiske resultatene i landets regioner i juli, august og september 2026. I henhold til dokumentet ble økningen i eksporten fra Magallanes ledsaget av"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -274,7 +199,32 @@
       },
       "score": 14,
       "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Salmon-fresco-en-distintos-tamanos-1024x683.png"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/fontainebancocentral2.webp"
+    },
+    {
+      "title": {
+        "es": "Andfjord Salmon supera los 5 kilos en cultivo en tierra con un 98,4% de supervivencia y un FCR de 1,01",
+        "en": "Andfjord Salmon exceeds 5 kilos in land-based farming with a 98.4% survival rate and an FCR of 1.01",
+        "no": "Andfjord Salmon overstiger 5 kilo i landbasert oppdrett med 98,4 % overlevelse og en FCR på 1,01"
+      },
+      "url": "https://infosalmon.cl/andfjord-salmon-cosecha-1797-toneladas-k1-supera-5-kg-kvalnes/",
+      "date": "Wed, 23 Dec 2026 19:50:43 +0000",
+      "summary": {
+        "es": "Andfjord Salmon Group AS informó que mantuvo un sólido crecimiento y altas tasas de supervivencia durante noviembre y diciembre en todas sus piscinas operativas en Kvalnes, Andøya (Noruega). Asimismo, la compañía concretó con éxito nuevas cosechas de salmón desde la piscina K0 en las últimas semanas. Al respecto, el CEO de Andfjord Salmon , Martin Rasmussen, destacó el desempeño del cierre de año: “El pez en la piscina K1 sigue creciendo a un ritmo rápido y ya superó un peso vivo promedio de 5 kilogramos por salmón. Los ejemplares en las demás piscinas sembradas, que aún se encuentran en etapas tempranas de sus respectivos ciclos productivos, también muestran una sólida ganancia de peso y ta",
+        "en": "Andfjord Salmon Group AS reported that it maintained strong growth and high survival rates during November and December in all its operational pools in Kvalnes, Andøya (Norway). The company also successfully completed new salmon harvests from the K0 pool in recent weeks. In this regard, Andfjord Salmon CEO Martin Rasmussen highlighted the year-end performance: “The fish in pool K1 continue to grow at a rapid pace and have already exceeded an average live weight of 5 kilograms per salmon. The fish in the other stocked pools, which are still in the early stages of their respective production cycles, are also showing strong weight gain and",
+        "no": "Andfjord Salmon Group AS informó que mantuvo un sólido crecimiento y altas tasas de supervivencia durante noviembre y diciembre en todas sus piscinas operativas en Kvalnes, Andøya (Noruega). Asimismo, la compañía concretó con éxito nuevas cosechas de salmón desde la piscina K0 en las últimas semanas. Al respecto, el CEO de Andfjord Salmon , Martin Rasmussen, destacó el desempeño del cierre de año: “El pez en la piscina K1 sigue creciendo a un ritmo rápido y ya superó un peso vivo promedio de 5 kilogramos por salmón. Los ejemplares en las demás piscinas sembradas, que aún se encuentran en etapas tempranas de sus respectivos ciclos productivos, también muestran una sólida ganancia de peso y ta"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "market",
+      "category_label": {
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Andfjord-salmon-scaled.jpg"
     },
     {
       "title": {
@@ -286,8 +236,8 @@
       "date": "",
       "summary": {
         "es": "*Columna de opinión para Salmonexpert de Olivier Safir, CEO de Pact & Partners, firma de executive search con sede en Boston y Miami. US$2.567,1 millones entre enero y noviembre: a eso ascendieron las exportaciones de salmón y trucha a Estados Unidos, según datos del Servicio Nacional de Aduanas publicados por Salmonexpert el 15 de diciembre. Ese mercado representó el 39,42% de los retornos totales, que llegaron a US$6.512,9 millones. Es algo menos que el 40,22% de igual período de 2025. Aun así, casi cuatro de cada diez dólares que genera la industria siguen viniendo de Estados Unidos.",
-        "en": "*Opinion column for Salmonexpert by Olivier Safir, CEO of Pact & Partners, an executive search firm based in Boston and Miami. US$2,567.1 million between January and November: that was the value of salmon and trout exports to the United States, according to data from the National Customs Service published by Salmonexpert on December 15. That market accounted for 39.42% of total revenues, which reached US$6,512.9 million. This is slightly less than the 40.22% recorded in the same period of 2025. Even so, nearly four out of every ten dollars generated by the industry still come from the United States.",
-        "no": "*Meningsinnlegg for Salmonexpert av Olivier Safir, administrerende direktør i Pact & Partners, et executive search-firma med kontorer i Boston og Miami. 2 567,1 millioner USD mellom januar og november: så mye utgjorde eksporten av laks og ørret til USA, ifølge tall fra Chiles nasjonale tollvesen publisert av Salmonexpert 15. desember. Dette markedet sto for 39,42 % av de samlede eksportinntektene, som nådde 6 512,9 millioner USD. Det er noe mindre enn 40,22 % i samme periode i 2025. Likevel kommer fortsatt nesten fire av hver tiende dollar industrien genererer, fra USA."
+        "en": "*Opinion column for Salmonexpert by Olivier Safir, CEO of Pact & Partners, an executive search firm based in Boston and Miami. US$2,567.1 million between January and November: that was the value of salmon and trout exports to the United States, according to data from the National Customs Service published by Salmonexpert on December 15. That market accounted for 39.42% of total revenues, which reached US$6,512.9 million. This is slightly less than the 40.22% recorded in the same period of 2025. Even so, almost four out of every ten dollars generated by the industry still come from the United States.",
+        "no": "*Columna de opinión para Salmonexpert de Olivier Safir, CEO de Pact & Partners, firma de executive search con sede en Boston y Miami. US$2.567,1 millones entre enero y noviembre: a eso ascendieron las exportaciones de salmón y trucha a Estados Unidos, según datos del Servicio Nacional de Aduanas publicados por Salmonexpert el 15 de diciembre. Ese mercado representó el 39,42% de los retornos totales, que llegaron a US$6.512,9 millones. Es algo menos que el 40,22% de igual período de 2025. Aun así, casi cuatro de cada diez dólares que genera la industria siguen viniendo de Estados Unidos."
       },
       "source": "Salmon Expert",
       "source_id": "salmonexpert",
@@ -300,6 +250,56 @@
       "score": 11,
       "cross_source": false,
       "image": "https://image.salmonexpert.cl/2227176.jpg?imageId=2227176&x=0&y=21.23&cropw=100&croph=31.85&panox=0&panoy=21.23&panow=100&panoh=31.85&width=1200&height=683"
+    },
+    {
+      "title": {
+        "es": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
+        "en": "Mowi earns Triple A recognition for its performance in climate, forests, and water",
+        "no": "Mowi får Triple A-anerkjennelse for sine resultater innen klima, skog og vann"
+      },
+      "url": "https://www.aqua.cl/mowi-obtiene-reconocimiento-triple-a-por-su-desempeno-en-clima-bosques-y-agua/",
+      "date": "Thu, 24 Dec 2026 09:49:00 +0000",
+      "summary": {
+        "es": "Por primera vez, Mowi se ha ganado un lugar en la Lista A de CDP en las categorías de cambio climático, seguridad hídrica y bosques, obteniendo una calificación A en las tres categorías. CDP, fundada como el “Proyecto de Divulgación de Carbono”, es un referente mundial en desempeño ambiental y transparencia corporativa. Sus puntuaciones muestran el grado de comprensión que tienen las empresas sobre su impacto ambiental y las medidas que adoptan para abordar el cambio climático y proteger la naturaleza. Lograr la Triple A Mowi es una de las 39 empresas a nivel mundial que lograron la calificación Triple A en 2026, lo que representa aproximadamente el 0,2 % de las empresas evaluadas. En el con",
+        "en": "For the first time, Mowi has earned a place on CDP's A List in the categories of climate change, water security, and forests, receiving an A rating in all three categories. CDP, founded as the \"Carbon Disclosure Project,\" is a global benchmark for environmental performance and corporate transparency. Their scores show the degree to which companies understand their environmental impact and the measures they take to address climate change and protect nature. Achieving Triple A Mowi is one of 39 companies worldwide that achieved the Triple A rating in 2026, representing approximately 0.2% of the companies assessed. In the",
+        "no": "Por primera vez, Mowi se ha ganado un lugar en la Lista A de CDP en las categorías de cambio climático, seguridad hídrica y bosques, obteniendo una calificación A en las tres categorías. CDP, fundada como el “Proyecto de Divulgación de Carbono”, es un referente mundial en desempeño ambiental y transparencia corporativa. Sus puntuaciones muestran el grado de comprensión que tienen las empresas sobre su impacto ambiental y las medidas que adoptan para abordar el cambio climático y proteger la naturaleza. Lograr la Triple A Mowi es una de las 39 empresas a nivel mundial que lograron la calificación Triple A en 2026, lo que representa aproximadamente el 0,2 % de las empresas evaluadas. En el con"
+      },
+      "source": "AQUA",
+      "source_id": "aquacl",
+      "category": "environment",
+      "category_label": {
+        "es": "Medioambiente",
+        "en": "Environment & Sustainability",
+        "no": "Miljo og baerekraft"
+      },
+      "score": 9,
+      "cross_source": false,
+      "image": ""
+    },
+    {
+      "title": {
+        "es": "Canadá da marcha atrás en su política salmonicultora y aplaza hasta 2034 el fin de las jaulas abiertas",
+        "en": "Canada reverses its salmon farming policy and postpones the end of open-net pens until 2034",
+        "no": "Canada gjør en U-sving i sin lakseoppdrettspolitikk og utsetter avviklingen av åpne merder til 2034"
+      },
+      "url": "https://infosalmon.cl/salmonicultura-canada-aplaza-cierre-jaulas-2034/",
+      "date": "Wed, 23 Dec 2026 20:39:31 +0000",
+      "summary": {
+        "es": "El Gobierno de Canadá anunció este miércoles 23 de diciembre un cambio sustantivo en su política sobre el futuro de la salmonicultura en Columbia Británica. La administración de Mark Carney permitirá que los titulares de licencias, con el respaldo de las Primeras Naciones titulares de derechos en sus territorios, continúen operando con las tecnologías actuales hasta 2034. La decisión modifica el plazo establecido en junio de 2024 por el entonces Gobierno de Justin Trudeau, que contemplaba poner fin al cultivo de salmones en jaulas de redes abiertas a más tardar el 30 de junio de 2029. Un nuevo enfoque regulatorio El anuncio, encabezado por la ministra de Pesca, Joanne Thompson, incorpora un ",
+        "en": "On Wednesday, December 23, the Government of Canada announced a substantial change in its policy on the future of salmon farming in British Columbia. The Mark Carney administration will allow license holders, with the support of the First Nations that hold rights in their territories, to continue operating with current technologies until 2034. The decision modifies the deadline set in June 2024 by Justin Trudeau's government at the time, which called for an end to salmon farming in open-net pens by June 30, 2029. A new regulatory approach The announcement, led by Minister of Fisheries Joanne Thompson, incorporates a",
+        "no": "El Gobierno de Canadá anunció este miércoles 23 de diciembre un cambio sustantivo en su política sobre el futuro de la salmonicultura en Columbia Británica. La administración de Mark Carney permitirá que los titulares de licencias, con el respaldo de las Primeras Naciones titulares de derechos en sus territorios, continúen operando con las tecnologías actuales hasta 2034. La decisión modifica el plazo establecido en junio de 2024 por el entonces Gobierno de Justin Trudeau, que contemplaba poner fin al cultivo de salmones en jaulas de redes abiertas a más tardar el 30 de junio de 2029. Un nuevo enfoque regulatorio El anuncio, encabezado por la ministra de Pesca, Joanne Thompson, incorpora un "
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "regulatory",
+      "category_label": {
+        "es": "Regulatorio",
+        "en": "Regulatory & Policy",
+        "no": "Regulering og politikk"
+      },
+      "score": 10,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/mark-carney.webp"
     }
   ]
 }
