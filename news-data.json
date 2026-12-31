@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-28T12:35:02Z",
+  "updated": "2026-12-31T12:35:41Z",
   "articles": [
     {
       "title": {
-        "es": "Manejo del Caligus: UACh lidera proyecto para una salmonicultura más sostenible",
-        "en": "Caligus management: UACh leads project for more sustainable salmon farming",
-        "no": "Håndtering av Caligus: UACh leder et prosjekt for mer bærekraftig lakseoppdrett"
+        "es": "Valorización de la sangre del salmón: AquaChile y estudiantes UC encuentran innovadoras soluciones",
+        "en": "Valorization of salmon blood: AquaChile and UC students find innovative solutions",
+        "no": "Verdsetting av lakseblod: AquaChile og UC-studenter finner innovative løsninger"
       },
-      "url": "https://www.salmonexpert.cl/aquabyte-caligidosis-caligus/manejo-del-caligus-uach-lidera-proyecto-para-una-salmonicultura-mas-sostenible/2222758",
+      "url": "https://www.salmonexpert.cl/aquachile-economia-circular-estudiantes/valorizacion-de-la-sangre-del-salmon-aquachile-y-estudiantes-uc-encuentran-innovadoras-soluciones/2230631",
       "date": "",
       "summary": {
-        "es": "La iniciativa, financiada por el Gobierno Regional de Los Lagos y desarrollada en colaboración con las empresas Mowi y Aquabyte, busca generar herramientas predictivas, de diagnóstico y prevención para mejorar el manejo de la Caligidosis en la industria salmonicultora.",
-        "en": "The initiative, funded by the Regional Government of Los Lagos and developed in collaboration with the companies Mowi and Aquabyte, aims to create predictive, diagnostic, and preventive tools to improve the management of caligidosis in the salmon farming industry.",
-        "no": "Initiativet, som finansieres av regionmyndighetene i Los Lagos og utvikles i samarbeid med selskapene Mowi og Aquabyte, har som mål å utvikle prediktive, diagnostiske og forebyggende verktøy for å forbedre håndteringen av lakselus i lakseoppdrettsnæringen."
+        "es": "Por segundo año consecutivo, AquaChile participó en el programa Sin Límites del Centro de Innovación UC, donde estudiantes investigaron tecnologías y oportunidades para abordar desafíos reales de la empresa.",
+        "en": "For the second year in a row, AquaChile participated in the Sin Límites (Unlimited) program of the UC Innovation Center, where students researched technologies and opportunities to address the company's real-world challenges.",
+        "no": "For andre år på rad deltok AquaChile i programmet Sin Límites (Uten grenser) ved UC-innovasjonssenteret, der studenter undersøkte teknologier og muligheter for å løse reelle utfordringer i selskapet."
       },
       "source": "Salmon Expert",
       "source_id": "salmonexpert",
@@ -22,47 +22,72 @@
         "en": "Technology",
         "no": "Teknologi"
       },
-      "score": 6,
-      "cross_source": false,
-      "image": "https://image.salmonexpert.cl/2222773.jpg?imageId=2222773&x=0&y=18.23&cropw=100&croph=63.55&panox=0&panoy=18.23&panow=100&panoh=63.55&width=1200&height=683"
+      "score": 8,
+      "cross_source": true,
+      "image": "https://image.salmonexpert.cl/2230637.jpg?imageId=2230637&x=0&y=23.02&cropw=100&croph=63.86&panox=0&panoy=23.02&panow=100&panoh=63.86&width=1200&height=683"
     },
     {
       "title": {
-        "es": "Sudvet Corp dicta cátedra en Escocia sobre manejo de sea lice",
-        "en": "Sudvet Corp gives lecture in Scotland on sea lice management",
-        "no": "Sudvet Corp holder forelesning i Skottland om håndtering av lakselus"
+        "es": "¿Cómo combatir el SRS sin antibióticos? Investigación chilena gana premio por innovadora estrategia terapéutica",
+        "en": "How can we combat SRS without antibiotics? Chilean research wins award for innovative therapeutic strategy",
+        "no": "Hvordan bekjempe SRS uten antibiotika? Chilensk forskning vinner pris for innovativ terapeutisk strategi"
       },
-      "url": "https://www.salmonexpert.cl/caligus-escocia-piojo/sudvet-corp-dicta-catedra-en-escocia-sobre-manejo-de-sea-lice/2217158",
-      "date": "",
+      "url": "https://infosalmon.cl/como-combatir-la-srs-sin-antibioticos/",
+      "date": "Thu, 31 Dec 2026 00:20:03 +0000",
       "summary": {
-        "es": "El pasado miércoles 11 de noviembre el COO de la compañía de bienestar animal, Alan Schwerter, expuso en MASTS, principal evento de innovación de Glasgow.",
-        "en": "Last Wednesday, November 11, the COO of the animal welfare company, Alan Schwerter, spoke at MASTS, Glasgow's leading innovation event.",
-        "no": "Onsdag 11. november holdt COO-en i dyrevelferdsselskapet, Alan Schwerter, et foredrag på MASTS, det viktigste innovasjonsarrangementet i Glasgow."
+        "es": "Una investigación de la Universidad de Chile que busca nuevas alternativas terapéuticas contra la septicemia rickettsial salmonídea (SRS), una de las principales enfermedades infecciosas de la salmonicultura nacional, fue reconocida en un importante encuentro científico. Su autora, Francisca Vera Tamargo, obtuvo el premio a la mejor comunicación libre en la categoría Estudiante de Postgrado de la LXIX Reunión Anual de la Sociedad de Biología de Chile. La investigación apunta a comprender cómo la bacteria Piscirickettsia salmonis , causante del SRS, altera el funcionamiento de las células inmunitarias del salmón del Atlántico. A partir de estos hallazgos, el equipo busca identificar nuevos bl",
+        "en": "A study by the University of Chile that seeks new therapeutic alternatives against salmonid rickettsial septicemia (SRS), one of the main infectious diseases in Chilean salmon farming, was recognized at a major scientific conference. Its author, Francisca Vera Tamargo, won the award for best free paper in the Postgraduate Student category at the 69th Annual Meeting of the Chilean Society of Biology. The research aims to understand how the bacterium Piscirickettsia salmonis, which causes SRS, alters the functioning of Atlantic salmon immune cells. Based on these findings, the team seeks to identify new bl",
+        "no": "En undersøkelse fra Universitetet i Chile som søker etter nye terapeutiske alternativer mot rickettsial septikemi hos laksefisk (SRS), en av de viktigste infeksjonssykdommene i den nasjonale lakseoppdrettsnæringen, ble anerkjent på et viktig vitenskapelig møte. Forfatteren, Francisca Vera Tamargo, mottok prisen for beste frie foredrag i kategorien doktorgradsstudenter under det 69. årsmøtet til det chilenske biologiske selskapet. Forskningen tar sikte på å forstå hvordan bakterien Piscirickettsia salmonis, som forårsaker SRS, forstyrrer funksjonen til immuncellene hos atlanterhavslaks. Basert på disse funnene forsøker teamet å identifisere nye bl"
       },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
       "category": "technology",
       "category_label": {
         "es": "Tecnologia",
         "en": "Technology",
         "no": "Teknologi"
       },
-      "score": 5,
+      "score": 8,
       "cross_source": false,
-      "image": "https://image.salmonexpert.cl/2217163.jpg?imageId=2217163&x=0&y=30.62&cropw=100&croph=38.17&panox=0&panoy=30.62&panow=100&panoh=38.17&width=1200&height=683"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/detalle-foto-portada-fran-vera.png.png"
     },
     {
       "title": {
-        "es": "Tribunal Ambiental confirma RCA de piscicultura en Puerto Montt",
-        "en": "Environmental Court upholds Environmental Qualification Resolution (RCA) for fish farm in Puerto Montt",
-        "no": "Miljødomstolen bekrefter miljøgodkjenningen (RCA) for et akvakulturanlegg i Puerto Montt"
+        "es": "Los Lagos inicia su Centro Tecnológico de Economía Circular",
+        "en": "Los Lagos launches its Circular Economy Technology Center",
+        "no": "Los Lagos starter sitt teknologisenter for sirkulær økonomi"
       },
-      "url": "https://www.aqua.cl/tribunal-ambiental-confirma-la-rca-de-piscicultura-en-puerto-montt/",
-      "date": "Mon, 28 Dec 2026 09:49:00 +0000",
+      "url": "https://www.mundoacuicola.cl/new/los-lagos-inicia-su-centro-tecnologico-de-economia-circular/",
+      "date": "Tue, 29 Dec 2026 14:00:03 +0000",
       "summary": {
-        "es": "El Tercer Tribunal Ambiental rechazó la reclamación presentada por vecinos del sector y confirmó la Resolución de Calificación Ambiental (RCA) favorable del proyecto “Piscicultura de Recirculación Biotecnológica Punta Capacho” , perteneciente a Novofish S.A. La acción judicial fue interpuesta por la Junta de Vecinos N.º 48 Huelmo y habitantes del sector, quienes solicitaron dejar sin efecto la resolución de la Comisión de Evaluación de la Región de Los Lagos . Dicha resolución había rechazado la solicitud de invalidación de la RCA del proyecto, ubicado en Puerto Montt. Tribunal reconoce legitimación de la junta de vecinos En su sentencia, el tribunal descartó las ilegalidades planteadas por ",
-        "en": "The Third Environmental Court rejected the complaint filed by residents of the area and upheld the favorable Environmental Qualification Resolution (RCA) for the \"Punta Capacho Biotechnological Recirculation Fish Farm\" project, owned by Novofish S.A. The legal action was filed by Neighborhood Association No. 48 Huelmo and residents of the area, who requested that the resolution of the Evaluation Commission of the Los Lagos Region be nullified. This resolution had rejected the request to invalidate the Environmental Qualification Resolution (RCA) for the project, located in Puerto Montt. Court recognizes standing of the homeowners' association. In its ruling, the court dismissed the illegalities raised by",
-        "no": "Den tredje miljødomstolen avviste klagen fra beboere i området og stadfestet den positive miljøvurderingsbeslutningen (RCA) for prosjektet «Piscicultura de Recirculación Biotecnológica Punta Capacho», som tilhører Novofish S.A. Rettsaken ble anlagt av nabolagsrådet nr. 48 Huelmo og innbyggerne i området, som ba om at vedtaket fra vurderingskomiteen i regionen Los Lagos skulle oppheves. Nevnte vedtak hadde avvist anmodningen om ugyldiggjøring av miljøgodkjenningen (RCA) for prosjektet, som ligger i Puerto Montt. Domstolen anerkjenner borettslagets partsstatus. I dommen avviste domstolen de ulovlighetene som ble påpekt av"
+        "es": "El proyecto, impulsado por el Gobierno Regional y Corfo y liderado por la Universidad San Sebastián, contempla una inversión de $17.609 millones. Entre sus objetivos está facilitar que las pymes prueben tecnologías para aprovechar residuos y subproductos de sectores como la acuicultura, la agroindustria y la construcción. La entrada Los Lagos inicia su Centro Tecnológico de Economía Circular se publicó primero en Mundoacuicola .",
+        "en": "The project, promoted by the Regional Government and Corfo and led by the Universidad San Sebastián, involves an investment of $17.609 billion. Its objectives include making it easier for SMEs to test technologies to make use of waste and by-products from sectors such as aquaculture, agribusiness, and construction. The article \"Los Lagos Launches Its Circular Economy Technology Center\" was first published on Mundoacuicola.",
+        "no": "Prosjektet, som støttes av regionalmyndighetene og Corfo og ledes av Universidad San Sebastián, innebærer en investering på 17 609 millioner chilenske peso. Blant målene er å gjøre det enklere for små og mellomstore bedrifter å teste teknologier for å utnytte avfall og biprodukter fra sektorer som akvakultur, agroindustri og bygg- og anleggsvirksomhet. Innlegget Los Lagos åpner sitt teknologisenter for sirkulær økonomi ble først publisert på Mundoacuicola."
+      },
+      "source": "Mundo Acuicola",
+      "source_id": "mundoacuicola",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 12,
+      "cross_source": true,
+      "image": "https://www.mundoacuicola.cl/new/wp-content/uploads/2026/12/Los-Lagos-inicia-su-Centro-Tecnologico-de-Economia-Circular.png"
+    },
+    {
+      "title": {
+        "es": "SalmonChile recibe reconocimiento por su apoyo al programa de becas de Les Toques Blanches",
+        "en": "SalmonChile receives recognition for its support of the Les Toques Blanches scholarship program",
+        "no": "SalmonChile mottar anerkjennelse for sin støtte til Les Toques Blanches' stipendprogram"
+      },
+      "url": "https://www.aqua.cl/salmonchile-recibe-reconocimiento-por-su-apoyo-al-programa-de-becas-de-les-toques-blanches/",
+      "date": "Thu, 31 Dec 2026 09:46:00 +0000",
+      "summary": {
+        "es": "La Asociación de Chefs de Chile, Les Toques Blanches, conmemoró su 35° aniversario con una ceremonia que reunió a representantes del ámbito gastronómico, autoridades y actores del sector productivo. En la actividad, realizada en el Museo de Artes Decorativas del Centro Patrimonial Recoleta Dominica, en Santiago, SalmonChile recibió un reconocimiento por su apoyo al programa de becas gastronómicas de la organización. La distinción destacó el aporte del gremio salmonicultor a la formación de jóvenes talentos provenientes de establecimientos de educación técnico-profesional, así como su contribución a la descentralización de las oportunidades de desarrollo para estudiantes del sur del país. El ",
+        "en": "The Chilean Association of Chefs, Les Toques Blanches, celebrated its 35th anniversary with a ceremony that brought together representatives from the culinary world, government officials, and stakeholders from the production sector. At the event, held at the Museum of Decorative Arts of the Recoleta Dominica Heritage Center in Santiago, SalmonChile received an award for its support of the organization's culinary scholarship program. The award highlighted the salmon farming industry's contribution to training young talent from technical and vocational education institutions, as well as its contribution to decentralizing development opportunities for students in the south of the country. The",
+        "no": "Kokkeforeningen i Chile, Les Toques Blanches, feiret sitt 35-årsjubileum med en seremoni som samlet representanter fra gastronomiens verden, myndigheter og aktører fra produksjonssektoren. Under arrangementet, som ble avholdt i Museo de Artes Decorativas i Centro Patrimonial Recoleta Dominica i Santiago, mottok SalmonChile en anerkjennelse for sin støtte til organisasjonens stipendprogram for gastronomi. Utmerkelsen fremhevet lakseoppdrettsbransjens bidrag til utdanning av unge talenter fra teknisk-faglige utdanningsinstitusjoner, samt dens bidrag til desentralisering av utviklingsmuligheter for studenter fra den sørlige delen av landet."
       },
       "source": "AQUA",
       "source_id": "aquacl",
@@ -74,98 +99,123 @@
       },
       "score": 12,
       "cross_source": true,
+      "image": "https://www.aqua.cl/wp-content/uploads/2026/12/Les-Toques-3-1024x683.jpg"
+    },
+    {
+      "title": {
+        "es": "SalmonChile destaca lanzamiento de plataforma de datos educativos en la Región de Los Lagos",
+        "en": "SalmonChile highlights the launch of an educational data platform in the Los Lagos Region",
+        "no": "SalmonChile fremhever lanseringen av en plattform for utdanningsdata i Los Lagos-regionen"
+      },
+      "url": "https://www.salmonexpert.cl/datos-del-territorio-educacion-red-por-el-aprendizaje-los-lagos/salmonchile-destaca-lanzamiento-de-plataforma-de-datos-educativos-en-la-region-de-los-lagos/2229300",
+      "date": "",
+      "summary": {
+        "es": "La herramienta impulsada por la Red por el Aprendizaje Los Lagos, de la cual el gremio es parte, centraliza indicadores clave, mapas interactivos y más de 90 organizaciones para reducir brechas de aprendizaje.",
+        "en": "The tool, supported by the Los Lagos Learning Network, of which the association is a member, centralizes key indicators, interactive maps, and more than 90 organizations to reduce learning gaps.",
+        "no": "Verktøyet, som drives av nettverket Red por el Aprendizaje Los Lagos, som bransjeorganisasjonen er en del av, samler sentralt nøkkelindikatorer, interaktive kart og mer enn 90 organisasjoner for å redusere læringskløfter."
+      },
+      "source": "Salmon Expert",
+      "source_id": "salmonexpert",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 11,
+      "cross_source": true,
+      "image": "https://image.salmonexpert.cl/2229306.jpg?imageId=2229306&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+    },
+    {
+      "title": {
+        "es": "Aysén reunirá a expertos internacionales en las II Jornadas Latinoamericanas de Una Salud y Acuicultura",
+        "en": "Aysén will bring together international experts at the 2nd Latin American Conference on One Health and Aquaculture",
+        "no": "Aysén skal være vertskap for internasjonale eksperter under de 2. latinamerikanske konferansene om Én helse og akvakultur"
+      },
+      "url": "https://infosalmon.cl/una-salud-acuicultura-latinoamericana-2027/",
+      "date": "Wed, 30 Dec 2026 18:33:41 +0000",
+      "summary": {
+        "es": "La sostenibilidad de la acuicultura y los desafíos sanitarios que enfrenta la producción de alimentos de origen acuático serán protagonistas de las II Jornadas Latinoamericanas de Una Salud y Acuicultura, un encuentro científico internacional que se realizará el 13 y 14 de enero de 2027 en Coyhaique, Región de Aysén. La iniciativa busca fortalecer la colaboración entre la comunidad científica, el sector público y la industria acuícola, promoviendo soluciones basadas en evidencia científica para responder a los desafíos actuales de la actividad. Organizadas por la Universidad de Aysén y la Royal (Dick) School of Veterinary Studies de la University of Edinburgh, las jornadas proyectan reunir a",
+        "en": "The sustainability of aquaculture and the health challenges facing the production of food from aquatic sources will be the main topics of the 2nd Latin American Conference on One Health and Aquaculture, an international scientific event to be held on January 13 and 14, 2027, in Coyhaique, Aysén Region. The initiative seeks to strengthen collaboration between the scientific community, the public sector, and the aquaculture industry, promoting solutions based on scientific evidence to address the current challenges of the industry. Organized by the University of Aysén and the Royal (Dick) School of Veterinary Studies at the University of Edinburgh, the conference aims to bring together",
+        "no": "Bærekraften i akvakultur og de helsemessige utfordringene som produksjonen av mat fra akvatiske kilder står overfor, vil være hovedtemaene for den andre latinamerikanske konferansen om én helse og akvakultur, et internasjonalt vitenskapelig møte som vil finne sted 13. og 14. januar 2027 i Coyhaique, Aysén-regionen. Initiativet har som mål å styrke samarbeidet mellom forskermiljøet, offentlig sektor og akvakulturindustrien, og fremme løsninger basert på vitenskapelig dokumentasjon for å møte de nåværende utfordringene i næringen. Konferansene arrangeres av Universitetet i Aysén og Royal (Dick) School of Veterinary Studies ved Universitetet i Edinburgh, og har som mål å samle"
+      },
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 10,
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2025/03/Captura-de-pantalla-2025-03-05-152815.png"
+    },
+    {
+      "title": {
+        "es": "María Cecilia Martínez: “Tenemos la misión de demostrar y generar confianza entre los chilenos que no conocen la industria”",
+        "en": "María Cecilia Martínez: \"Our mission is to demonstrate and build trust among Chileans who are unfamiliar with the industry.\"",
+        "no": "María Cecilia Martínez: «Vi har som oppgave å vise og skape tillit blant chilenere som ikke kjenner bransjen»"
+      },
+      "url": "https://www.aqua.cl/maria-cecilia-martinez-tenemos-la-mision-de-demostrar-y-generar-confianza-entre-los-chilenos-que-no-conocen-la-industria/",
+      "date": "Thu, 31 Dec 2026 09:50:00 +0000",
+      "summary": {
+        "es": "¿Cómo fueron sus primeros años en la acuicultura y qué la motivó a ingresar a esta actividad? Mis primeros años fueron entretenidos y desafiantes. Venía de la industria de los hidrocoloides para alimentación humana, por lo que incorporarme a la salmonicultura, específicamente a la producción de alimentos para salmones, me abrió un mundo nuevo. Pude aplicar mis conocimientos y aprender de una industria con desafíos diarios. Aunque se trataba de un alimento, tenía una gran complejidad: debía utilizarse en el agua, por lo que no solo importaba la calidad nutricional, sino también la física. Inicialmente, los parámetros considerados eran dureza, flotabilidad, contenido de finos y calibre. Poster",
+        "en": "What were your first years in aquaculture like, and what motivated you to enter this field? My first years were fun and challenging. I came from the hydrocolloids industry for human food, so joining the salmon farming industry, specifically salmon feed production, opened up a whole new world for me. I was able to apply my knowledge and learn from an industry with daily challenges. Although it was a food product, it was highly complex: it had to be used in water, so not only the nutritional quality mattered, but also the physical quality. Initially, the parameters considered were hardness, buoyancy, fines content, and size. Poster",
+        "no": "Hvordan var de første årene dine innen akvakultur, og hva motiverte deg til å begynne med denne aktiviteten? De første årene var morsomme og utfordrende. Jeg kom fra hydrokolloidindustrien for næringsmidler til mennesker, så det å begynne i lakseoppdrettsbransjen, spesifikt innen produksjon av laksefôr, åpnet en helt ny verden for meg. Jeg kunne bruke kunnskapen min og lære av en bransje med daglige utfordringer. Selv om det var snakk om et fôr, var det svært komplekst: Det skulle brukes i vann, så det var ikke bare den ernæringsmessige kvaliteten som var viktig, men også den fysiske. I utgangspunktet var parametrene som ble vurdert hardhet, flyteevne, innhold av fine partikler og størrelse. Plakat"
+      },
+      "source": "AQUA",
+      "source_id": "aquacl",
+      "category": "industry",
+      "category_label": {
+        "es": "Industria",
+        "en": "Industry & General",
+        "no": "Bransjenyheter"
+      },
+      "score": 8,
+      "cross_source": false,
       "image": ""
     },
     {
       "title": {
-        "es": "SalmonChile impulsa la innovación productiva en Chiloé",
-        "en": "SalmonChile promotes productive innovation in Chiloé",
-        "no": "SalmonChile fremmer produktiv innovasjon på Chiloé"
+        "es": "Salmón noruego cierra diciembre con alza de 11,2% en su precio de exportación",
+        "en": "Norwegian salmon closed December with an 11.2% increase in its export price",
+        "no": "Norsk laks avslutter desember med en økning på 11,2 % i eksportprisen"
       },
-      "url": "https://www.salmonexpert.cl/chiloe-corfo-los-lagos-emprendimiento-local/salmonchile-impulsa-la-innovacion-productiva-en-chiloe/2229026",
-      "date": "",
+      "url": "https://infosalmon.cl/salmon-noruego-precio-exportacion-diciembre-2026/",
+      "date": "Wed, 30 Dec 2026 17:57:08 +0000",
       "summary": {
-        "es": "En el marco de Navega Fest 2026, el gremio participó en un panel sobre desarrollo regional y sostuvo reuniones orientadas a generar nuevas oportunidades de colaboración productiva.",
-        "en": "As part of Navega Fest 2026, the association participated in a panel on regional development and held meetings aimed at creating new opportunities for productive collaboration.",
-        "no": "Innenfor rammen av Navega Fest 2026 deltok bransjeorganisasjonen i et panel om regional utvikling og avholdt møter med sikte på å skape nye muligheter for produktivt samarbeid."
+        "es": "El mercado internacional del salmón registró un importante repunte en el precio de exportación de Noruega durante la última semana de diciembre. Según las cifras publicadas el 30 de diciembre por Statistics Norway (SSB) , el salmón fresco alcanzó un valor promedio de NOK 89,85 (US$ 8,97) por kilo entre el 21 y el 27 de diciembre, lo que representa un aumento de 11,2% frente a los siete días anteriores. El resultado destaca especialmente por producirse en un período en que el volumen de exportación experimentó una importante contracción. Durante esa misma semana, Noruega exportó 15.344 toneladas de salmón fresco, un 44,1% menos que las 27.430 toneladas registradas entre el 14 y el 20 de dicie",
+        "en": "The international salmon market saw a significant uptick in Norway's export price during the last week of December. According to figures published on December 30 by Statistics Norway (SSB), fresh salmon reached an average value of NOK 89.85 (US$ 8.97) per kilo between December 21 and 27, representing an increase of 11.2% compared to the previous seven days. The result is particularly noteworthy because it occurred during a period when export volumes experienced a significant decline. During that same week, Norway exported 15,344 tons of fresh salmon, 44.1% less than the 27,430 tons recorded between December 14 and 20.",
+        "no": "Det internasjonale laksemarkedet registrerte en betydelig oppgang i Norges eksportpris i løpet av den siste uken i desember. Ifølge tallene publisert 30. desember av Statistisk sentralbyrå (SSB) nådde fersk laks en gjennomsnittsverdi på 89,85 NOK (8,97 USD) per kilo mellom 21. og 27. desember, noe som utgjør en økning på 11,2 % sammenlignet med de foregående syv dagene. Resultatet er spesielt bemerkelsesverdig fordi det fant sted i en periode da eksportvolumet opplevde en betydelig nedgang. I løpet av samme uke eksporterte Norge 15 344 tonn fersk laks, 44,1 % mindre enn de 27 430 tonnene som ble registrert mellom 14. og 20. desember."
       },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
-      "category": "industry",
+      "source": "InfoSalmon",
+      "source_id": "infosalmon",
+      "category": "market",
       "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
       },
-      "score": 10,
+      "score": 20,
       "cross_source": true,
-      "image": "https://image.salmonexpert.cl/2229033.jpg?imageId=2229033&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Exportacion-salmon-noruego-ultima-semana-de-diciembre-2026-1024x576.png"
     },
     {
       "title": {
-        "es": "Nuevas formulaciones nutricionales reducen hasta un 48% la carga de fósforo y un 16% la de nitrógeno",
-        "en": "New nutritional formulations reduce phosphorus load by up to 48% and nitrogen load by 16%",
-        "no": "Nye ernæringsmessige sammensetninger reduserer fosforbelastningen med opptil 48 % og nitrogenbelastningen med 16 %"
+        "es": "Ventisqueros proyecta cambio en el mercado global del salmón: ¿qué anticipan las cifras para 2027?",
+        "en": "Ventisqueros predicts changes in the global salmon market: What do the figures forecast for 2027?",
+        "no": "Ventisqueros forventer endringer i det globale laksemarkedet: Hva viser tallene for 2027?"
       },
-      "url": "https://infosalmon.cl/biomar-reduccion-fosforo-harina-pescado-salmonicultura-terrestre/",
-      "date": "Sun, 27 Dec 2026 19:04:21 +0000",
+      "url": "https://infosalmon.cl/ventisqueros-proyecta-cambio-en-el-mercado-global-del-salmon/",
+      "date": "Thu, 31 Dec 2026 00:05:58 +0000",
       "summary": {
-        "es": "La eficiencia nutricional y la reducción del impacto ambiental se están convirtiendo en dos prioridades para el desarrollo de la salmonicultura en sistemas terrestres ( land-based ). En este contexto, BioMar presentó resultados experimentales en Patagonic RAS 2026 , evento organizado por la compañía, que apuntan a una mayor flexibilidad en la formulación de alimentos para salmónidos, una menor dependencia de ingredientes marinos y una reducción de los nutrientes liberados al entorno de cultivo. Los antecedentes fueron expuestos por Eva Jakob, Product Marketing Manager de la categoría global de salmónidos en sistemas terrestres de BioMar, quien abordó los avances de la compañía en el desarrol",
-        "en": "Nutritional efficiency and reducing environmental impact are becoming two priorities for the development of land-based salmon farming. In this context, BioMar presented experimental results at Patagonic RAS 2026, an event organized by the company, which point to greater flexibility in the formulation of salmonid feed, less dependence on marine ingredients, and a reduction in nutrients released into the farming environment. The background was presented by Eva Jakob, Product Marketing Manager for BioMar's global salmonid category in land-based systems, who discussed the company's progress in the development of",
-        "no": "Ernæringsmessig effektivitet og redusert miljøpåvirkning er i ferd med å bli to prioriteringer for utviklingen av lakseoppdrett i landbaserte systemer. I denne sammenhengen presenterte BioMar eksperimentelle resultater på Patagonic RAS 2026, et arrangement organisert av selskapet, som peker mot større fleksibilitet i sammensetningen av fôr til laksefisk, mindre avhengighet av marine ingredienser og en reduksjon av næringsstoffene som slippes ut i oppdrettsmiljøet. Bakgrunnen ble presentert av Eva Jakob, Product Marketing Manager for den globale kategorien laksefisk i landbaserte systemer hos BioMar, som tok for seg selskapets fremskritt innen utvikling"
+        "es": "El mercado internacional del salmón comienza a mostrar señales de un cambio en su dinámica productiva y comercial. La evolución de la biomasa en los principales países productores, las condiciones ambientales y las nuevas preferencias de los consumidores podrían modificar el comportamiento de la oferta y los precios durante los primeros meses de 2027 . Así lo plantea un análisis de Ventisqueros que examina las principales tendencias del mercado global durante 2026 y sus posibles repercusiones para la industria salmonera. Uno de los principales elementos que destaca el análisis es la diferencia entre las perspectivas productivas de Noruega y Chile. Mientras el país europeo muestra indicadores",
+        "en": "The international salmon market is beginning to show signs of a shift in its production and trade dynamics. Changes in biomass in the main producing countries, environmental conditions, and new consumer preferences could alter supply and price trends in the first few months of 2027. This is the conclusion of an analysis by Ventisqueros that examines the main trends in the global market in 2026 and their possible repercussions for the salmon industry. One of the main elements highlighted by the analysis is the difference between the production outlooks for Norway and Chile. While the European country shows indicators",
+        "no": "Det internasjonale laksemarkedet begynner å vise tegn på en endring i sin produksjons- og handelsdynamikk. Utviklingen av biomassen i de viktigste produsentlandene, miljøforholdene og nye forbrukerpreferanser kan endre tilbuds- og prisutviklingen i løpet av de første månedene av 2027. Dette fremgår av en analyse fra Ventisqueros som undersøker de viktigste trendene i det globale markedet i 2026 og deres mulige konsekvenser for lakseindustrien. Et av de viktigste elementene som fremheves i analysen er forskjellen mellom produksjonsperspektivene i Norge og Chile. Mens det europeiske landet viser indikatorer"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/DSC02556-scaled-e1798314040830.jpg"
-    },
-    {
-      "title": {
-        "es": "La votación del Personaje del Año 2026 de InfoSALMON cierra el 28 de diciembre",
-        "en": "Voting for InfoSALMON's Person of the Year 2026 closes on December 28",
-        "no": "Avstemningen om InfoSALMONs Årets personlighet 2026 avsluttes 28. desember"
-      },
-      "url": "https://infosalmon.cl/votacion-personaje-del-ano-2026-cierra-28-diciembre/",
-      "date": "Thu, 24 Dec 2026 12:00:00 +0000",
-      "summary": {
-        "es": "La votación del Personaje del Año 2026 de InfoSALMON entra en su última semana. Hasta el lunes 28 de diciembre a las 23:59, el público puede elegir a la persona que más marcó a la salmonicultura chilena este año. El ganador se dará a conocer el martes 29 de diciembre en infosalmon.cl. Los cinco nominados al Personaje del Año 2026 Arturo Clément, expresidente de SalmonChile. En marzo cerró ocho años al frente del gremio, que tomó en 2018 en un momento crítico para la industria. Su gestión apostó por el diálogo en terreno con trabajadores y comunidades. Marcela Delgado, CEO de Sudvet. Llevó las soluciones botánicas para la salud del salmón a Noruega, Reino Unido y Australia. También sumó a Sud",
-        "en": "Voting for InfoSALMON's 2026 Person of the Year enters its final week. Until Monday, December 28 at 11:59 p.m., the public can choose the person who had the greatest impact on Chilean salmon farming this year. The winner will be announced on Tuesday, December 29, on infosalmon.cl. The five nominees for Person of the Year 2026 Arturo Clément, former president of SalmonChile. In March, she completed eight years at the helm of the trade association, which she took over in 2018 at a critical time for the industry. Her leadership focused on on-the-ground dialogue with workers and communities. Marcela Delgado, CEO of Sudvet. She brought botanical solutions for salmon health to Norway, the United Kingdom, and Australia. She also added to Sudvet's",
-        "no": "Avstemningen om InfoSALMONs Årets personlighet 2026 går inn i sin siste uke. Frem til mandag 28. desember kl. 23.59 kan publikum velge personen som har satt størst preg på den chilenske lakseoppdrettsnæringen i år. Vinneren blir kunngjort tirsdag 29. desember på infosalmon.cl. De fem nominerte til Årets personlighet 2026 Arturo Clément, tidligere leder for SalmonChile. I mars avsluttet hun åtte år som leder for bransjeorganisasjonen, en rolle hun overtok i 2018 på et kritisk tidspunkt for bransjen. Hennes ledelse satset på dialog på stedet med arbeidere og lokalsamfunn. Marcela Delgado, administrerende direktør i Sudvet. Hun brakte botaniske løsninger for laksehelse til Norge, Storbritannia og Australia. Hun har også bidratt til at Sud"
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "industry",
-      "category_label": {
-        "es": "Industria",
-        "en": "Industry & General",
-        "no": "Bransjenyheter"
-      },
-      "score": 10,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/votacion-personaje-del-ano-2026-v3.jpg"
-    },
-    {
-      "title": {
-        "es": "Exportaciones de salmón desde Los Lagos totalizan US$531,1 millones en octubre",
-        "en": "Salmon exports from Los Lagos totaled US$ 531.1 million in October",
-        "no": "Eksporten av laks fra Los Lagos utgjorde totalt 531,1 millioner USD i oktober"
-      },
-      "url": "https://www.salmonexpert.cl/exportaciones-de-salmon-ine-region-de-los-lagos/exportaciones-de-salmon-desde-los-lagos-totalizan-us5311-millones-en-octubre/2228814",
-      "date": "",
-      "summary": {
-        "es": "Los envíos crecieron 23,3% respecto de septiembre, mientras que la producción regional de salmón coho y trucha arcoíris registró incrementos interanuales.",
-        "en": "Shipments grew by 23.3% compared to September, while regional production of coho salmon and rainbow trout recorded year-on-year increases.",
-        "no": "Eksporten økte med 23,3 % sammenlignet med september, mens den regionale produksjonen av sølvlaks og regnbueørret viste en økning fra år til år."
-      },
-      "source": "Salmon Expert",
-      "source_id": "salmonexpert",
       "category": "market",
       "category_label": {
         "es": "Mercado",
@@ -173,21 +223,21 @@
         "no": "Marked og naringsliv"
       },
       "score": 12,
-      "cross_source": true,
-      "image": "https://image.salmonexpert.cl/2228855.jpg?imageId=2228855&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      "cross_source": false,
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/09/Salmon-del-Pacifico_-Creditos-Ventisqueros_.png"
     },
     {
       "title": {
-        "es": "Columna de OpiniónCuatro de cada diez dólares: ¿quién gestiona el mercado estadounidense del salmón chileno?",
-        "en": "Opinion Column Four out of every ten dollars: Who manages the U.S. market for Chilean salmon?",
-        "no": "Debattinnlegg Fire av ti dollar: Hvem styrer det amerikanske markedet for chilensk laks?"
+        "es": "India multiplica sus compras de salmón chileno y más que se duplican los retornos desde Australia",
+        "en": "India multiplies its purchases of Chilean salmon, and returns from Australia more than double",
+        "no": "India øker innkjøpene av chilensk laks, og avkastningen fra Australia er mer enn fordoblet"
       },
-      "url": "https://www.salmonexpert.cl/eeuu-estados-unidos-exportaciones/cuatro-de-cada-diez-dolares-quien-gestiona-el-mercado-estadounidense-del-salmon-chileno/2227170",
+      "url": "https://www.salmonexpert.cl/australia-canada-envios/india-multiplica-sus-compras-de-salmon-chileno-y-mas-que-se-duplican-los-retornos-desde-australia/2229651",
       "date": "",
       "summary": {
-        "es": "*Columna de opinión para Salmonexpert de Olivier Safir, CEO de Pact & Partners, firma de executive search con sede en Boston y Miami. US$2.567,1 millones entre enero y noviembre: a eso ascendieron las exportaciones de salmón y trucha a Estados Unidos, según datos del Servicio Nacional de Aduanas publicados por Salmonexpert el 15 de diciembre. Ese mercado representó el 39,42% de los retornos totales, que llegaron a US$6.512,9 millones. Es algo menos que el 40,22% de igual período de 2025. Aun así, casi cuatro de cada diez dólares que genera la industria siguen viniendo de Estados Unidos.",
-        "en": "*Opinion column for Salmonexpert by Olivier Safir, CEO of Pact & Partners, an executive search firm based in Boston and Miami. US$2,567.1 million between January and November: that was the value of salmon and trout exports to the United States, according to data from the National Customs Service published by Salmonexpert on December 15. That market accounted for 39.42% of total revenues, which reached US$6,512.9 million. This is slightly less than the 40.22% recorded in the same period of 2023. Even so, nearly four out of every ten dollars generated by the industry still come from the United States.",
-        "no": "*Debattinnlegg for Salmonexpert av Olivier Safir, administrerende direktør i Pact & Partners, et selskap for lederrekruttering med hovedkontor i Boston og Miami. 2 567,1 millioner USD mellom januar og november: Det var verdien av eksporten av laks og ørret til USA, ifølge tall fra det nasjonale tolldirektoratet publisert av Salmonexpert 15. desember. Dette markedet sto for 39,42 % av de totale inntektene, som beløp seg til 6 512,9 millioner USD. Dette er litt mindre enn de 40,22 % for samme periode i 2025. Likevel kommer nesten fire av ti dollar som genereres av bransjen fortsatt fra USA."
+        "es": "El desempeño de ambos países, sumado a los avances de Canadá y Corea del Sur, impulsó el crecimiento de las exportaciones chilenas hacia mercados emergentes entre enero y noviembre de 2026.",
+        "en": "The performance of both countries, coupled with advances in Canada and South Korea, drove the growth of Chilean exports to emerging markets between January and November 2026.",
+        "no": "Resultatene i begge landene, kombinert med fremgangen i Canada og Sør-Korea, bidro til veksten i den chilenske eksporten til vekstmarkeder mellom januar og november 2026."
       },
       "source": "Salmon Expert",
       "source_id": "salmonexpert",
@@ -197,47 +247,22 @@
         "en": "Market & Business",
         "no": "Marked og naringsliv"
       },
-      "score": 11,
-      "cross_source": false,
-      "image": "https://image.salmonexpert.cl/2227176.jpg?imageId=2227176&x=0&y=21.23&cropw=100&croph=31.85&panox=0&panoy=21.23&panow=100&panoh=31.85&width=1200&height=683"
-    },
-    {
-      "title": {
-        "es": "Cosechas de salmón Atlántico moderan su crecimiento al 1,6% en Chile mientras la trucha se dispara un 25,2%",
-        "en": "Atlantic salmon harvests in Chile slow down to 1.6% growth, while trout soars by 25.2%",
-        "no": "Produksjonen av atlanterhavslaks vokser moderat med 1,6 % i Chile, mens ørretproduksjonen skyter i været med 25,2 %"
-      },
-      "url": "https://infosalmon.cl/cosechas-salmon-atlantico-chile-noviembre-2026/",
-      "date": "Sun, 27 Dec 2026 23:16:03 +0000",
-      "summary": {
-        "es": "Las cosechas de salmón Atlántico en Chile alcanzaron las 751.557 toneladas durante los primeros once meses de 2026 , registrando un incremento del 1,6% respecto de igual período del año anterior. Así lo informó la Subsecretaría de Pesca y Acuicultura (Subpesca) en su Informe Sectorial de Pesca y Acuicultura correspondiente a noviembre de 2026 , publicado el miércoles 23 de diciembre. De acuerdo con las cifras preliminares proporcionadas por el Servicio Nacional de Pesca y Acuicultura (Sernapesca), las cosechas de peces totalizaron 1.071.019 toneladas, con un crecimiento interanual del 4,8%. Este volumen representa el 72,5% de las cosechas acuícolas nacionales. Salmón Atlántico y coho moderan",
-        "en": "Atlantic salmon harvests in Chile reached 751,557 tons during the first eleven months of 2026, an increase of 1.6% compared to the same period last year. This was reported by the Undersecretariat of Fisheries and Aquaculture (Subpesca) in its Fisheries and Aquaculture Sector Report for November 2026, published on Wednesday, December 23. According to preliminary figures provided by the National Fisheries and Aquaculture Service (Sernapesca), fish harvests totaled 1,071,019 tons, representing a year-on-year increase of 4.8%. This volume represents 72.5% of national aquaculture harvests. Atlantic salmon and coho moderate",
-        "no": "Høstingen av atlanterhavslaks i Chile nådde 751 557 tonn i løpet av de første elleve månedene av 2026, en økning på 1,6 % sammenlignet med samme periode året før. Dette ble opplyst av Underdepartementet for fiske og akvakultur (Subpesca) i sin sektorrapport for fiske og akvakultur for november 2026, som ble publisert onsdag 23. desember. I henhold til foreløpige tall fra det nasjonale direktoratet for fiskeri og akvakultur (Sernapesca) utgjorde fiskeinnhøstingen totalt 1 071 019 tonn, med en årlig vekst på 4,8 %. Dette volumet utgjør 72,5 % av den nasjonale akvakulturhøsten. Atlanterhavslaks og sølvlaks modererer seg"
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "market",
-      "category_label": {
-        "es": "Mercado",
-        "en": "Market & Business",
-        "no": "Marked og naringsliv"
-      },
       "score": 10,
-      "cross_source": true,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Cosecha-de-salmon-en-un-fiordo-chileno-1024x683.png"
+      "cross_source": false,
+      "image": "https://image.salmonexpert.cl/2229663.jpg?imageId=2229663&x=0&y=7.57&cropw=100&croph=84.87&panox=0&panoy=7.57&panow=100&panoh=84.87&width=1200&height=683"
     },
     {
       "title": {
-        "es": "Noruega prepara un programa de hasta diez años para fortalecer la imagen de su salmón",
-        "en": "Norway is preparing a program lasting up to ten years to strengthen the image of its salmon",
-        "no": "Norge forbereder et program på opptil ti år for å styrke omdømmet til laksen sin"
+        "es": "Rusia refuerza los controles a los envíos de 27 plantas chilenas, 16 de ellas salmoneras",
+        "en": "Russia tightens controls on shipments from 27 Chilean plants, 16 of them salmon farms",
+        "no": "Russland skjerper kontrollen av forsendelser fra 27 chilenske anlegg, hvorav 16 er lakseoppdrettsanlegg"
       },
-      "url": "https://infosalmon.cl/noruega-prepara-programa-diez-anos-fortalecer-imagen-salmon/",
-      "date": "Sun, 27 Dec 2026 18:51:03 +0000",
+      "url": "https://infosalmon.cl/rusia-controles-salmon-chileno/",
+      "date": "Thu, 31 Dec 2026 02:01:25 +0000",
       "summary": {
-        "es": "La reputación del salmón, la trucha y la acuicultura será una de las grandes apuestas del Consejo Noruego de Productos del Mar (Norges sjømatråd) dentro de su propio país. Así lo informó el organismo en una publicación actualizada el 21 de diciembre, en la que detalló que fue su directorio el que pidió poner en marcha el trabajo en 2027. Una petición de la industria El encargo recoge una demanda del propio sector. Las empresas querían una nueva campaña de reputación y que el Consejo asumiera su conducción y coordinación, explicó Christian Chramer , director ejecutivo de la entidad. Esa expectativa también quedó recogida en la encuesta de usuarios de este año. Más ventas, pero sin preferencia",
-        "en": "The reputation of salmon, trout, and aquaculture will be one of the Norwegian Seafood Council's (Norges sjømatråd) major priorities within its own country. This was reported by the organization in a post updated on December 21, in which it stated that its board of directors had requested that work begin in 2027. An industry request The assignment responds to a request from the sector itself. Companies wanted a new reputation campaign and for the Council to take charge of its management and coordination, explained Christian Chramer, the organization's CEO. This expectation was also reflected in this year's user survey. More sales, but no preference",
-        "no": "Omdømmet til laks, ørret og akvakultur vil være en av de store satsingene til Det norske sjømatrådet (Norges sjømatråd) i eget land. Dette opplyste organisasjonen i en oppdatert publikasjon den 21. desember, der den oppga at det var styret som ba om å sette i gang arbeidet i 2027. En forespørsel fra næringen Oppdraget gjenspeiler en forespørsel fra selve næringen. Bedriftene ønsket en ny omdømmekampanje, og at rådet skulle overta ledelsen og koordineringen av den, forklarte Christian Chramer, administrerende direktør i organisasjonen. Denne forventningen kom også frem i årets brukerundersøkelse. Mer salg, men uten preferanse"
+        "es": "Desde este miércoles 30 de diciembre de 2026, Rusia exige controles de laboratorio reforzados para el salmón refrigerado que ingrese al país desde plantas de AquaChile, Salmones Blumar, Salmones Camanchaca, Ventisqueros y Yadrán Quellón, entre otras. Mediante el oficio N.º ФС-КС-7/25741 , el Servicio Federal de Control Veterinario y Fitosanitario de Rusia ( Rosselkhoznadzor ) asignó a 27 establecimientos chilenos la categoría de «requisitos especiales» en el registro de la Unión Económica Euroasiática . La orden de muestreo se refiere a las partidas que lleguen a Rusia. El documento no detalla las razones de la medida ni reporta hallazgos de contaminación en los productos de los establecimie",
+        "en": "As of Wednesday, December 30, 2026, Russia is requiring enhanced laboratory testing for chilled salmon entering the country from the plants of AquaChile, Salmones Blumar, Salmones Camanchaca, Ventisqueros, and Yadrán Quellón, among others. By means of Official Letter No. ФС-КС-7/25741, Russia's Federal Service for Veterinary and Phytosanitary Surveillance (Rosselkhoznadzor) assigned 27 Chilean establishments the category of \"special requirements\" in the register of the Eurasian Economic Union. The sampling order refers to shipments arriving in Russia. The document does not detail the reasons for the measure or report findings of contamination in the products of the establishments.",
+        "no": "Desde este miércoles 30 de diciembre de 2026, Rusia exige controles de laboratorio reforzados para el salmón refrigerado que ingrese al país desde plantas de AquaChile, Salmones Blumar, Salmones Camanchaca, Ventisqueros y Yadrán Quellón, entre otras. Mediante el oficio N.º ФС-КС-7/25741 , el Servicio Federal de Control Veterinario y Fitosanitario de Rusia ( Rosselkhoznadzor ) asignó a 27 establecimientos chilenos la categoría de «requisitos especiales» en el registro de la Unión Económica Euroasiática . La orden de muestreo se refiere a las partidas que lleguen a Rusia. El documento no detalla las razones de la medida ni reporta hallazgos de contaminación en los productos de los establecimie"
       },
       "source": "InfoSalmon",
       "source_id": "infosalmon",
@@ -249,57 +274,32 @@
       },
       "score": 10,
       "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/11/18c9aa121e3de50a773b6c9474174247-e1793713854471.jpg"
+      "image": "https://infosalmon.cl/wp-content/uploads/2026/12/Muestreo-de-salmon-chileno-en-Rusia-1024x683.png"
     },
     {
       "title": {
-        "es": "Mowi obtiene reconocimiento Triple A por su desempeño en clima, bosques y agua",
-        "en": "Mowi earns Triple A recognition for its performance in climate, forests, and water",
-        "no": "Mowi får Triple A-anerkjennelse for sine resultater innen klima, skog og vann"
+        "es": "Harina de pescado enfrenta fuerte caída global y Chile concentra la atención del mercado",
+        "en": "Fishmeal faces a sharp global decline, and Chile is the focus of market attention",
+        "no": "Fiskemel står overfor et kraftig globalt fall, og Chile er i markedets søkelys"
       },
-      "url": "https://www.aqua.cl/mowi-obtiene-reconocimiento-triple-a-por-su-desempeno-en-clima-bosques-y-agua/",
-      "date": "Thu, 24 Dec 2026 09:49:00 +0000",
+      "url": "https://www.aqua.cl/harina-de-pescado-enfrenta-fuerte-caida-global-y-chile-concentra-la-atencion-del-mercado/",
+      "date": "Thu, 31 Dec 2026 09:45:00 +0000",
       "summary": {
-        "es": "Por primera vez, Mowi se ha ganado un lugar en la Lista A de CDP en las categorías de cambio climático, seguridad hídrica y bosques, obteniendo una calificación A en las tres categorías. CDP, fundada como el “Proyecto de Divulgación de Carbono”, es un referente mundial en desempeño ambiental y transparencia corporativa. Sus puntuaciones muestran el grado de comprensión que tienen las empresas sobre su impacto ambiental y las medidas que adoptan para abordar el cambio climático y proteger la naturaleza. Lograr la Triple A Mowi es una de las 39 empresas a nivel mundial que lograron la calificación Triple A en 2026, lo que representa aproximadamente el 0,2 % de las empresas evaluadas. En el con",
-        "en": "For the first time, Mowi has earned a place on CDP's A List in the categories of climate change, water security, and forests, receiving an A rating in all three categories. CDP, founded as the “Carbon Disclosure Project,” is a global benchmark for environmental performance and corporate transparency. Their scores show the extent to which companies understand their environmental impact and the measures they take to address climate change and protect nature. Achieving the Triple A rating Mowi is one of 39 companies worldwide that achieved the Triple A rating in 2026, representing approximately 0.2% of the companies assessed. In the",
-        "no": "For første gang har Mowi sikret seg en plass på CDPs A-liste i kategoriene klimaendringer, vannsikkerhet og skog, og oppnådd en A-vurdering i alle tre kategoriene. CDP, grunnlagt som «Carbon Disclosure Project», er en global referanse innen miljøprestasjoner og bedriftstransparens. Poengsummene deres viser i hvilken grad bedriftene forstår sin miljøpåvirkning og hvilke tiltak de iverksetter for å håndtere klimaendringene og beskytte naturen. Å oppnå trippel-A Mowi er ett av 39 selskaper globalt som oppnådde trippel-A-rangering i 2026, noe som utgjør omtrent 0,2 % av de vurderte selskapene. I"
+        "es": "La producción de harina de pescado en octubre de 2026 estuvo muy por debajo de su promedio de cinco años, a pesar de los avances en Islandia/Atlántico Norte, África y España. El aceite de pescado se mantuvo mejor, con una producción ligeramente por encima de la del año pasado y en línea con su promedio de cinco años, ya que los volúmenes más fuertes de Islandia/Atlántico Norte y Estados Unidos compensaron la producción más débil en Chile y Dinamarca/Noruega. Sin embargo, Chile siguió siendo el principal productor de aceite de pescado en octubre de 2026 gracias a la producción de aceite de salmón. En lo que va del año, la brecha generada por el cierre prolongado de la pesca de anchoveta en Pe",
+        "en": "Fishmeal production in October 2026 was well below its five-year average, despite progress in Iceland/the North Atlantic, Africa, and Spain. Fish oil fared better, with production slightly above last year's level and in line with its five-year average, as stronger volumes from Iceland/the North Atlantic and the United States offset weaker production in Chile and Denmark/Norway. However, Chile remained the leading producer of fish oil in October 2026 thanks to its production of salmon oil. So far this year, the gap created by the prolonged closure of anchovy fishing in Peru",
+        "no": "La producción de harina de pescado en octubre de 2026 estuvo muy por debajo de su promedio de cinco años, a pesar de los avances en Islandia/Atlántico Norte, África y España. El aceite de pescado se mantuvo mejor, con una producción ligeramente por encima de la del año pasado y en línea con su promedio de cinco años, ya que los volúmenes más fuertes de Islandia/Atlántico Norte y Estados Unidos compensaron la producción más débil en Chile y Dinamarca/Noruega. Sin embargo, Chile siguió siendo el principal productor de aceite de pescado en octubre de 2026 gracias a la producción de aceite de salmón. En lo que va del año, la brecha generada por el cierre prolongado de la pesca de anchoveta en Pe"
       },
       "source": "AQUA",
       "source_id": "aquacl",
-      "category": "environment",
+      "category": "market",
       "category_label": {
-        "es": "Medioambiente",
-        "en": "Environment & Sustainability",
-        "no": "Miljo og baerekraft"
+        "es": "Mercado",
+        "en": "Market & Business",
+        "no": "Marked og naringsliv"
       },
       "score": 9,
       "cross_source": false,
       "image": ""
-    },
-    {
-      "title": {
-        "es": "Balance jurídico 2026: los hitos regulatorios, judiciales y laborales que marcaron a la acuicultura y la pesca en Chile",
-        "en": "Legal Review 2026: The Regulatory, Judicial, and Labor Milestones That Shaped Aquaculture and Fisheries in Chile",
-        "no": "Juridisk status 2026: De lovgivningsmessige, rettslige og arbeidsrelaterte milepælene som preget akvakultur og fiske i Chile"
-      },
-      "url": "https://infosalmon.cl/balance-juridico-2026-hitos-acuicultura-pesca-chile/",
-      "date": "Sun, 27 Dec 2026 23:20:33 +0000",
-      "summary": {
-        "es": "Un año de definiciones estructurales en el acceso a los recursos, la operación productiva y el alcance de la regulación pública. Así resume el Balance Anual 2026 del Observatorio Jurídico Pesquero y Acuícola , editado por el abogado Pablo Manríquez Díaz, de Manríquez &amp; Cía. Abogados, el desempeño normativo del sector, cerrado al 21 de diciembre. El documento distingue entre cambios legales ya vigentes y controversias aún pendientes de resolución. Para la industria acuícola y salmonicultora, cuatro acontecimientos tuvieron un impacto directo en su operación, costos y marco regulatorio. Reforma a las concesiones acuícolas Publicada el 17 de octubre, la Ley N.º 21.850 modificó el régimen de",
-        "en": "A year of structural definitions in terms of access to resources, production operations, and the scope of public regulation. This is how the 2026 Annual Report of the Fisheries and Aquaculture Legal Observatory, edited by attorney Pablo Manríquez Díaz of Manríquez &amp; Cía. Attorneys, summarizes the sector's regulatory performance as of December 21. The document distinguishes between legal changes that are already in force and disputes that are still pending resolution. For the aquaculture and salmon farming industry, four developments had a direct impact on its operations, costs, and regulatory framework. Reform of aquaculture concessions Published on October 17, Law No. 21,850 amended the regime for",
-        "no": "Et år med strukturelle definisjoner av tilgangen til ressurser, produksjonsdriften og omfanget av offentlig regulering. Slik oppsummerer Årsrapporten for 2026 fra Det juridiske observatoriet for fiskeri og akvakultur, redigert av advokat Pablo Manríquez Díaz, fra Manríquez &amp; Cía. Advokater, sektorens regulatoriske resultater, per 21. desember. Dokumentet skiller mellom lovendringer som allerede er trådt i kraft og tvister som ennå ikke er avgjort. For akvakultur- og lakseoppdrettsnæringen hadde fire hendelser direkte innvirkning på driften, kostnadene og regelverket. Reform av akvakulturkonsesjoner Lov nr. 21 850, som ble offentliggjort 17. oktober, endret ordningen for"
-      },
-      "source": "InfoSalmon",
-      "source_id": "infosalmon",
-      "category": "regulatory",
-      "category_label": {
-        "es": "Regulatorio",
-        "en": "Regulatory & Policy",
-        "no": "Regulering og politikk"
-      },
-      "score": 14,
-      "cross_source": false,
-      "image": "https://infosalmon.cl/wp-content/uploads/2026/05/Centro.jpeg"
     }
   ]
 }
